@@ -47,6 +47,8 @@ H1 = {
     "takbesiktning.html": "Besikta tak i Stockholm – takbesiktning på villan",
     "taklaggare-sollentuna.html": "Takläggare Sollentuna – gratis besök och kostnadsförslag",
     "byggforetag-hagersten.html": "Byggföretag Hägersten – gratis besök och kostnadsförslag",
+    # 04.12: «totalentreprenad bromma» – tre sidor delade frågan; den här äger den (title sedan 13.11), nu även H1.
+    "byggforetag-bromma.html": "Byggföretag Bromma – totalentreprenad för villa",
 }
 
 def fold(s):
