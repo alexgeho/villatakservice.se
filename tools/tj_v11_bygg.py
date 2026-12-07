@@ -62,7 +62,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Huddinge – grannar, tomtgräns och lovärendet",
   "description": "Byggföretag i Huddinge: när grannarna hörs i ett bygglov, medgivande nära tomtgränsen, gränsmarkeringar hos lantmäterimyndigheten och tidsplanen.",
   "h1": "Byggföretag i Huddinge",
-  "lead": "Huddinge har 20 758 bostäder i småhus enligt SCB:s statistik för 2025. Bygger man till eller bygger nytt på en villatomt hamnar man ofta nära någon av grannarna. Geal Entreprenad AB tar hand om tillbyggnader, nya hus på tomten och större ombyggnader som total entreprenad, och en stor del av förarbetet gäller just grannarna, gränsen och ordningen i kommunens handläggning.",
+  "lead": "Huddinge har 20 758 bostäder i småhus enligt SCB:s statistik för 2025. Bygger man till eller bygger nytt på en villatomt hamnar man ofta nära någon av grannarna. Geal Entreprenad AB tar hand om tillbyggnader, nya hus på tomten och större ombyggnader som totalentreprenad, och en stor del av förarbetet gäller just grannarna, gränsen och ordningen i kommunens handläggning.",
   "card": "Grannar, tomtgräns och lovärendet.",
   "sections": [
     {"id": "sakagare-huddinge", "anchor": "Grannarna i ärendet",
@@ -97,7 +97,7 @@ PAGES_TJ = {
        "25 minuters gratis rådgivning"]}},
     {"id": "tidsplan-huddinge", "h2": "Tidsplanen: från ansökan till slutsamråd",
      "paras": [
-       "Ett ärende granskas oftast av en bygglovshandläggare och en byggnadsinspektör. Behöver de nya handlingar försöker kommunen höra av sig inom tre veckor. Ett lovärende ska enligt kommunen ha ett beslut inom tio veckor och en anmälan inom fyra. Hålls inte tiden reduceras avgiften med en femtedel för varje vecka, men tiden räknas om från den dag ärendet blev komplett. Därför lägger vi tid på att ansökan är fullständig, med skalenliga och måttsatta ritningar.",
+       "Ett ärende granskas oftast av en bygglovshandläggare och en byggnadsinspektör. Behöver de nya handlingar försöker kommunen höra av sig inom tre veckor. Ett lovärende ska enligt kommunen ha ett beslut inom tio veckor och en anmälan inom fyra. Hålls inte tiden reduceras avgiften med en femtedel för varje vecka, men tiden räknas om från den dag ärendet blev komplett. Därför lägger vi tid på att göra ansökan fullständig, med skalenliga och måttsatta ritningar.",
        "Efter beslutet bokas inspektören för tekniskt samråd, där kontrollplanen och organisationen av bygget gås igenom. För större byggen görs minst ett arbetsplatsbesök, och när arbetet är klart hålls ett slutsamråd på plats innan slutbesked kan ges. Bokningen kan göras tidigast två veckor före mötet, och den luckan planerar vi in i tidplanen.",
        "Före ansökan kan du boka rådgivning med en handläggare, men kommunen påpekar att den ger generella svar och inget besked om lov. Mer om vad som gäller för " + _L.format("tillbyggnad-huddinge.html", "tillbyggnad i Huddinge") + " finns på en egen sida, och om arbetssättet under " + _L.format("byggfirma.html", "byggfirma") + ".",
      ],
@@ -159,7 +159,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Norrtälje – nytt hus, förhandsbesked och brunn",
   "description": "Byggföretag i Norrtälje: förhandsbesked för nytt hus utanför detaljplan, riksintressen, egen brunn nära kusten och vägen från startbesked till inflyttning.",
   "h1": "Byggföretag i Norrtälje",
-  "lead": "Norrtälje kommun har 19 171 bostäder i småhus enligt SCB:s statistik för 2025. Den som vill bygga ett nytt hus utanför detaljplan, på landet eller i skärgården, börjar ofta med frågan om platsen alls får bebyggas. Geal Entreprenad AB bygger nya hus, tillbyggnader och större ombyggnader som total entreprenad, och i Norrtälje hör förhandsbeskedet och vattnet till de första punkterna.",
+  "lead": "Norrtälje kommun har 19 171 bostäder i småhus enligt SCB:s statistik för 2025. Den som vill bygga ett nytt hus utanför detaljplan, på landet eller i skärgården, börjar ofta med frågan om platsen alls får bebyggas. Geal Entreprenad AB bygger nya hus, tillbyggnader och större ombyggnader som totalentreprenad, och i Norrtälje hör förhandsbeskedet och vattnet till de första punkterna.",
   "card": "Nytt hus, förhandsbesked och egen brunn.",
   "sections": [
     {"id": "forhandsbesked-norrtalje", "anchor": "Förhandsbesked",
@@ -253,7 +253,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Nacka – VA, LTA och dagvatten när du bygger",
   "description": "Byggföretag i Nacka: vatten och avlopp till en ny bostadsenhet, LTA-pump vid anslutning, byggvatten under bygget och dagvattnet på den egna tomten.",
   "h1": "Byggföretag i Nacka",
-  "lead": "Nacka har 16 435 bostäder i småhus enligt SCB:s statistik för 2025. När något nytt byggs på en villatomt blir vatten och avlopp en egen del av projektet: hur ledningarna kopplas, om det krävs en pump och vart regnvattnet tar vägen. Geal Entreprenad AB bygger till, bygger nytt på tomten och gör större ombyggnader som total entreprenad, och här går vi igenom det Nacka vatten och avfall skriver om just det.",
+  "lead": "Nacka har 16 435 bostäder i småhus enligt SCB:s statistik för 2025. När något nytt byggs på en villatomt blir vatten och avlopp en egen del av projektet: hur ledningarna kopplas, om det krävs en pump och vart regnvattnet tar vägen. Geal Entreprenad AB bygger till, bygger nytt på tomten och gör större ombyggnader som totalentreprenad, och här går vi igenom det Nacka vatten och avfall skriver om just det.",
   "card": "VA, LTA och dagvatten på tomten.",
   "sections": [
     {"id": "bostadsenhet-nacka", "anchor": "Ny bostadsenhet",
@@ -347,7 +347,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Österåker – riva, bygga nytt och gatukostnader",
   "description": "Byggföretag i Österåker: rivningslov och rivningsanmälan, materialinventering, marklov för schakt och fyllning och gatukostnader i förnyelseområden.",
   "h1": "Byggföretag i Österåker",
-  "lead": "I Österåker finns 13 635 bostäder i småhus enligt SCB:s statistik för 2025. Ska ett äldre hus ersättas med ett nytt handlar de första stegen om att riva rätt, att ändra marken utan att störa grannarna och att veta vad en ny detaljplan kan kosta i gatukostnader. Geal Entreprenad AB bygger nya hus som total entreprenad, med en kontakt genom hela projektet.",
+  "lead": "I Österåker finns 13 635 bostäder i småhus enligt SCB:s statistik för 2025. Ska ett äldre hus ersättas med ett nytt handlar de första stegen om att riva rätt, att ändra marken utan att störa grannarna och att veta vad en ny detaljplan kan kosta i gatukostnader. Geal Entreprenad AB bygger nya hus som totalentreprenad, med en kontakt genom hela projektet.",
   "card": "Rivning, markarbete och gatukostnader.",
   "sections": [
     {"id": "rivning-osteraker", "anchor": "Rivningslov",
@@ -388,7 +388,7 @@ PAGES_TJ = {
      ],
      "aside": None},
   ],
-  "steps_h2": "Så går riv och nybygge till i Österåker",
+  "steps_h2": "Så går rivning och nybygge till i Österåker",
   "steps": [
     ("Platsbesök", "Vi går igenom det befintliga huset, tomtens höjder och vad som ska rivas eller sparas."),
     ("Planer och kartor", "Detaljplan, kulturmiljökarta och eventuell gatukostnadsutredning kontrolleras."),
@@ -441,7 +441,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Botkyrka – nytt hus, utfart och arbetsplats",
   "description": "Byggföretag i Botkyrka: handlingarna till bygglov för ett nytt hus, regler för in- och utfart, APD-plan, tunga transporter och sprängning på tomten.",
   "h1": "Byggföretag i Botkyrka",
-  "lead": "Botkyrka har 12 582 bostäder i småhus enligt SCB:s statistik för 2025. Den som bygger ett nytt hus här möter både bygglovets krav och kommunens regler för gatan utanför: utfarten, transporterna och arbetsplatsen. Geal Entreprenad AB bygger nya hus och tillbyggnader som total entreprenad och samordnar allt från ritningar till slutbesked.",
+  "lead": "Botkyrka har 12 582 bostäder i småhus enligt SCB:s statistik för 2025. Den som bygger ett nytt hus här möter både bygglovets krav och kommunens regler för gatan utanför: utfarten, transporterna och arbetsplatsen. Geal Entreprenad AB bygger nya hus och tillbyggnader som totalentreprenad och samordnar allt från ritningar till slutbesked.",
   "card": "Nytt hus, utfart och byggarbetsplats.",
   "sections": [
     {"id": "handlingar-botkyrka", "anchor": "Handlingarna",
@@ -539,7 +539,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Vallentuna – ritningar, grannar och tomtgräns",
   "description": "Byggföretag i Vallentuna: vad situationsplan och ritningar ska visa, när grannarna hörs, marklov och vad som gäller för kommunens mark intill tomten.",
   "h1": "Byggföretag i Vallentuna",
-  "lead": "Vallentuna har 9 300 bostäder i småhus enligt SCB:s statistik för 2025, och omkring 8 000 av kommunens invånare bor på landsbygden och i de mindre orterna som Lindholmen, Karby, Brottby, Kårsta, Ekskogen och Frösunda. Oavsett var huset står går ett byggprojekt fortare när ritningarna är kompletta från början och tomtens gränser mot grannar och kommunal mark är utredda. Geal Entreprenad AB tar hand om tillbyggnader, nya hus och större ombyggnader som total entreprenad.",
+  "lead": "Vallentuna har 9 300 bostäder i småhus enligt SCB:s statistik för 2025, och omkring 8 000 av kommunens invånare bor på landsbygden och i de mindre orterna som Lindholmen, Karby, Brottby, Kårsta, Ekskogen och Frösunda. Oavsett var huset står går ett byggprojekt fortare när ritningarna är kompletta från början och tomtens gränser mot grannar och kommunal mark är utredda. Geal Entreprenad AB tar hand om tillbyggnader, nya hus och större ombyggnader som totalentreprenad.",
   "card": "Ritningar, grannar och kommunens mark.",
   "sections": [
     {"id": "situationsplan-vallentuna", "anchor": "Situationsplanen",

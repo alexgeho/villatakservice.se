@@ -188,7 +188,7 @@ PAGES_TJ = {
   "title": "Golvslipning på Östermalm – slipa om eller underhålla",
   "description": "Golvslipning på Östermalm: när ett lackat parkettgolv behöver slipas ner till trä och när lackrefresher eller överlackering räcker. ROT-avdrag.",
   "h1": "Golvslipning på Östermalm",
-  "lead": "Ett lackat trägolv med gråa gångstråk behöver inte nödvändigtvis slipas ner till bart trä. Ibland räcker en lätt puts och ett nytt lager lack, ibland ett underhållsmedel som moppas på. Geal Entreprenad AB slipar och ytbehandlar trägolv på Östermalm och börjar med att ta reda på vad golvet behöver och vad det har behandlats med tidigare.",
+  "lead": "Ett lackat trägolv med grå gångstråk behöver inte nödvändigtvis slipas ner till bart trä. Ibland räcker en lätt puts och ett nytt lager lack, ibland ett underhållsmedel som moppas på. Geal Entreprenad AB slipar och ytbehandlar trägolv på Östermalm och börjar med att ta reda på vad golvet behöver och vad det har behandlats med tidigare.",
   "card": "Slipa om eller underhålla lackade golv.",
   "sections": [
     {"id": "lagenheter-ostermalm", "anchor": "Lägenheterna",
@@ -590,7 +590,7 @@ PAGES_TJ = {
   ],
   "cta": ("Vill du slipa trägolvet i Sollentuna?", "Boka ett gratis platsbesök, så tar vi reda på vilket golv du har och hur mycket det tål innan du får ett skriftligt kostnadsförslag."),
   "img": [
-    ("Nyslipat och lackat treståvs ekparkettgolv i ett tomt vardagsrum i ett radhus från 1970-talet",
+    ("Nyslipat och lackat trestavs ekparkettgolv i ett tomt vardagsrum i ett radhus från 1970-talet",
      "empty living room on the ground floor of a 1970s Swedish terraced house, oak three-strip parquet floor freshly sanded and lacquered with a satin sheen, a large window facing a small garden, white walls, no furniture, no people, no text"),
     ("Lyft golvlist som visar genomskärningen av en lamellparkettbräda med tunt toppskikt av ek",
      "close-up at floor level where a skirting board has been removed, revealing the cross-section of an engineered oak parquet board with a thin top wear layer on a lighter wood core, a utility knife lying beside it on the sanded floor, no people, no text"),

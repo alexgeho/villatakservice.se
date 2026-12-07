@@ -61,7 +61,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Botkyrka – Tullinge, Uttran och kartan",
   "description": "Tillbyggnad i Botkyrka: vad som räknas som tillbyggnad, potten på 30 kvadratmeter, webbkartans lager och kulturmiljöprogrammet för Tullinge och Uttran.",
   "h1": "Tillbyggnad i Botkyrka",
-  "lead": "Ett uterum, en större takkupa eller ett nytt sovrum på husets baksida – i Botkyrka kan en tillbyggnad vara lovfri eller kräva bygglov beroende på var huset står. Geal Entreprenad AB går igenom kommunens regler och kartan för din tomt och bygger sedan till huset med total entreprenad.",
+  "lead": "Ett uterum, en större takkupa eller ett nytt sovrum på husets baksida – i Botkyrka kan en tillbyggnad vara lovfri eller kräva bygglov beroende på var huset står. Geal Entreprenad AB går igenom kommunens regler och kartan för din tomt och bygger sedan till huset med totalentreprenad.",
   "card": "Villorna i Tullinge, Uttran och kartan.",
   "sections": [
     {"id": "vad-ar-tillbyggnad-botkyrka", "anchor": "Vad som räknas",
@@ -139,7 +139,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Järfälla – lovfritt och kulturmiljöplanen",
   "description": "Tillbyggnad i Järfälla: lovfria tillbyggnader sedan december 2025, liten avvikelse, skyddsbestämmelser och kulturmiljöplanens råd för villorna i Kallhäll.",
   "h1": "Tillbyggnad i Järfälla",
-  "lead": "Sedan 1 december 2025 kan fler tillbyggnader göras utan bygglov i Järfälla, men kommunen påminner om att reglerna för gränser, kulturmiljö och skydd mot översvämning fortfarande gäller. Geal Entreprenad AB reder ut vad som gäller för ditt hus och bygger till med total entreprenad.",
+  "lead": "Sedan 1 december 2025 kan fler tillbyggnader göras utan bygglov i Järfälla, men kommunen påminner om att reglerna för gränser, kulturmiljö och skydd mot översvämning fortfarande gäller. Geal Entreprenad AB reder ut vad som gäller för ditt hus och bygger till med totalentreprenad.",
   "card": "Lovfritt, avvikelser och Kallhälls villor.",
   "sections": [
     {"id": "lovfritt-jarfalla", "anchor": "Lovfritt",
@@ -218,7 +218,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Sigtuna – Arlanda, uterum och handlingar",
   "description": "Tillbyggnad i Sigtuna: Swedavias yttrande inom flygbullrets influensområde, inom och utanför plan, uterum och takkupor och kommunens handlingar.",
   "h1": "Tillbyggnad i Sigtuna",
-  "lead": "I Sigtuna kommun ligger Arlanda, och det påverkar även den som vill bygga till sitt hus. Inom flygbullrets influensområde begär kommunen ett yttrande från Swedavia innan bygglov ges. Geal Entreprenad AB tar fram handlingarna och bygger tillbyggnaden med total entreprenad.",
+  "lead": "I Sigtuna kommun ligger Arlanda, och det påverkar även den som vill bygga till sitt hus. Inom flygbullrets influensområde begär kommunen ett yttrande från Swedavia innan bygglov ges. Geal Entreprenad AB tar fram handlingarna och bygger tillbyggnaden med totalentreprenad.",
   "card": "Arlanda, uterum och handlingarna.",
   "sections": [
     {"id": "arlanda-sigtuna", "anchor": "Arlanda",
@@ -298,7 +298,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Solna – när kulturmiljön kräver lov",
   "description": "Tillbyggnad i Solna: varför lovfriheten ofta inte gäller, Råsunda, Råsta egnahem och Bergshamra by, bärande konstruktion och fastighetsägarens tillstånd.",
   "h1": "Tillbyggnad i Solna",
-  "lead": "Solna stad skriver rakt ut att undantagen från bygglov ofta inte kan användas i Solna, eftersom stora delar av staden är kulturhistoriskt värdefulla. För en tillbyggnad betyder det att kartan och planen måste läsas först. Geal Entreprenad AB tar fram underlaget och bygger till huset med total entreprenad.",
+  "lead": "Solna stad skriver rakt ut att undantagen från bygglov ofta inte kan användas i Solna, eftersom stora delar av staden är kulturhistoriskt värdefulla. För en tillbyggnad betyder det att kartan och planen måste läsas först. Geal Entreprenad AB tar fram underlaget och bygger till huset med totalentreprenad.",
   "card": "Kulturmiljöerna och lovet.",
   "sections": [
     {"id": "kulturmiljo-solna", "anchor": "Kulturmiljön",
@@ -379,7 +379,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Sundbyberg – Duvbo och reglerna",
   "description": "Tillbyggnad i Sundbyberg: varför lovfriheten inte gäller i Duvbo, miljöprogrammets riktlinjer, träden och marklovet, handlingar och kontrollansvarig.",
   "h1": "Tillbyggnad i Sundbyberg",
-  "lead": "I Sundbyberg gäller de lovfria tillbyggnaderna inte i Duvbo eller på kulturhistoriskt värdefulla byggnader. I villastaden krävs alltså bygglov, och staden har tydliga riktlinjer för hur en tillbyggnad ska se ut. Geal Entreprenad AB ritar efter dem och bygger till huset med total entreprenad.",
+  "lead": "I Sundbyberg gäller de lovfria tillbyggnaderna inte i Duvbo eller på kulturhistoriskt värdefulla byggnader. I villastaden krävs alltså bygglov, och staden har tydliga riktlinjer för hur en tillbyggnad ska se ut. Geal Entreprenad AB ritar efter dem och bygger till huset med totalentreprenad.",
   "card": "Duvbo, träden och riktlinjerna.",
   "sections": [
     {"id": "duvbo-lov", "anchor": "Duvbo",
@@ -459,7 +459,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Hässelby – från sommarstuga till villa",
   "description": "Tillbyggnad i Hässelby: villastadens hus som vuxit i omgångar, potten på 30 kvadratmeter, gränser och medgivanden, prickmark och anmälan i Stockholms stad.",
   "h1": "Tillbyggnad i Hässelby",
-  "lead": "Många hus i Hässelby villastad har vuxit i omgångar – från en enkel stuga till en villa för hela året. Nästa tillbyggnad behöver därför räkna med det som redan har byggts. Geal Entreprenad AB mäter huset, går igenom reglerna och bygger till med total entreprenad.",
+  "lead": "Många hus i Hässelby villastad har vuxit i omgångar – från en enkel stuga till en villa för hela året. Nästa tillbyggnad behöver därför räkna med det som redan har byggts. Geal Entreprenad AB mäter huset, går igenom reglerna och bygger till med totalentreprenad.",
   "card": "Hus som vuxit i omgångar.",
   "sections": [
     {"id": "historien-hasselby", "anchor": "Villastaden",

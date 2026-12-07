@@ -532,7 +532,7 @@ PAGES_TJ = {
      "paras": [
        "I Sågtorp och Mosstorp växte villorna fram från tidigt 1900-tal vid Roslagsbanans stationer, planerade efter trädgårdsstadsideal i kuperad terräng. Enligt underlaget har den äldre bebyggelsen sadeltak eller brutna tak, ibland utkragande nedtill, oftast täckta med tegelpannor eller plåt. Villa Ytterby från 1912 vid Roslags-Näsby station har ett brutet takfall i tegel med utsvängd nedre del.",
        "På ett brutet tak med utsvängd takfot ligger svårigheten i brytningen och svängen. Läkten måste följa formen, pannorna ska ligga tätt i knäcken och plåten vid takfoten ska följa svängen. Vi mäter upp profilen vid besöket, så att det nya taket får samma linje som det gamla.",
-       "Ska solceller upp på det nya taket gäller Boverkets undantag för anläggningar på högst 11 kilowatt inte där utökad lovplikt råder, till exempel vid särskilt värdefulla byggnader. Fråga kommunen vad som gäller just din adress innan infästningarna förbereds. Mer om paneler finns under " + _L.format("solceller-tak.html", "solceller på taket") + ".",
+       "Ska solceller upp på det nya taket gäller Boverkets undantag för anläggningar på högst 11 kilowatt inte där utökad lovplikt råder, till exempel vid särskilt värdefulla byggnader. Fråga kommunen vad som gäller för just din adress innan infästningarna förbereds. Mer om paneler finns under " + _L.format("solceller-tak.html", "solceller på taket") + ".",
      ],
      "aside": None},
   ],
@@ -564,7 +564,7 @@ PAGES_TJ = {
     ("Hur byts ett brutet tak med utsvängd takfot på en äldre villa i Täby?",
      "Profilen mäts upp först, och läkt, pannor och plåt läggs så att brytningen och svängen vid takfoten får samma linje som tidigare."),
     ("Kan vi lägga solceller på det nya taket utan bygglov i Täby?",
-     "Boverkets undantag för anläggningar på högst 11 kilowatt gäller inte där utökad lovplikt råder. Fråga kommunen vad som gäller din adress."),
+     "Boverkets undantag för anläggningar på högst 11 kilowatt gäller inte där utökad lovplikt råder. Fråga kommunen vad som gäller för din adress."),
   ],
   "sources": [
     ("Täby kommun – Kulturmiljöer i Täby (antagen, pdf)",

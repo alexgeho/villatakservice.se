@@ -41,7 +41,7 @@ _SB = "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseend
 _STH_FAS = ("Stockholms stad – Fasadändring", _SB + "fasadandring/")
 _STH_KL = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering", _SB + "stadsmuseets-kulturhistoriska-klassificering/")
 _STH_SOL = ("Stockholms stad – Solceller, solpanel, solfångare", _SB + "solceller-solpanel-solfangare/")
-_STH_KV = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område", _SB + "kulturhistorisk-vardefull-byggnad-och-omrade/")
+_STH_KV = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område", _SB + "kulturhistorisk-vardefull-byggnad-och-omrade/")
 _STH_BAR = ("Stockholms stad – Ändra i bärande konstruktion",
             "https://bygglov.stockholm/nar-behovs-bygglov/andra-inomhus/andra-i-barande-konstruktion/")
 _BV_FAS = ("Boverket – Fasadändring (PBL kunskapsbanken)",

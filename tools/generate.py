@@ -205,7 +205,7 @@ NAV = """      <div class="container header-inner">
         </nav>
         <a class="btn btn-primary header-cta" href="kontakt.html#form">Offert</a>
         <button class="menu-toggle" type="button" aria-controls="site-nav"
-          aria-expanded="false" aria-label="Oppna meny">Meny</button>
+          aria-expanded="false" aria-label="Öppna meny">Meny</button>
       </div>"""
 
 FOOTER = f"""    <footer class="footer">
@@ -737,7 +737,7 @@ page(file="takrenovering.html",
     + sec("Vad kostar en takrenovering?", [
         "Kostnaden styrs av takets storlek och lutning, hur många pannor som kan återanvändas, hur mycket råspont som måste bytas, plåtarbeten och ställningsbehov. Därför kan två villor med samma yta få olika pris.",
         f"Vi publicerar inga fasta priser. Vi kommer ut gratis, tittar på taket och lämnar ett skriftligt kostnadsförslag där varje moment står med. Faktorerna som påverkar priset går vi igenom i {a('vad-kostar-takrenovering.html','vad kostar en takrenovering')}.",
-        "Arbetet kan också delas upp i etapper – till exempel den mest utsatta takfallet först och resten året efter."], sid="pris")
+        "Arbetet kan också delas upp i etapper – till exempel det mest utsatta takfallet först och resten året efter."], sid="pris")
     + rot_box("Takrenovering och takomläggning på villa ger ROT-avdrag på arbetskostnaden. Vi gör avdraget direkt på fakturan.")
     + trp_list_html("Takrenovering i ditt område", muted=True, sid="orter")
     + links_block("Relaterat", [
@@ -854,7 +854,7 @@ page(file="plattak.html",
         "Vi hjälper både dig som vill installera nytt plåttak och fastighetsägare som behöver renovera ett befintligt system. I varje projekt tittar vi på taklutning, avvattning och detaljlösningar.",
         f"Har plåttaket börjat rosta kan {a('takmalning.html','takmålning')} vara ett alternativ när konstruktionen fortfarande är sund."],
         "Vi arbetar med", [
-        "Nytt plåttak och bandtäckning (falsat plåt).","Beslag och anslutningar runt genomföringar.",
+        "Nytt plåttak och bandtäckning (falsad plåt).","Beslag och anslutningar runt genomföringar.",
         "Plåtdetaljer: vindskivor, fotplåt, ståndskivor.","Avvattning och skydd mot korrosion.",
         "Reparation av befintliga plåttak.","Råd om skötsel och underhåll."], sid="ingar")
     + sec("Bandtäckning eller profilplåt?", [
@@ -983,7 +983,7 @@ page(file="takmalning.html",
         f"Osäker på skicket? En {a('takbesiktning.html','takbesiktning')} ger ett skriftligt underlag. Är taket uttjänt läser du mer om {a('plattak.html','nytt plåttak')}."], sid="nar")
     + fig("takmalning-plattak-process", "Plåttak som målas om – sliten rostig plåt till vänster, nymålad grafitgrå plåt till höger")
     + sec_split("Tecken på att plåttaket behöver målas", [
-        "Ett plåttak på en villa i Stockholmsområdet målas vanligen om med 10–20 års mellanrum, beroende på färgsystem, väderstreck och hur mycket träd som står runt huset. Söderläge och mycket sol bryter ner färgen snabbare, medan skuggiga tak under björk och tall får mer påväxt och fukt.",
+        "Ett plåttak på en villa i Stockholmsområdet målas vanligen om med 10–20 års mellanrum, beroende på färgsystem, väderstreck och hur många träd som står runt huset. Söderläge och mycket sol bryter ner färgen snabbare, medan skuggiga tak under björk och tall får mer påväxt och fukt.",
         "Vänta inte tills rosten syns från gatan. Ytrost som åtgärdas tidigt kostar lite, medan rost som har gått igenom plåten kräver lagning eller byte av hela plåtar."],
         "Kontrollera själv från marken", [
         "Kulören har bleknat eller blivit flammig.","Färgen kritar eller flagnar.",
@@ -1007,7 +1007,7 @@ page(file="takmalning.html",
         "Falsar och skarvar.","Skruvar och gummibrickor.",
         "Plåt runt skorsten och ventilation.","Nockplåt och vindskivor.","Hängrännor och takavvattning."])
     + sec("Kan man måla betongpannor eller tegel?", [
-        "Betongpannor kan behandlas med en särskild takfärg för betong, men det förlänger främst utseendet – inte pannornas tekniska livslängd. Är pannorna porösa eller underlagspappen gammal hjälper inte färg mot läckage. Tegeltak målar vi inte: teglet behöver kunna andas, och färg kan göra att fukt stängs inne och att pannorna fryser sönder.",
+        "Betongpannor kan behandlas med en särskild takfärg för betong, men det förbättrar främst utseendet – inte pannornas tekniska livslängd. Är pannorna porösa eller underlagspappen gammal hjälper inte färg mot läckage. Tegeltak målar vi inte: teglet behöver kunna andas, och färg kan göra att fukt stängs inne och att pannorna fryser sönder.",
         f"Har du betong- eller tegeltak med mossa och smuts räcker det oftast med {a('taktvatt.html','taktvätt')} och behandling mot påväxt. Läs mer i guiden {a('mossa-pa-taket.html','mossa på taket')}."], muted=True, sid="betong")
     + fig("takmalning-betongpannor", "Betongpannor där halva ytan är rengjord och målad med svart takfärg")
     + sec("Vad kostar takmålning?", [
@@ -1140,11 +1140,11 @@ page(file="villatak.html", localbiz=True,
         f"För prisintervall, se {a('vad-kostar-takbyte.html','vad kostar ett takbyte')} och {a('vad-kostar-takrenovering.html','vad kostar en takrenovering')}."], sid="kostnad", muted=True)
     + sec_split("Trygghet och total entreprenad", [
         "Vi är ett registrerat aktiebolag med F-skatt och ansvarsförsäkring, och våra hantverkare är anslutna till ID06. Du får alltid ett skriftligt avtal och en tydlig offert innan arbetet startar.",
-        "Utöver taket kan vi ta hand om hela villan som total entreprenad – behöver du samordna takbyte med fasad, fönster eller annan renovering håller vi ihop projektet åt dig."],
+        "Utöver taket kan vi ta hand om hela villan som totalentreprenad – behöver du samordna takbyte med fasad, fönster eller annan renovering håller vi ihop projektet åt dig."],
         "Därför är du trygg med oss", [
         "Registrerat AB med F-skatt och ansvarsförsäkring.","ID06 på hantverkarna.",
         "Gratis platsbesök och kostnadsförslag.","Skriftligt avtal och tydlig offert.",
-        "ROT-avdrag draget direkt på fakturan.","Total entreprenad – hela villan, inte bara taket."], muted=False)
+        "ROT-avdrag draget direkt på fakturan.","Totalentreprenad – hela villan, inte bara taket."], muted=False)
     + links_block("Villatak i ditt område", [
         ("taklaggare-sundbyberg.html","Villatak i Sundbyberg","Lokala takläggare i Sundbyberg."),
         ("taklaggare-bromma.html","Villatak i Bromma","Klassiska villaområden i västerort."),
@@ -1315,7 +1315,7 @@ LOC = {
      "Den salta, fuktiga havsluften ställer extra krav på plåt, beslag och infästningar – korrosion är betydligt vanligare här än inåt land. Vi väljer material, ytbehandling och rostskydd som klarar Lidingös kustklimat och ser noga över plåtdetaljer och avvattning.",
      "Många villor på Lidingö har utsatta lägen med både vind och sol, vilket sliter på ytskikt. Vid takbyte och plåtarbeten här prioriterar vi korrosionsbeständiga lösningar och täta anslutningar för lång livslängd.",
    ],
-   "items": ["Villatak i Lidingö villastad, Brevik, Käppala.","Materialval och rostskydd för salt havsluft.","Plåttak och korrosionsbeständiga lösningar."],
+   "items": ["Villatak på Lidingö villastad, Brevik, Käppala.","Materialval och rostskydd för salt havsluft.","Plåttak och korrosionsbeständiga lösningar."],
    "faq": [
      ("Varför är plåt extra utsatt på Lidingö?","Den salta havsluften påskyndar korrosion. Vi väljer korrosionsbeständig plåt och rätt ytbehandling så att taket håller trots kustklimatet."),
      ("Vilka delar av Lidingö arbetar ni i?","Hela Lidingö, bland annat Lidingö villastad, Mölna, Sticklinge, Käppala och Brevik."),
@@ -1414,7 +1414,7 @@ LOC_EXTRA = {
        "Järfälla har stora villa- och radhusområden från 1960–80-talet i Jakobsberg, Viksjö, Barkarby och Kallhäll. Radhusen har ofta låglutande tak med papp eller betongpannor, och de gemensamma plåtdetaljerna mellan husen är en vanlig läckagepunkt.",
        "I Viksjö och Kallhäll ligger många hus nära skog, vilket ger mer påväxt och fuktiga tak. Vi ser ofta att takfoten har för dålig ventilation, vilket ger fukt och mögel på vinden även när själva taket är tätt."]),
      ("Planera takprojektet i Järfälla", [
-       "Byter flera hus samtidigt blir resultatet enhetligt och anslutningarna mellan husen kan göras om ordentligt.",
+       "Byts taken på flera hus samtidigt blir resultatet enhetligt och anslutningarna mellan husen kan göras om ordentligt.",
        "Material- och kulörbyte på radhus och villor kräver normalt inget bygglov. Skyddade hus kräver lov – stäm av med Järfälla kommun vid osäkerhet."]),
    ],
    "faq": [
@@ -1432,9 +1432,9 @@ LOC_EXTRA = {
        "Även byte till plåt eller ny kulör kräver normalt inget bygglov för villor och radhus sedan 1 december 2025. Undantag är hus med skyddsbestämmelser – stäm av med Täby kommun om du är osäker."]),
    ],
    "faq": [
-     ("Är betongtaken i Gribbylund dags att byta?","Många är från 1970–80-talet med originalunderlag. En besiktning visar om omläggning räcker eller om pannorna också behöver bytas."),
+     ("Är det dags att byta betongtaken i Gribbylund?","Många är från 1970–80-talet med originalunderlag. En besiktning visar om omläggning räcker eller om pannorna också behöver bytas."),
      ("Hjälper ni samfälligheter i Täby?","Ja, vi lämnar offert och underlag för hela radhuslängor eller områden."),
-     ("Klarar taket vinden nära Stora Värtan?","Med rätt infästning av pannor, nock och plåt ja. Vi anpassar infästningen efter läget."),
+     ("Klarar taket vinden nära Stora Värtan?","Med rätt infästning av pannor, nock och plåt, ja. Vi anpassar infästningen efter läget."),
    ]},
  "Danderyd": {
    "secs": [
@@ -1453,7 +1453,7 @@ LOC_EXTRA = {
  "Lidingö": {
    "secs": [
      ("Vanliga tak och problem på Lidingö", [
-       "Lidingö har allt från villor från 1905–1930 i Lidingö villastad och Brevik till nybyggda hus i Gåshaga från 2000-talet. Äldre hus har ofta tegel eller falsad plåt, medan nyare villor har betongpannor eller plåt.",
+       "Lidingö har allt från villor från 1905–1930 på Lidingö villastad och Brevik till nybyggda hus i Gåshaga från 2000-talet. Äldre hus har ofta tegel eller falsad plåt, medan nyare villor har betongpannor eller plåt.",
        "Läget vid vattnet påverkar taken. Salt luft från Saltsjön och Lilla Värtan påskyndar korrosion på plåt, skruvar och beslag, och vinden från vattnet ställer krav på infästning. Vi väljer korrosionsbeständig plåt och fästelement för havsnära hus."]),
      ("Planera takprojektet på Lidingö", [
        "Många tomter på Lidingö är kuperade och ligger i slänt, vilket påverkar hur ställning och lift kan placeras. Vi gör alltid ett platsbesök innan vi planerar etableringen.",
@@ -1800,7 +1800,7 @@ DAL = {
    "intro": "Falun är Dalarnas residensstad, känd för koppargruvan och den faluröda färgen, med gott om äldre trähus och kulturhistoriskt värdefulla miljöer. Vi hjälper villaägare i bland annat Britsarvet, Källviken, Herrhagen och Främby med takbyte och takrenovering.",
    "paras": [
      "Falu koppargruva och trähusbebyggelsen i Elsborg och Östanfors är världsarv, och stora delar av Falun präglas av äldre trävillor med branta sadeltak. På sådana hus är det avgörande att bevara takets uttryck och proportioner vid ett byte, samtidigt som vi förnyar underlag, plåt och avvattning.",
-     "Faluns läge i Dalarna innebär kalla, snörika vintrar. Tegel- och betongpannor utsätts för upprepade frys- och töcykler som kan spränga sprickor, och snötryck belastar konstruktionen. Vi prioriterar täta anslutningar, rätt underlagspapp och snörasskydd som skyddar entréer och gångytor.",
+     "Faluns läge i Dalarna innebär kalla, snörika vintrar. Tegel- och betongpannor utsätts för upprepade frys- och töcykler som kan orsaka sprickor, och snötryck belastar konstruktionen. Vi prioriterar täta anslutningar, rätt underlagspapp och snörasskydd som skyddar entréer och gångytor.",
      "I områden som Britsarvet, Herrhagen och Hälsinggården finns villor från olika epoker, medan Främby och Källviken har inslag av nyare hus. Vi anpassar åtgärder och material efter husets ålder – från varsam omläggning på äldre trävillor till moderna plåtlösningar på lägre lutningar.",
    ],
    "items": ["Varsamt takbyte på Faluns äldre trävillor.","Material som tål frys–tö och snötryck.","Villatak i Britsarvet, Källviken, Herrhagen, Främby."],
@@ -2190,7 +2190,7 @@ article("vad-kostar-takbyte.html",
    ("p","Arbetskostnaden är det som takläggarna gör på plats: rivning av det gamla taket, ny underlagspapp, läkt, läggning av pannor eller plåt och plåtarbeten kring nock, skorsten och genomföringar. Material, utrustning och resor räknas inte som arbete och ger inget ROT-avdrag, enligt Skatteverket."),
    ("p","Hur stor del av totalpriset som är arbete varierar mellan tak. Ett brant tak med många kupor och ränndalar tar fler arbetstimmar än ett enkelt sadeltak av samma storlek, och plåttak har en annan fördelning än pannor. Därför ska arbete och material alltid stå på egna rader i offerten – annars går det varken att jämföra offerter eller räkna ROT rätt."),
    ("h2","Så räknas ROT-avdraget på ett takbyte"),
-   ("p",f"Som villaägare får du normalt ROT-avdrag på <strong>arbetskostnaden</strong> – inte på material, utrustning eller resor. Under 2026 är avdraget 30 % av arbetskostnaden, med ett tak på 50 000 kr per person och år. Äger ni huset två kan ni alltså få upp till 100 000 kr tillsammans. Avdraget görs direkt på fakturan. Läs mer i {a('rot-avdrag-takarbete.html','ROT-avdrag för takarbete')}."),
+   ("p",f"Som villaägare får du normalt ROT-avdrag på <strong>arbetskostnaden</strong> – inte på material, utrustning eller resor. Under 2026 är avdraget 30 % av arbetskostnaden, med ett tak på 50 000 kr per person och år. Äger ni huset tillsammans kan ni alltså få upp till 100 000 kr tillsammans. Avdraget görs direkt på fakturan. Läs mer i {a('rot-avdrag-takarbete.html','ROT-avdrag för takarbete')}."),
    ("p","Räkneexempel: är arbetskostnaden i offerten 120 000 kr blir ROT-avdraget 30 % av det, alltså 36 000 kr – under taket på 50 000 kr för en ägare. Du betalar då 84 000 kr för arbetet, plus material och övriga kostnader."),
    ("h3","Räkna ut ditt ROT-avdrag"),
    ("html",ROT_TOOL),
@@ -2331,7 +2331,7 @@ article("sa-valjer-du-taklaggare.html",
   [("takbesiktning.html","Takbesiktning","Bra underlag inför offertjämförelse."),
    ("om-oss.html","Om oss","Så arbetar vi."),
    ("villatak.html","Tak på villa","Komplett guide till villatak.")],
-  faq=[("Ska jag välja billigaste offerten?","Inte automatiskt. Jämför vad som ingår. En billig offert som saknar underlagsbyte eller plåtarbeten kan bli dyrare totalt.")],
+  faq=[("Ska jag välja den billigaste offerten?","Inte automatiskt. Jämför vad som ingår. En billig offert som saknar underlagsbyte eller plåtarbeten kan bli dyrare totalt.")],
   badge="Checklista", read="4 min")
 
 article("bygglov-takbyte.html",
@@ -2416,7 +2416,7 @@ article("fuktskada-mogel-vind.html",
    ("ul",["Mörka fläckar eller påväxt på undertak och takstolar.","Mögellukt på vinden.",
           "Fuktfläckar och missfärgningar.","Frost eller kondens på undersidan av taket vintertid."]),
    ("p",f"Åtgärden börjar med att hitta källan – ofta ett {a('taklackage.html','takläckage')} eller ventilationsproblem. Vi gör en {a('takbesiktning.html','takbesiktning')} och åtgärdar orsaken. Rätt {a('vindsisolering.html','vindsisolering')} och ventilation minskar risken framåt."),
-   ("tips","Måla eller sanera aldrig över mögel utan att åtgärda fuktkällan först – då kommer det tillbaka.")],
+   ("tips","Måla aldrig över mögel och sanera inte utan att åtgärda fuktkällan först – då kommer det tillbaka.")],
   [("takbesiktning.html","Takbesiktning","Hitta fuktkällan."),
    ("vindsisolering.html","Vindsisolering","Rätt isolering och ventilation."),
    ("taklackage.html","Takläckage","Vanlig orsak till vindsfukt.")],
@@ -2429,7 +2429,7 @@ article("mossa-pa-taket.html",
   "Mossa på taket – behandling och förebyggande",
   "Mossa på taket är vanligt i skuggiga, trädnära lägen. Här förklarar vi när mossan är ett problem och hur du tar bort den utan att skada taket.",
   [("p","Mossa och alger trivs på fuktiga, beskuggade takytor. Utöver det estetiska håller mossan kvar fukt, kan lyfta pannor och försämra avvattningen – vilket på sikt sliter på taket."),
-   ("h2","Är mossa skadligt?"),
+   ("h2","Är mossa skadlig?"),
    ("p","Måttlig påväxt är sällan akut, men lämnad över tid kan mossan bidra till fuktskador och frostsprängning i pannor. På plåttak kan den påskynda korrosion. Regelbunden kontroll och rengöring lönar sig."),
    ("h2","Så tar du bort mossa"),
    ("ul",["Skonsam borttagning – undvik högtryck som skadar ytskiktet.",
@@ -2506,7 +2506,7 @@ article("taksakerhet-snorasskydd.html",
   "Taksäkerhet – snörasskydd, takstege & glidskydd | Geal Entreprenad AB",
   "Taksäkerhet: snörasskydd, takstege, nockräcke och glidskydd. Lagkrav och skydd för sotare, hantverkare och förbipasserande. Montering i Stockholm.",
   "Taksäkerhet – snörasskydd och takstege",
-  "Taksäkerhet handlar om att skydda både de som arbetar på taket och de som rör sig runt huset. Här är vad som gäller och vad som ofta krävs.",
+  "Taksäkerhet handlar om att skydda både dem som arbetar på taket och dem som rör sig runt huset. Här är vad som gäller och vad som ofta krävs.",
   [("p","Det finns krav på taksäkerhet för att sotare och hantverkare ska kunna arbeta säkert, och för att snö och is inte ska rasa ner på människor nedanför. Kraven beror på takets höjd och lutning."),
    ("h2","Vanliga taksäkerhetsdetaljer"),
    ("ul",["<strong>Snörasskydd</strong> – hindrar snö och is från att rasa ner.",
@@ -2703,11 +2703,11 @@ article("var-checklista-tak.html",
           f"Titta efter {a('mossa-pa-taket.html','mossa och påväxt')}.",
           f"Kontrollera vinden efter {a('fuktskada-mogel-vind.html','fukt och kondens')}.",
           "Notera fuktfläckar i undertak."]),
-   ("h2","När kalla in proffs?"),
-   ("p",f"Ser du flera tecken samtidigt, eller är osäker, boka en {a('takbesiktning.html','takbesiktning')}. Då får du en tydlig bild inför sommaren och kan planera ev. {a('takrenovering.html','renovering')} i god tid."),
+   ("h2","När ska man kalla in proffs?"),
+   ("p",f"Ser du flera tecken samtidigt, eller är du osäker, boka en {a('takbesiktning.html','takbesiktning')}. Då får du en tydlig bild inför sommaren och kan planera ev. {a('takrenovering.html','renovering')} i god tid."),
    ("tips","Gör vårkontrollen till en rutin – tio minuters översyn kan spara dig ett stort läckage längre fram.")],
   [("takbesiktning.html","Takbesiktning","Boka efter vintern."),
-   ("takarbete-vintern.html","Takarbete på vintern","Vad som gäller kalla månader."),
+   ("takarbete-vintern.html","Takarbete på vintern","Vad som gäller under kalla månader."),
    ("hangrannor-stupror.html","Hängrännor & stuprör","Rensa avvattningen.")],
   badge="Säsong", read="4 min")
 
@@ -2731,11 +2731,11 @@ page(file="faq.html",
     ("Hur lång tid tar ett takbyte?","De flesta villatakbyten tar cirka 1–2 veckor beroende på takets storlek, väder och eventuella underliggande skador. Du får en preliminär tidplan i offerten."),
     ("Behöver jag byta hela taket eller räcker en renovering?","Det beror på skicket. Om grundkonstruktionen är sund kan en takrenovering räcka. En takbesiktning ger svar innan du beslutar."),
     ("Lämnar ni garanti på arbetet?","Ja, vi lämnar garanti enligt lag (konsumenttjänstlagen). Villkoren för ditt projekt står i offert och avtal."),
-    ("Är offert och platsbesök kostnadsfritt?","Ja, vi erbjuder gratis platsbesök och kostnadsförslag. Du binder dig inte till något genom att begära offert."),
+    ("Är offert och platsbesök kostnadsfria?","Ja, vi erbjuder gratis platsbesök och kostnadsförslag. Du binder dig inte till något genom att begära offert."),
     ("Vilka områden arbetar ni i?","Vi utgår från Bromma och arbetar i alla stadsdelar i Stockholm och i kranskommunerna – från Sundbyberg, Solna och Hässelby till Huddinge, Värmdö och Österåker."),
     ("Behövs bygglov för takbyte?","Normalt inte för villa eller radhus: sedan 1 december 2025 krävs inget bygglov för att byta takmaterial eller kulör på en- och tvåbostadshus. Undantaget är särskilt kulturhistoriskt värdefulla hus och områden."),
     ("Har ni försäkring och F-skatt?","Ja, vi är ett registrerat aktiebolag med F-skatt och ansvarsförsäkring, och våra hantverkare är anslutna till ID06."),
-    ("Kan ni ta hand om hela renoveringen?","Ja, vi utför även total entreprenad och kan samordna taket med fasad, fönster och annan renovering av villan.")])
+    ("Kan ni ta hand om hela renoveringen?","Ja, vi utför även totalentreprenad och kan samordna taket med fasad, fönster och annan renovering av villan.")])
 
 _pol_blocks = [
   ("p", f"<em>Senast uppdaterad {TODAY}.</em>"),
@@ -2752,7 +2752,7 @@ _pol_blocks = [
   ("p","Vi säljer aldrig dina uppgifter. Vi kan dela uppgifter med Skatteverket (för ROT-avdrag) och med leverantörer som hjälper oss med t.ex. IT och bokföring, vilka då behandlar uppgifterna för vår räkning."),
   ("h2","Cookies och tredjepartstjänster"),
   ("p","Nödvändiga funktioner på webbplatsen kräver inga cookies, och typsnitt och bilder laddas från vår egen server. På kontaktsidan visas en inbäddad karta från OpenStreetMap som kan ta emot din IP-adress när kartan laddas."),
-  ("p","För statistik och marknadsföring använder vi Google Analytics 4 och Meta-pixel. Dessa laddas <strong>endast om du aktivt samtycker</strong> i vår cookie-banner (Consent Mode v2, standardläge nekat). Väljer du \"Endast nödvändiga\" laddas ingen mät- eller marknadsföringscookie. Du kan när som helst ändra dig genom att rensa webbplatsens lagring i din webbläsare."),
+  ("p","För statistik och marknadsföring använder vi Google Analytics 4 och Meta-pixel. Dessa laddas <strong>endast om du aktivt samtycker</strong> i vår cookie-banner (Consent Mode v2, standardläge nekat). Väljer du ”Endast nödvändiga” laddas ingen mät- eller marknadsföringscookie. Du kan när som helst ändra dig genom att rensa webbplatsens lagring i din webbläsare."),
   ("h2","Dina rättigheter"),
   ("ul",["Få tillgång till de uppgifter vi har om dig.","Begära rättelse av felaktiga uppgifter.","Begära radering eller begränsning av behandlingen.","Invända mot behandlingen och begära dataportabilitet.","Lämna klagomål till Integritetsskyddsmyndigheten (IMY)."]),
   ("p","Vill du utöva någon av dina rättigheter kontaktar du oss på <a class=\"text-link\" href=\"mailto:info@villatakservice.se\">info@villatakservice.se</a>."),
@@ -2799,15 +2799,15 @@ BYGG_CRUMB = [("Hem","/"),("Bygg & Renovering","bygg.html")]
 
 page(file="bygg.html", localbiz=True,
   title="Bygg & Renovering i Stockholm – tillbyggnad och renovering",  # 11.11 (d54ee25c): byggfirma.html äger «total entreprenad»
-  description="Vi bygger och renoverar hela villan: total entreprenad, villarenovering, tillbyggnad, attefallshus och nybyggnad i Stockholm. Begär kostnadsfri offert.",
+  description="Vi bygger och renoverar hela villan: totalentreprenad, villarenovering, tillbyggnad, attefallshus och nybyggnad i Stockholm. Begär kostnadsfri offert.",
   h1="Bygg & Renovering i Stockholm",
   crumbs=BYGG_CRUMB,
-  cta=("Planerar du ett byggprojekt?","Vi tar hela villan – från tak till total entreprenad. Begär en kostnadsfri offert."),
+  cta=("Planerar du ett byggprojekt?","Vi tar hela villan – från tak till totalentreprenad. Begär en kostnadsfri offert."),
   body=hero("Bygg & Renovering i Stockholm",
-    "Geal Entreprenad AB gör mer än tak. Vi tar hela villan som total entreprenad – renovering, tillbyggnad, attefallshus och nybyggnad – med en kontakt genom hela projektet.",
+    "Geal Entreprenad AB gör mer än tak. Vi tar hela villan som totalentreprenad – renovering, tillbyggnad, attefallshus och nybyggnad – med en kontakt genom hela projektet.",
     BYGG_CRUMB)
     + sec("En byggpartner för hela villan", [
-        "Att samordna flera hantverkare själv är krävande. Som total entreprenör håller vi ihop planering, hantverk och tidplan åt dig – oavsett om det gäller en renovering, en tillbyggnad eller ett helt nytt hus.",
+        "Att samordna flera hantverkare själv är krävande. Som totalentreprenör håller vi ihop planering, hantverk och tidplan åt dig – oavsett om det gäller en renovering, en tillbyggnad eller ett helt nytt hus.",
         f"Vi kombinerar vår takkompetens med bredare byggarbeten, vilket gör att du kan samordna t.ex. {a('takbyte.html','takbyte')} med fasad, fönster och andra åtgärder i samma projekt."])
     + links_block("Våra byggtjänster", [
         ("byggfirma.html","Byggfirma – total entreprenad","En entreprenör för hela projektet."),
@@ -2822,22 +2822,22 @@ page(file="bygg.html", localbiz=True,
         ("hyra-taklaggare.html","Hyra takläggare","Bemanning bygg: takläggare, plåtslagare och byggarbetare.")]
         + [(f, TJ[f]["h1"], TJ[f]["card"]) for f, d in TJ.items() if d["kind"] == "hub"], muted=False),
   faq=[
-    ("Vad betyder total entreprenad?","Att en entreprenör ansvarar för hela projektet – projektering, hantverk och samordning – så att du bara har en kontakt och ett avtal."),
+    ("Vad betyder totalentreprenad?","Att en entreprenör ansvarar för hela projektet – projektering, hantverk och samordning – så att du bara har en kontakt och ett avtal."),
     ("Gör ni både tak och övrig bygg?","Ja. Vi startade med tak och gör i dag även renovering, tillbyggnad, attefallshus och nybyggnad, ofta i samma projekt."),
     ("Kan jag få ROT-avdrag?","ROT gäller arbete på befintlig bostad, till exempel renovering. Nybyggnad ger inte ROT, men en tillbyggnad kan ge det om den sitter ihop med husets yttervägg till minst 75 procent eller har en dörr emellan. Vi reder ut vad som gäller i din offert.")])
 
-page(file="byggfirma.html", service=True, service_type="Total entreprenad / byggfirma",
+page(file="byggfirma.html", service=True, service_type="Totalentreprenad / byggfirma",
   title="Byggfirma i Stockholm – total entreprenad för villa | Geal Entreprenad AB",
-  description="Byggfirma i Stockholm för total entreprenad: en entreprenör för hela villaprojektet – renovering, tillbyggnad och nybyggnad. Kostnadsfri offert.",
-  h1="Byggfirma i Stockholm – total entreprenad",
+  description="Byggfirma i Stockholm för totalentreprenad: en entreprenör för hela villaprojektet – renovering, tillbyggnad och nybyggnad. Kostnadsfri offert.",
+  h1="Byggfirma i Stockholm – totalentreprenad",
   crumbs=BYGG_CRUMB+[("Byggfirma","byggfirma.html")],
   cta=("Söker du en byggfirma i Stockholm?","Vi tar helheten som total entreprenör – begär en kostnadsfri offert."),
   body=hero("Byggfirma i Stockholm – total entreprenad",
-    "Som byggfirma och total entreprenör tar vi ansvar för hela ditt villaprojekt – en kontakt, ett avtal, en tidplan. Du slipper samordna flera hantverkare själv.",
+    "Som byggfirma och totalentreprenör tar vi ansvar för hela ditt villaprojekt – en kontakt, ett avtal, en tidplan. Du slipper samordna flera hantverkare själv.",
     BYGG_CRUMB+[("Byggfirma","byggfirma.html")],
     [("#vad","Total entreprenad"),("#ingar","Vad ingår"),("#faq","Vanliga frågor")])
     + sec("Vad är total entreprenad?", [
-        "Vid total entreprenad ansvarar vi för både projektering och utförande. Vi tar fram lösning, kalkyl och tidplan, anlitar och samordnar rätt yrkespersoner och levererar ett färdigt resultat enligt avtal.",
+        "Vid totalentreprenad ansvarar vi för både projektering och utförande. Vi tar fram lösning, kalkyl och tidplan, anlitar och samordnar rätt yrkespersoner och levererar ett färdigt resultat enligt avtal.",
         f"Det passar allt från {a('villarenovering.html','villarenovering')} och {a('tillbyggnad.html','tillbyggnad')} till {a('nybyggnad-villa.html','nybyggnad')} – och kan självklart inkludera {a('takbyte.html','tak')}."], sid="vad")
     + sec_split("Vad ingår när du anlitar oss", [
         "Du får en tydlig offert med omfattning, material och tidplan innan start, löpande återkoppling under arbetet och en genomgång vid avslut.",
@@ -2858,7 +2858,7 @@ page(file="byggfirma.html", service=True, service_type="Total entreprenad / bygg
         ("tillbyggnad.html","Tillbyggnad","Utöka boytan."),
         ("nybyggnad-villa.html","Nybyggnad","Bygg nytt från grunden.")], muted=not TJ_DISTRICTS.get("byggforetag")),
   faq=[
-    ("Vad kostar en byggfirma / total entreprenad?","Det beror helt på projektets omfattning. Vi erbjuder gratis platsbesök och kostnadsförslag och lämnar ett fast pris efter genomgång."),
+    ("Vad kostar en byggfirma / totalentreprenad?","Det beror helt på projektets omfattning. Vi erbjuder gratis platsbesök och kostnadsförslag och lämnar ett fast pris efter genomgång."),
     ("Tar ni bygglovet?","Vi hjälper till med bygglovsunderlag och ritningar; själva ansökan görs till kommunen och vi guidar dig genom den."),
     ("Har ni försäkring och F-skatt?","Ja, vi är ett registrerat AB med F-skatt och ansvarsförsäkring, och våra hantverkare är anslutna till ID06.")])
 
@@ -2908,12 +2908,12 @@ page(file="hyra-taklaggare.html", service=True,
 
 page(file="villarenovering.html", service=True, service_type="Villarenovering",
   title="Villarenovering i Stockholm – totalrenovering av villa | Geal Entreprenad AB",
-  description="Villarenovering i Stockholm: kök, badrum, fasad eller totalrenovering med ROT-avdrag. Total entreprenad från en byggpartner. Kostnadsfri offert.",
+  description="Villarenovering i Stockholm: kök, badrum, fasad eller totalrenovering med ROT-avdrag. Totalentreprenad från en byggpartner. Kostnadsfri offert.",
   h1="Villarenovering i Stockholm",
   crumbs=BYGG_CRUMB+[("Villarenovering","villarenovering.html")],
   cta=("Ska du renovera villan?","Vi tar helheten och drar av ROT direkt på fakturan. Begär offert."),
   body=hero("Villarenovering i Stockholm",
-    "Från enstaka rum till totalrenovering – vi renoverar villor i hela Stockholm som total entreprenad. En kontakt för hela projektet och ROT-avdrag på arbetet.",
+    "Från enstaka rum till totalrenovering – vi renoverar villor i hela Stockholm som totalentreprenad. En kontakt för hela projektet och ROT-avdrag på arbetet.",
     BYGG_CRUMB+[("Villarenovering","villarenovering.html")],
     [("#nar","När renovera"),("#ingar","Vad vi gör"),("#faq","Vanliga frågor")])
     + sec("Total- eller delrenovering?", [
@@ -2929,7 +2929,7 @@ page(file="villarenovering.html", service=True, service_type="Villarenovering",
     + rot_box("Villarenovering på befintlig bostad ger normalt rätt till ROT-avdrag på arbetskostnaden.")
     + (tj_list_html("Totalrenovering per område", TJ_DISTRICTS["totalrenovering"], muted=True, sid="omraden") if TJ_DISTRICTS.get("totalrenovering") else "")
     + links_block("Relaterat", [
-        ("byggfirma.html","Total entreprenad","En entreprenör för hela renoveringen."),
+        ("byggfirma.html","Totalentreprenad","En entreprenör för hela renoveringen."),
         ("tillbyggnad.html","Tillbyggnad","Kombinera renovering med mer yta."),
         ("takrenovering.html","Takrenovering","Renovera taket samtidigt.")], muted=not TJ_DISTRICTS.get("totalrenovering")),
   faq=[
@@ -2939,7 +2939,7 @@ page(file="villarenovering.html", service=True, service_type="Villarenovering",
 
 page(file="tillbyggnad.html", service=True, service_type="Tillbyggnad",
   title="Tillbyggnad av villa i Stockholm – bygga till hus | Geal Entreprenad AB",
-  description="Tillbyggnad av villa i Stockholm: bygga till eller bygga ut huset för mer boyta. Vi hjälper med bygglov, projektering och byggnation. Kostnadsfri offert.",
+  description="Tillbyggnad av villa i Stockholm: bygga till eller bygga ut huset för mer boyta. Vi hjälper till med bygglov, projektering och byggnation. Kostnadsfri offert.",
   h1="Tillbyggnad av villa i Stockholm",
   crumbs=BYGG_CRUMB+[("Tillbyggnad","tillbyggnad.html")],
   cta=("Vill du bygga till villan?","Vi hjälper dig från idé och bygglov till färdig tillbyggnad. Begär offert."),
@@ -2966,7 +2966,7 @@ page(file="tillbyggnad.html", service=True, service_type="Tillbyggnad",
     + (tj_list_html("Tillbyggnad per område", TJ_DISTRICTS["tillbyggnad"], muted=True, sid="omraden") if TJ_DISTRICTS.get("tillbyggnad") else "")
     + links_block("Relaterat", [
         ("attefallshus.html","Attefallshus","Fristående yta utan bygglov."),
-        ("byggfirma.html","Total entreprenad","Vi tar hela projektet."),
+        ("byggfirma.html","Totalentreprenad","Vi tar hela projektet."),
         ("nybyggnad-villa.html","Nybyggnad","Bygga nytt hus."),
         ("attefallshus-regler.html","Attefallsregler","Vad som gäller utan bygglov.")], muted=not TJ_DISTRICTS.get("tillbyggnad")),
   faq=[
@@ -3030,7 +3030,7 @@ page(file="attefallshus.html", service=True, service_type="Attefallshus",
 
 page(file="nybyggnad-villa.html", service=True, service_type="Nybyggnad villa",
   title="Bygga villa i Stockholm – nyckelfärdigt hus | Geal Entreprenad AB",
-  description="Bygga villa i Stockholm – nyckelfärdigt hus från grunden. Vi tar helheten som total entreprenör: projektering, bygglov och byggnation. Kostnadsfri offert.",
+  description="Bygga villa i Stockholm – nyckelfärdigt hus från grunden. Vi tar helheten som totalentreprenör: projektering, bygglov och byggnation. Kostnadsfri offert.",
   h1="Bygga villa i Stockholm – nyckelfärdigt",
   howto=("Från ritning till inflyttning – så bygger vi din villa", [
     ("Genomgång","Vi går igenom dina önskemål, tomt och budget."),
@@ -3040,7 +3040,7 @@ page(file="nybyggnad-villa.html", service=True, service_type="Nybyggnad villa",
   crumbs=BYGG_CRUMB+[("Nybyggnad","nybyggnad-villa.html")],
   cta=("Vill du bygga nytt hus?","Vi bygger villa från grunden som total entreprenör. Begär en kostnadsfri genomgång."),
   body=hero("Bygga villa i Stockholm – nyckelfärdigt",
-    "Drömmer du om ett nytt hus? Vi bygger villor från grunden i Stockholm som total entreprenör – från ritning och bygglov till nyckelfärdigt och inflyttningsklart.",
+    "Drömmer du om ett nytt hus? Vi bygger villor från grunden i Stockholm som totalentreprenör – från ritning och bygglov till nyckelfärdigt och inflyttningsklart.",
     BYGG_CRUMB+[("Nybyggnad","nybyggnad-villa.html")],
     [("#nyckelfardigt","Nyckelfärdigt"),("#process","Process"),("#faq","Vanliga frågor")], trust=["Gratis besök och kostnadsförslag", "Nyckelfärdigt från grund till inflyttning"])
     + sec("Nyckelfärdigt hus – vad innebär det?", [
@@ -3060,11 +3060,11 @@ page(file="nybyggnad-villa.html", service=True, service_type="Nybyggnad villa",
     + links_block("Relaterat", [
         ("attefallshus.html","Attefallshus","Mindre nybyggnad utan bygglov."),
         ("tillbyggnad.html","Tillbyggnad","Utöka befintligt hus."),
-        ("byggfirma.html","Total entreprenad","En kontakt för hela bygget."),
+        ("byggfirma.html","Totalentreprenad","En kontakt för hela bygget."),
         ("vad-kostar-bygga-hus.html","Vad kostar det att bygga hus?","Vad som påverkar kostnaden."),
         ("fritidshus.html","Fritidshus","Bygga fritidshus.")]),
   faq=[
-    ("Bygger ni nyckelfärdigt?","Ja, vi tar helheten som total entreprenör – från ritning och bygglov till inflyttningsklart hus."),
+    ("Bygger ni nyckelfärdigt?","Ja, vi tar helheten som totalentreprenör – från ritning och bygglov till inflyttningsklart hus."),
     ("Hur lång tid tar det att bygga en villa?","Det beror på storlek, bygglovstider och markförhållanden. Vi ger en realistisk tidplan i offerten."),
     ("Får jag ROT för att bygga nytt?","Nej, ROT gäller inte nybyggnation. Det gäller renovering och underhåll av befintlig bostad.")])
 
@@ -3129,7 +3129,7 @@ page(file="fritidshus.html", service=True, service_type="Bygga fritidshus",
     + links_block("Relaterat", [
         ("nybyggnad-villa.html","Bygga villa","Nyckelfärdigt permanenthus."),
         ("attefallshus.html","Attefallshus","Mindre komplementbyggnad."),
-        ("byggfirma.html","Total entreprenad","En kontakt för hela bygget.")]),
+        ("byggfirma.html","Totalentreprenad","En kontakt för hela bygget.")]),
   faq=[
     ("Bygger ni nyckelfärdiga fritidshus?","Ja, vi bygger nyckelfärdigt – från ritning och bygglov till inflyttningsklart – och även platsbyggt efter dina önskemål."),
     ("Behöver jag bygglov för fritidshus?","Ja, ett fritidshus kräver normalt bygglov. Mindre komplementbyggnader (tidigare attefallshus/friggebod) kan byggas utan bygglov. Vi hjälper dig bedöma."),
@@ -3173,7 +3173,7 @@ article("falsat-plattak.html",
    ("h2","Fördelar och nackdelar"),
    ("ul",["+ Låg vikt och lång livslängd (ofta 40–50 år).","+ Fungerar på låga taklutningar.",
           "+ Rent, tidlöst uttryck.","– Kräver skickligt plåtslageri för täta falsar.",
-          "– Högre hantverksmoment än pannor."]),
+          "– Fler hantverksmoment än pannor."]),
    ("h2","När passar falsat plåttak?"),
    ("p",f"Det passar villor med lägre lutning, äldre hus där uttrycket ska bevaras, och där man vill ha ett underhållssnålt tak. Jämför material i {a('tegel-betong-plattak.html','tegel vs betong vs plåt')} och se livslängd i {a('takmaterial-livslangd.html','livslängd per takmaterial')}."),
    ("p",f"Vill du installera eller renovera ett falsat plåttak hjälper vi dig – se {a('plattak.html','plåttak')}. Kan målas om vid behov, se {a('mala-plattak.html','måla plåttak')}."),
@@ -3242,7 +3242,7 @@ article("vad-kostar-bygga-hus.html",
    ("cta",("Vill du veta vad ditt husbygge kostar?","Boka en genomgång så får du ett tydligt kostnadsförslag."))],
   [("nybyggnad-villa.html","Bygga villa","Nyckelfärdigt hus från grunden."),
    ("fritidshus.html","Bygga fritidshus","Nyckelfärdigt fritidshus."),
-   ("byggfirma.html","Total entreprenad","En entreprenör för hela bygget.")],
+   ("byggfirma.html","Totalentreprenad","En entreprenör för hela bygget.")],
   faq=[("Är nyckelfärdigt dyrare än att bygga själv?","Nyckelfärdigt kostar mer i entreprenad men sparar tid, risk och samordning. Att bygga mer själv sänker arbetskostnaden men kräver egen insats och kunskap."),
        ("Får jag ROT när jag bygger nytt?","Nej, ROT gäller inte nybyggnation, bara renovering av befintlig bostad.")],
   badge="Kostnad", read="5 min")
@@ -3422,7 +3422,7 @@ STATIC_PAGES = ["index.html","tjanster.html","om-oss.html","kontakt.html",
 
 import re as _re
 # Öar och innerstadsdelar tar "på": "på Lidingö", inte "i Lidingö" (men "i Lidingö stad/kommun").
-_PA = _re.compile(r'\b([Ii]) (Södermalm|Kungsholmen|Östermalm|Lidingö|Värmdö|Ekerö)\b(?! (?:kommun|stad|stads|centrum))')
+_PA = _re.compile(r'\b([Ii]) (Södermalm|Kungsholmen|Östermalm|Lidingö|Värmdö|Ekerö)\b(?! (?:kommun|stad|stads|centrum|villastad))')
 def fix_prep(html):
     # Gäller även title/alt/meta; URL:er innehåller inga "i <Ort>" med mellanslag.
     return _PA.sub(lambda m: ("På" if m.group(1) == "I" else "på") + " " + m.group(2), html)

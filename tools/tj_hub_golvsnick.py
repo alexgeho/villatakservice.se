@@ -83,7 +83,7 @@ PAGES_TJ = {
      "h2": "Golvslipning: slipa och lacka, olja eller såpa trägolvet",
      "paras": [
        "Ett massivt trägolv eller en parkett med tjockt slitskikt behöver sällan bytas. Repor, "
-       "gråa gångstråk och gammal gulnad lack slipas bort med maskin i flera steg, från grovt "
+       "grå gångstråk och gammal gulnad lack slipas bort med maskin i flera steg, från grovt "
        "till fint papper, och kanter och hörn tas med kantslip. Djupa hack, lösa stavar och "
        "springor åtgärdas innan finslipningen.",
        "Hur mycket som går att slipa beror på hur tjockt träet är ovanför spontens överkant. Vi "
@@ -206,7 +206,7 @@ PAGES_TJ = {
        "jobb är både och, till exempel en ny vägg som ska få dörr, foder och lister.",
        "Vi arbetar i villor, radhus och lägenheter i hela Stockholm, från Bromma där vi har vår "
        "bas till kranskommunerna. Ett snickeriarbete hänger ofta ihop med andra moment, och vi "
-       "samordnar dem som en total entreprenad med en kontaktperson. El och VVS i samma projekt "
+       "samordnar dem som en totalentreprenad med en kontaktperson. El och VVS i samma projekt "
        "utförs av installatörer med rätt behörighet för just de arbetena."],
      "aside": {"title": "Vanliga snickeriuppdrag",
                "items": ["Altan, trall och trappor ute",
@@ -350,7 +350,7 @@ PAGES_TJ = {
     ("tillbyggnad.html", "Tillbyggnad", "Mer yta i anslutning till huset."),
     ("attefallshus.html", "Attefallshus", "Fristående hus på tomten."),
     ("golvlaggning.html", "Golvläggning i Stockholm", "Parkett, trägolv och slipning."),
-    ("byggfirma.html", "Byggfirma i Stockholm", "Total entreprenad för villan."),
+    ("byggfirma.html", "Byggfirma i Stockholm", "Totalentreprenad för villan."),
   ],
 },
 }

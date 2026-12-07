@@ -124,7 +124,7 @@ TJ_SERVICES = {
   "fonsterbyte":       {"crumb": "Fönsterbyte", "service_type": "Fönsterbyte", "card": "Nya fönster och fönsterdörrar."},
   "takbyte":           {"crumb": "Takbyte", "service_type": "Takbyte", "card": "Byte av tegel-, betong- och plåttak."},
   "tillbyggnad":       {"crumb": "Tillbyggnad", "service_type": "Tillbyggnad", "card": "Mer boyta i samma hus."},
-  "byggforetag":       {"crumb": "Byggfirma", "service_type": "Byggföretag – total entreprenad", "card": "Total entreprenad för villan."},
+  "byggforetag":       {"crumb": "Byggfirma", "service_type": "Byggföretag – totalentreprenad", "card": "Totalentreprenad för villan."},
   # v15: deltjänster – 19.11: egna hubbar fasadmalning.html och tapetsering.html (utrullning av pilotmallen).
   "fasadmalning":      {"crumb": "Fasadmålning", "service_type": "Fasadmålning", "card": "Utvändig målning av fasaden."},
   "tapetsering":       {"crumb": "Tapetsering", "service_type": "Tapetsering", "card": "Ny tapet på väggarna."},

@@ -258,7 +258,7 @@ PAGES_TJ = {
     {"id": "vattenskada-sodermalm", "h2": "Vem svarar när det läcker?",
      "paras": [
        "Enligt " + _X.format(_BRL, "bostadsrättslagen") + " 7 kap. 12 § svarar du för reparationer på grund av en "
-       "vattenledningsskada bara om skadan har uppkommit genom vårdslöshet eller försummelse. Det gäller din egen, men "
+       "vattenledningsskada bara om skadan har uppkommit genom vårdslöshet eller försummelse. Det gäller dig själv, men "
        "också den som hör till hushållet, en gäst och någon som utför arbete i lägenheten för din räkning.",
        "Hantverkaren du anlitar räknas alltså in. Ett badrum byggt med fel fall mot brunnen eller en otät anslutning mot "
        "röret är därför inte bara en fråga mellan dig och företaget. Hos Geal utförs el och VVS av behöriga installatörer, "
@@ -280,7 +280,7 @@ PAGES_TJ = {
        "kulturhistoriskt värde. Som exempel visar museet Söderhallarna vid Medborgarplatsen, blåklassade sedan 2018.",
        "Museet påpekar att klassificeringen är ett expertutlåtande utan juridiskt skydd eller rättslig verkan. Prövningen "
        "görs av stadsbyggnadskontoret i detaljplan eller bygglov. För ett badrum innanför väggarna är det därför styrelsen "
-       "den du börjar med.",
+       "du börjar med.",
      ],
      "aside": None},
     {"id": "mer-sodermalm", "h2": "Badrummet och resten av lägenheten",
@@ -586,7 +586,7 @@ PAGES_TJ = {
     ("Boverket – Förvanskningsförbudet (PBL kunskapsbanken)", _BV_FORV),
     ("Stadsmuseet i Stockholm – Kulturhistorisk klassificering", _KLASS_SSM),
     ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering", _KLASS_SB),
-    ("Stockholms stad – Kulturhistorisk värdefull byggnad och område", _KULT_SB),
+    ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område", _KULT_SB),
     ("Stockholmskällan / Stadsmuseet – Stockholms Spår: Östermalmstorg (pdf)", _SSM.format("000105")),
     ("Stockholmskällan / Stadsmuseet – Stockholms Spår: Karlaplan (pdf)", _SSM.format("000079")),
     ("Stockholmskällan / Stadsmuseet – Stockholms Spår: Stadion (pdf)", _SSM.format("000047")),

@@ -88,7 +88,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Hägersten – kuperad tomt, stödmur, dränering",
   "description": "Byggföretag i Hägersten: bygga till på Mälarhöjdens kuperade villatomter – terräng, marklov, stödmurar, dränering och stadens krav på ritningar.",
   "h1": "Byggföretag i Hägersten",
-  "lead": "I Mälarhöjden följer gatorna terrängen. Den som bygger till, gör en ny entré eller lägger om marken runt huset på en kuperad tomt får därför ofta lika mycket arbete under mark som ovanför. Geal Entreprenad AB tar sådana projekt som total entreprenad, och här går vi igenom vad Stockholms stad kräver när marken ska ändras.",
+  "lead": "I Mälarhöjden följer gatorna terrängen. Den som bygger till, gör en ny entré eller lägger om marken runt huset på en kuperad tomt får därför ofta lika mycket arbete under mark som ovanför. Geal Entreprenad AB tar sådana projekt som totalentreprenad, och här går vi igenom vad Stockholms stad kräver när marken ska ändras.",
   "card": "Kuperad tomt, stödmur och dränering.",
   "sections": [
     {"id": "villastad-hagersten", "anchor": "Mälarhöjden",
@@ -181,7 +181,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Kista – uterum, altan och styrelsens tillstånd",
   "description": "Byggföretag i Kista: uterum, skärmtak och altan vid småhus i bostadsrättsförening – styrelsens tillstånd, 4,5-metersregeln och grannarnas medgivande.",
   "h1": "Byggföretag i Kista",
-  "lead": "Stadens vägledning beskriver inglasade uterum som en vanlig tillbyggnad i småhusområden som grannstadsdelarna Akalla och Husby. När huset är en bostadsrätt räcker det inte att reglerna i plan- och bygglagen är uppfyllda – föreningen ska också säga ja. Geal Entreprenad AB bygger tillbyggnader och altaner som total entreprenad, och här är ordningen i Kista.",
+  "lead": "Stadens vägledning beskriver inglasade uterum som en vanlig tillbyggnad i småhusområden som grannstadsdelarna Akalla och Husby. När huset är en bostadsrätt räcker det inte att reglerna i plan- och bygglagen är uppfyllda – föreningen ska också säga ja. Geal Entreprenad AB bygger tillbyggnader och altaner som totalentreprenad, och här är ordningen i Kista.",
   "card": "Uterum, altan och föreningens tillstånd.",
   "sections": [
     {"id": "smahus-kista", "anchor": "Småhusen",
@@ -276,7 +276,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Solna – ritningar, kontrollplan och slutbesked",
   "description": "Byggföretag i Solna: Solna stads krav på fackmannamässiga ritningar, kontrollplan och kontrollansvarig, prickmark i äldre planer och slutbeskedet.",
   "h1": "Byggföretag i Solna",
-  "lead": "Solna är en egen kommun med egna rutiner för bygglov, ritningar och kontroller. Ska villan byggas till, byggas om eller ersättas av ett nytt hus är det handlingarna och kontrollplanen som avgör hur snabbt ärendet går. Geal Entreprenad AB tar sådana projekt som total entreprenad, och här är vad Solna stad kräver från första ritning till slutbesked.",
+  "lead": "Solna är en egen kommun med egna rutiner för bygglov, ritningar och kontroller. Ska villan byggas till, byggas om eller ersättas av ett nytt hus är det handlingarna och kontrollplanen som avgör hur snabbt ärendet går. Geal Entreprenad AB tar sådana projekt som totalentreprenad, och här är vad Solna stad kräver från första ritning till slutbesked.",
   "card": "Ritningar, kontrollplan och slutbesked.",
   "sections": [
     {"id": "ritningar-solna", "anchor": "Ritningarna",
@@ -373,7 +373,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Sundbyberg – nytt hus, träd och regler i Duvbo",
   "description": "Byggföretag i Sundbyberg: nytt hus i riksintresset Duvbo, nya regler från december 2025, marklov för träd, byggbodar och frivilligt bygglov.",
   "h1": "Byggföretag i Sundbyberg",
-  "lead": "Duvbo är Sundbybergs villastad och ett riksintresse för kulturmiljövården, och där gäller andra regler än på andra villatomter i staden. Ska ett nytt hus byggas, ett gammalt ersättas eller trädgården göras om kring en tillbyggnad börjar arbetet hos stadens arkitekter. Geal Entreprenad AB tar sådana projekt som total entreprenad, och här är vad Sundbybergs stad kräver.",
+  "lead": "Duvbo är Sundbybergs villastad och ett riksintresse för kulturmiljövården, och där gäller andra regler än på andra villatomter i staden. Ska ett nytt hus byggas, ett gammalt ersättas eller trädgården göras om kring en tillbyggnad börjar arbetet hos stadens arkitekter. Geal Entreprenad AB tar sådana projekt som totalentreprenad, och här är vad Sundbybergs stad kräver.",
   "card": "Nytt hus, träd och regler i Duvbo.",
   "sections": [
     {"id": "duvbo-sundbyberg", "anchor": "Duvbo",
@@ -468,7 +468,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Vällingby – bygga till i riksintresset",
   "description": "Byggföretag i Vällingby: tillbyggnad, förråd och garage i riksintresset Vällingby–Råcksta – utökad lovplikt, Stadsmuseets bedömning och eternitskivor.",
   "h1": "Byggföretag i Vällingby",
-  "lead": "Mycket av det som numera är lovfritt på en villatomt kräver bygglov i Vällingby. Riksintresset för kulturmiljövården omfattar inte bara centrumet, och för de rad- och kedjehus som ligger inom det gäller utökad lovplikt. Geal Entreprenad AB tar tillbyggnader och ombyggnader som total entreprenad, och här går vi igenom vad Stockholms stad kräver innan något byggs till här.",
+  "lead": "Mycket av det som numera är lovfritt på en villatomt kräver bygglov i Vällingby. Riksintresset för kulturmiljövården omfattar inte bara centrumet, och för de rad- och kedjehus som ligger inom det gäller utökad lovplikt. Geal Entreprenad AB tar tillbyggnader och ombyggnader som totalentreprenad, och här går vi igenom vad Stockholms stad kräver innan något byggs till här.",
   "card": "Bygga till i riksintresset.",
   "sections": [
     {"id": "abc-vallingby", "anchor": "ABC-staden",
@@ -539,7 +539,7 @@ PAGES_TJ = {
   ],
   "sources": [
     _SB_VARSAM,
-    ("Stockholms stad – Kulturhistorisk värdefull byggnad och område", _SB + "bygga-nytt-och-bygga-till/kulturhistorisk-vardefull-byggnad-och-omrade/"),
+    ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område", _SB + "bygga-nytt-och-bygga-till/kulturhistorisk-vardefull-byggnad-och-omrade/"),
     _SB_KLASS,
     _SB_TILLBFRI,
     ("Stockholms stad – Komplementbyggnad (bygglovsbefriad)", _SB + "bygga-nytt-och-bygga-till/komplementbyggnad-bygglovsbefriad/"),
@@ -564,7 +564,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Älvsjö – byggrätt, äldre planer och planbesked",
   "description": "Byggföretag i Älvsjö: byggrätten i villastadens äldre stadsplaner, planenligt utgångsläge, planbesked när planen inte räcker och klimatdeklaration.",
   "h1": "Byggföretag i Älvsjö",
-  "lead": "I Älvsjö gäller på flera håll äldre stadsplaner som staden själv beskriver som generösa. En sådan plan kan tillåta mycket – men den har också sina egna villkor. Innan en tillbyggnad eller ett nytt hus ritas behöver byggrätten vara utredd. Geal Entreprenad AB tar sådana projekt som total entreprenad, och här är hur detaljplanen styr bygget i Älvsjö.",
+  "lead": "I Älvsjö gäller på flera håll äldre stadsplaner som staden själv beskriver som generösa. En sådan plan kan tillåta mycket – men den har också sina egna villkor. Innan en tillbyggnad eller ett nytt hus ritas behöver byggrätten vara utredd. Geal Entreprenad AB tar sådana projekt som totalentreprenad, och så här styr detaljplanen bygget i Älvsjö.",
   "card": "Byggrätt, gamla planer och planändring.",
   "sections": [
     {"id": "villastad-alvsjo", "anchor": "Villastaden",

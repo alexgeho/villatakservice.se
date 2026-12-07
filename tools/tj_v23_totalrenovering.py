@@ -118,7 +118,7 @@ PAGES_TJ = {
   "rot_h2": "ROT-avdrag för totalrenoveringen i Farsta",
   "rot": [
     "För ett småhus räknar Skatteverket bland annat att riva väggar och bygga om planlösningen, arbeta med tilläggsisolering, sätta kakel och klinker och göra förbättringsarbeten som rotarbete. Att bygga ett helt nytt hus eller riva ett hus ger inget avdrag, och större delen av den ursprungliga stommen ska behållas vid en ombyggnad.",
-    "Avdraget är högst 30 procent av arbetskostnaden och högst 50 000 kronor per person och år, och äger ni huset två kan båda göra avdrag. Material och resor ger inget avdrag.",
+    "Avdraget är högst 30 procent av arbetskostnaden och högst 50 000 kronor per person och år, och äger ni huset tillsammans kan båda göra avdrag. Material och resor ger inget avdrag.",
   ],
   "price_h2": "Vad påverkar priset för totalrenoveringen i Farsta?",
   "price": [

@@ -144,7 +144,7 @@ PAGES_TJ = {
     {"id": "sommarvillorna", "anchor": "Husen i Svinninge",
      "h2": "Fasspontpanel som målades med oljefärg",
      "paras": [
-       "Kulturmiljöprogrammet för Svinninge, som Österåkers kommun tog fram 2008 inför detaljplanearbetet, beskriver sommarvillorna i Nantes och Svinningeudd som tvåvånings hus av resvirke med fasader av liggande fasspontpanel. Panelen har artikulerade våningsband och fönsteromfattningar, taksprånget skjuter ut, och programmet konstaterar att panelen ursprungligen var målad med oljefärg.",
+       "Kulturmiljöprogrammet för Svinninge, som Österåkers kommun tog fram 2008 inför detaljplanearbetet, beskriver sommarvillorna i Nantes och Svinningeudd som tvåvåningshus av resvirke med fasader av liggande fasspontpanel. Panelen har artikulerade våningsband och fönsteromfattningar, taksprånget skjuter ut, och programmet konstaterar att panelen ursprungligen var målad med oljefärg.",
        "Riksantikvarieämbetet skriver att linoljefärg ända in på mitten av 1900-talet dominerade på trähus där rödfärg inte användes, och att den i dag mest används vid ommålning av tidigare oljefärgsmålade ytor. En rätt sammansatt och rätt struken linoljefärg har enligt handboken en livslängd på ungefär 15–20 år, men fönstersnickerier, vindskivor och sydfasader behöver målas om oftare.",
        "Därför börjar vi med att ta reda på vad som sitter på panelen i dag. Har den fått plastfärg i en senare omgång blir valet ett annat än om oljefärgen finns kvar under smutsen. Boverket påpekar att ett byte från linoljefärg till plastfärg kan bedömas påverka husets karaktärsdrag.",
      ],

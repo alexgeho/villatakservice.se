@@ -47,7 +47,7 @@ PAGES_TJ = {
     {"id": "lov-bromma", "h2": "Riksintressen och Stadsmuseets karta avgör lovet",
      "paras": [
        "Sedan 1 december 2025 krävs normalt inget bygglov för att byta kulör på ett en- eller tvåbostadshus, enligt Boverket. Undantagen är byggnader och områden med skyddsbestämmelser i detaljplan eller områdesbestämmelser, särskilt värdefulla byggnader och miljöer enligt plan- och bygglagen samt planer med utökad lovplikt. Att måla om i samma kulör räknas i regel som underhåll.",
-       "Stockholms stad skriver att du behöver söka lov för annars lovfria åtgärder om fastigheten ligger inom ett riksintresse för kulturmiljövården. I Bromma gäller det Norra och Södra Ängby, Olovslund och Ålstensgatan med sina 94 funkisradhus från 1932–33. Samma sak gäller om huset är markerat med blått eller grönt på Stadsmuseets klassificeringskarta. Är det gult eller grått och uppfyller inget av de andra kriterierna behövs normalt inget lov. Staden påpekar att kartan bara ger en första indikation och att alla hus ännu inte är inventerade.",
+       "Stockholms stad skriver att du behöver söka lov för annars lovfria åtgärder om fastigheten ligger inom ett riksintresse för kulturmiljövården. I Bromma gäller det Norra och Södra Ängby, Olovslund och Ålstensgatan med sina 94 funkisradhus från 1932–33. Samma sak gäller om huset är markerat med blått eller grönt på Stadsmuseets klassificeringskarta. Är det gult eller grått och uppfyller inget av de andra kriterierna behövs normalt inget lov. Staden påpekar att kartan bara ger en första indikation och att inte alla hus ännu är inventerade.",
        "För Södra Ängby finns dessutom en detaljplan från 1995 med skyddsbestämmelser för husens utformning. Söker du lov ska kulörerna anges i NCS, och även lovfria ändringar ska uppfylla plan- och bygglagens varsamhetskrav.",
      ],
      "aside": {"title": "Riksintressen i Bromma", "items": [
@@ -58,7 +58,7 @@ PAGES_TJ = {
        "Där vinden har inretts i efterhand möts ofta nyare skivor, äldre panel och snedtak, och varje yta kräver sin egen förbehandling. I trädgårdsstadsvillorna från 1920-talet kan dörrar, foder och lister bära många lager färg som behöver slipas eller rengöras innan nytt stryks. Ska rummen samtidigt få nya golv eller ändrad planlösning kan målningen ingå i en större " + _L.format("villarenovering.html", "villarenovering") + ".",
      ],
      "aside": None},
-    {"id": "lage", "h2": "Tallar och Mälarnära skugga",
+    {"id": "lage", "h2": "Tallar och mälarnära skugga",
      "paras": [
        "Vegetationen i trädgårdsstäderna dominerades från början av tall och ädellövträd, och Södra Ängby byggdes enligt stadens riksintressebeskrivning på en skogbevuxen höjd nära Mälaren. Fasader som ligger i skugga större delen av dagen torkar långsamt och får lättare påväxt, så tvätt och torktid behöver planeras in innan första strykningen.",
        "Väljer du linoljefärg anger Riksantikvarieämbetet maj till augusti som bästa period, med en fukthalt i träet på högst omkring 15 procent. Direkt solsken bör undvikas eftersom ytan kan torka för snabbt och bilda blåsor – bättre är att följa solen och stryka de sidor som redan har haft sol.",

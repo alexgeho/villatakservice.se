@@ -394,7 +394,7 @@ PAGES_TJ = {
   "title": "Golvslipning i Spånga – villornas breda originalgolv",
   "description": "Golvslipning i Spånga: breda originalgolv i villastädernas äldre villor, springor som växlar med årstiderna, hyvling mot slipning och sickling.",
   "h1": "Golvslipning i Spånga",
-  "lead": "I Spångas äldre villor ligger ibland de breda brädgolven kvar från byggåret, bucklig efter hundra år och med springor som växlar med årstiderna. Geal Entreprenad AB slipar, sicklar och lagar golv i villorna i Solhem, Bromsten och Flysta och hjälper dig att välja hur mycket av patinan som ska vara kvar.",
+  "lead": "I Spångas äldre villor ligger ibland de breda brädgolven kvar från byggåret, buckliga efter hundra år och med springor som växlar med årstiderna. Geal Entreprenad AB slipar, sicklar och lagar golv i villorna i Solhem, Bromsten och Flysta och hjälper dig att välja hur mycket av patinan som ska vara kvar.",
   "card": "Breda originalgolv och patina.",
   "sections": [
     {"id": "villorna-spanga", "anchor": "Villorna",

@@ -189,7 +189,7 @@ LOC_NEW = {
    "faq": [
      ("Vilka delar av Huddinge arbetar ni i?", "Hela kommunen, bland annat Stuvsta, Snättringe, Segeltorp, Fullersta, Trångsund, Skogås och Vårby."),
      ("Kan ni lägga falsat plåttak på en gammal villa i Stuvsta?", "Ja, falsad plåt passar väl på äldre villor och kan utformas så att husets stil bevaras."),
-     ("Mitt 70-talshus i Skogås har original betongpannor – vad gäller?", "Har taket inte lagts om sedan huset byggdes är underlagspappen oftast slut. En besiktning visar om pannorna kan återanvändas eller bör bytas."),
+     ("Mitt 70-talshus i Skogås har originalbetongpannor – vad gäller?", "Har taket inte lagts om sedan huset byggdes är underlagspappen oftast slut. En besiktning visar om pannorna kan återanvändas eller bör bytas."),
    ]},
  "Tyresö": {
    "intro": "Tyresö sydost om Stockholm består till stor del av villaområden mellan skog och vatten. Vi är takläggare i Tyresö för villor, radhus och permanentade fritidshus i bland annat Trollbäcken, Bollmora, Krusboda, Tyresö strand, Brevik och Öringe.",
@@ -264,7 +264,7 @@ LOC_NEW = {
  "Österåker": {
    "intro": "Österåker nordost om Stockholm sträcker sig från Åkersberga ut i Roslagens skärgård. Vi är takläggare i Österåker för villor, radhus och permanentade sommarhus i bland annat Åkersberga, Österskär, Täljö, Svinninge och på Ljusterö.",
    "paras": [
-     "Österskär och Täljö växte fram kring Roslagsbanan som villa- och sommarvilleområden i början av 1900-talet, och här finns fortfarande trävillor med snickarglädje, verandor och branta tak. Många av dem används i dag som permanentboenden.",
+     "Österskär och Täljö växte fram kring Roslagsbanan som villa- och sommarvillaområden i början av 1900-talet, och här finns fortfarande trävillor med snickarglädje, verandor och branta tak. Många av dem används i dag som permanentboenden.",
      "Åkersberga byggdes ut under 1960–80-talet med villor och radhus, bland annat i Margretelund. Svinninge och Ljusterö har många fritidshus som omvandlats till helårsboende.",
      "Närheten till Trälhavet och Roslagens skärgård ger salt luft och vind, särskilt på uddar och öar. Det påverkar val av plåt, infästning och underhåll.",
    ],
@@ -424,7 +424,7 @@ LOC_EXTRA_NEW = {
        "På äldre villor i Stuvsta och Snättringe ser vi ofta tak där plåt och tegel blandats efter tidigare reparationer, rostiga ränndalar och läckage vid skorstenar. Egnahemmen i Segeltorp har ofta byggts på med kupor eller vindsinredning, vilket ger fler anslutningar att hålla täta.",
        "Radhus och villor från 1960–70-talet i Trångsund och Skogås har nått åldern då både pannor och underlag behöver bytas. Skogsnära lägen ger mossa och barr i hängrännor, och på skuggiga takfall håller pannorna kvar fukt längre."]),
      ("Planera takprojektet i Huddinge", [
-       "Huddinge är egen kommun, så bygglov och anmälan hanteras av Huddinge kommun – inte Stockholms stad. Material- och kulörbyte på villatak kräver normalt inget lov. Är huset eller området kulturhistoriskt värdefullt, eller kräver detaljplanen lov, behövs lov – stäm av med <a class=\"text-link\" href=\"https://www.huddinge.se/bostad-och-miljo/bygglov/nar-behover-du-bygglov/fasadandring\" rel=\"noopener\">Huddinge kommun</a>.",
+       "Huddinge är en egen kommun, så bygglov och anmälan hanteras av Huddinge kommun – inte Stockholms stad. Material- och kulörbyte på villatak kräver normalt inget lov. Är huset eller området kulturhistoriskt värdefullt, eller kräver detaljplanen lov, behövs lov – stäm av med <a class=\"text-link\" href=\"https://www.huddinge.se/bostad-och-miljo/bygglov/nar-behover-du-bygglov/fasadandring\" rel=\"noopener\">Huddinge kommun</a>.",
        "Många tomter i Huddinge sluttar eller ligger på berg. Vi bedömer vid platsbesöket hur ställning och materialhantering ska lösas."]),
    ],
    "faq": [

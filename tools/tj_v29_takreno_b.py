@@ -262,7 +262,7 @@ TRP29B["Vasastan"] = {
         {"id": "hus", "h2": "Bostadsrätter nästan överallt",
          "paras": [
              "Stadens statistik för 2024 visar 12 579 bostäder i Västra Matteus och 8 889 i Gustav Vasa, två av "
-             "Vasastans statistikområden. I Västra Matteus är 8 990 bostadsrätter och i Gustav Vasa 5 707. Där "
+             "Vasastans statistikområden. I Västra Matteus är 8 990 bostadsrätter och i Gustav Vasa 5 707. Det "
              "finns inga småhus alls i Västra Matteus och bara 14 i Gustav Vasa.",
              "Taket är därför i regel föreningens. Det är styrelsen som beslutar, och underlaget ska kunna "
              "visas för medlemmarna på en stämma."],
@@ -370,7 +370,7 @@ TRP29B["Östermalm"] = {
     "sections": [
         {"id": "hus", "h2": "Föreningar och några få villor",
          "paras": [
-             "Stadens statistik för 2024 visar 7 344 bostäder i Hedvig Eleonora, en av Östermalms "
+             "Stadens statistik för 2024 visar 7 344 bostäder i Hedvig Eleonora, ett av Östermalms "
              "statistikområden. 5 164 av dem är bostadsrätter och bara 11 ligger i småhus. Så ser det ut i stora "
              "delar av Östermalm: taket ägs av en förening.",
              "Stenstaden på Östermalm uppfördes till största delen under 1800-talets senare del. Tillsammans med "

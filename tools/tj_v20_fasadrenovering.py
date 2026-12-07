@@ -144,7 +144,7 @@ _SB_FAS = ("Stockholms stad – Fasadändring (bygglov.stockholm)",
            "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/fasadandring/")
 _SB_KLASS = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering (bygglov.stockholm)",
              "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/stadsmuseets-kulturhistoriska-klassificering/")
-_SB_KVB = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område (bygglov.stockholm)",
+_SB_KVB = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område (bygglov.stockholm)",
            "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/kulturhistorisk-vardefull-byggnad-och-omrade/")
 _SB_BOD = ("Stockholms stad – Byggbod, byggetablering, byggskylt (bygglov.stockholm)",
            "https://bygglov.stockholm/nar-behovs-bygglov/bygga-nytt-och-bygga-till/byggbod-byggetablering-byggskylt/")

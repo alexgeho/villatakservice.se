@@ -63,7 +63,7 @@ PAGES_TJ = {
     {"id": "snickerier", "h2": "Fönster och portar: renovera och måla hellre än byta",
      "paras": [
        "Riktlinjerna lyfter särskilt fram äldre fönster och dörrar. De beskrivs som byggnadsdelar med generellt högt kulturhistoriskt värde, ofta av hög kvalitet, som med fördel kan renoveras i stället för att bytas ut. I flera områden står det uttryckligen att fönster och portar i originalutförande ska värnas.",
-       "För målaren innebär det kittning, skrapning och målning av bågar, karmar och foder – ett arbete som tar tid men som riksantikvarieämbetets handbok beskriver som löpande underhåll. Fönster, vattbräder, trappor och räcken är hårt utsatta för väder, och väntar man för länge riskerar underlaget att skadas. Söderfasader behöver dessutom målas om oftare än norrfasader. Är fönstren för långt gångna finns mer om alternativen under " + _L.format("fonsterbyte.html", "fönsterbyte") + ", och trasiga foder eller dörrblad kan lagas av en " + _L.format("snickare.html", "snickare") + " innan de målas.",
+       "För målaren innebär det kittning, skrapning och målning av bågar, karmar och foder – ett arbete som tar tid men som Riksantikvarieämbetets handbok beskriver som löpande underhåll. Fönster, vattbräder, trappor och räcken är hårt utsatta för väder, och väntar man för länge riskerar underlaget att skadas. Söderfasader behöver dessutom målas om oftare än norrfasader. Är fönstren för långt gångna finns mer om alternativen under " + _L.format("fonsterbyte.html", "fönsterbyte") + ", och trasiga foder eller dörrblad kan lagas av en " + _L.format("snickare.html", "snickare") + " innan de målas.",
      ],
      "aside": None},
     {"id": "tomt", "h2": "Vårdat skick på stora trädgårdstomter",
@@ -85,7 +85,7 @@ PAGES_TJ = {
   "rot_h2": "ROT-avdrag för målning i Danderyd",
   "rot": [
     "Skatteverket räknar målning av fasader, fönster, väggar, tak och golv samt tapetsering som rotarbete i ett småhus. Att måla staket och murar ger inget avdrag, och färg räknas som material. Avdraget är 30 procent av arbetskostnaden, högst 50 000 kr per person och år, och tillsammans med rutavdrag högst 75 000 kr.",
-    "Bor ni två ägare i villan kan ni båda göra avdrag för er del av arbetet. Geal drar avdraget direkt på fakturan.",
+    "Är ni två som äger villan kan ni båda göra avdrag för er del av arbetet. Geal drar avdraget direkt på fakturan.",
   ],
   "price_h2": "Vad avgör priset?",
   "price": [
@@ -277,7 +277,7 @@ PAGES_TJ = {
   ],
   "price_h2": "Vad styr priset?",
   "price": [
-    "På putsade hus avgör mängden sprickor och lagningar och hur mycket dekor som ska målas för hand. På panelhus är det skrapningen och fönstren. Målar flera hus i en länga samtidigt kan ställning och etablering delas. Platsbesöket är gratis och du får ett skriftligt kostnadsförslag.",
+    "På putsade hus avgör mängden sprickor och lagningar och hur mycket dekor som ska målas för hand. På panelhus är det skrapningen och fönstren. Målas flera hus i en länga samtidigt kan ställning och etablering delas. Platsbesöket är gratis och du får ett skriftligt kostnadsförslag.",
   ],
   "faq": [
     ("Får vi måla vårt radhus i Ekedal i en annan kulör än grannarna?",

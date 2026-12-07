@@ -150,7 +150,7 @@ PAGES_TJ = {
     ("koksrenovering.html", "Köksrenovering i Stockholm", "Planering, el, VVS och ventilation i köket."),
     ("villarenovering.html", "Villarenovering", "Flera rum eller hela huset i ett projekt."),
     ("golvlaggning.html", "Golvläggning", "Nya golv och slipning i resten av huset."),
-    ("byggfirma.html", "Byggfirma i Stockholm", "Total entreprenad med en kontakt."),
+    ("byggfirma.html", "Byggfirma i Stockholm", "Totalentreprenad med en kontakt."),
   ],
 },
 # ---------------------------------------------------------------- KÖK

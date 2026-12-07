@@ -73,7 +73,7 @@ _ROT_SMAHUS = ("I ett småhus räknar Skatteverket bland annat rivning av vägga
                "kakel och klinker och andra förbättringsarbeten som rotarbete. Avdraget gäller arbetskostnaden, inte "
                "material och resor.")
 _ROT_SUM = ("Avdraget är högst 30 procent av arbetskostnaden och högst 50 000 kronor per person och år. Äger ni "
-            "bostaden två kan båda göra avdrag. Där avdraget gäller drar Geal det direkt på fakturan.")
+            "bostaden tillsammans kan båda göra avdrag. Där avdraget gäller drar Geal det direkt på fakturan.")
 _ROT_BRF = ("I en bostadsrätt ger Skatteverket rotavdrag för arbete innanför lägenhetens tak, väggar och golv som du "
             "ansvarar för enligt stadgarna. Stambyten och arbete på gemensamma ytor som tak, fasader och trapphus ger "
             "inget avdrag för dig som bostadsrättshavare.")
@@ -681,7 +681,7 @@ PAGES_TJ = {
     {"id": "inventeringen", "h2": "Stadsmuseets inventering och husens exteriörer",
      "paras": [
        "Stadsmuseet började sommaren 1977 inventera Stockholms förorter, och Älvsjö var en av de fjorton första "
-       "stadsdelarna. I "
+       "stadsdelarna. Av "
        "museets redogörelse framgår att inventeringen gällde bebyggelse från tiden före omkring 1930 som hade kvar "
        "sin ursprungliga karaktär, och att det endast var exteriörerna som besiktigades.",
        "För en totalrenovering betyder det att fasaden, fönstren och verandan är det som andra har dokumenterat och "

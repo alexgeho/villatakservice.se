@@ -103,7 +103,7 @@ PAGES_TJ = {
        "hörde ännu på 1950-talet till de vanligaste färgerna och kan sitta kvar på äldre snickerier.",
        "Ska huset renoveras mer än så samordnar vi måleriet med övriga hantverkare i samma entreprenad. Läs mer "
        f"om {_l('villarenovering.html', 'renovering av villan')} eller om hur Geal arbetar som "
-       f"{_l('byggfirma.html', 'byggfirma med total entreprenad')}. Behöver taket målas samtidigt finns "
+       f"{_l('byggfirma.html', 'byggfirma med totalentreprenad')}. Behöver taket målas samtidigt finns "
        f"{_l('takmalning.html', 'takmålning')} som egen tjänst.",
      ],
      "aside": None},
@@ -216,7 +216,7 @@ PAGES_TJ = {
        f"{_x(BV_FONSTER, 'Boverket')} att gamla fönstertätningar ofta släpper in vatten under fönstren, särskilt "
        "på väggar som tar emot slagregn. En fasadrenovering börjar därför med att vi känner på virket, petar i "
        "misstänkta partier och öppnar där det behövs.",
-       "Är det mesta av panelen frisk räcker det att byta de skadade brädorna mot nya med samma profil och "
+       "Är det mesta av panelen friskt räcker det att byta de skadade brädorna mot nya med samma profil och "
        "dimension och sedan måla. Har panelen gjort sitt över stora ytor, eller har upprepade ommålningar med "
        "olika färgtyper byggt upp ett skikt som flagnar, kan det vara klokare att byta hela beklädnaden. Då går "
        "det också att se över vindskydd, läkt och isolering bakom panelen.",

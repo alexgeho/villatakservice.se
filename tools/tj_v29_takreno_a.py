@@ -223,8 +223,8 @@ TRP29A["Hägersten"] = {
              '<a class="text-link" href="tillbyggnad.html">tillbyggnad</a>.']},
         {"id": "lov", "h2": "Klassning och bygglov",
          "paras": [
-             "Staden räknar Mälarhöjden som en kulturhistoriskt värdefull miljö. Ligger ditt hus i ett område eller "
-             "är en byggnad som är särskilt värdefull gäller utökad lovplikt, och då behövs bygglov även för att "
+             "Staden räknar Mälarhöjden som en kulturhistoriskt värdefull miljö. Ligger ditt hus i ett särskilt värdefullt område eller "
+             "är det en särskilt värdefull byggnad gäller utökad lovplikt, och då behövs bygglov även för att "
              "byta takmaterial. "
              f'<a class="text-link" href="{BL_KLASS}" rel="noopener">Stadsmuseets klassificeringskarta</a> ger en '
              "första indikation, men ibland behöver Stadsmuseet göra en bedömning.",
@@ -438,10 +438,10 @@ TRP29A["Skärholmen"] = {
                              "Ventilationshuvar", "Takfot och hängränna"]}},
         {"id": "langan", "h2": "Ett hus i taget eller hela längan?",
          "paras": [
-             "Eftersom husen äger var sitt tak kan varje ägare renovera när det passar. Ofta är det ändå smart att "
+             "Eftersom husen har var sitt tak kan varje ägare renovera när det passar. Ofta är det ändå smart att "
              "flera grannar gör det samtidigt: ställning, container och etablering delas, och skarvarna mellan "
              "husen blir nya på en gång.",
-             "Gör bara ett hus behöver vi ansluta det nya taket till grannens gamla på ett sätt som håller. Vi "
+             "Görs bara ett hus behöver vi ansluta det nya taket till grannens gamla på ett sätt som håller. Vi "
              "dokumenterar skarven med foton, så att både du och grannen vet hur den är gjord."]},
         {"id": "bredang", "h2": "Bredäng – värdefull miljö",
          "paras": [

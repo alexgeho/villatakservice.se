@@ -219,7 +219,7 @@ _SM_KLASS = ("Stadsmuseet – Kulturhistorisk klassificering",
              "https://stadsmuseet.stockholm/kunskap-och-samlingar/kulturmiljo/klassificering/")
 _SB_SMI = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering",
            _SB + "stadsmuseets-kulturhistoriska-klassificering/")
-_SB_KULT = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område",
+_SB_KULT = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område",
             _SB + "kulturhistorisk-vardefull-byggnad-och-omrade/")
 _SB_ELD = ("Stockholms stad – Eldstad, braskamin och skorsten", _SB + "eldstad-braskamin-och-skorsten/")
 _BRL = ("Riksdagen – Bostadsrättslag (1991:614), 7 kap.",
@@ -237,7 +237,7 @@ PAGES_TJ = {
   "title": "Totalrenovering i Nacka – byt värmesystem i samma omgång",
   "description": "Totalrenovering i Nacka: byt värmesystem när villan ändå görs om – anmälan av bergvärme, borrhålets avstånd, Sicklaön, nytt bidrag och rotavdraget.",
   "h1": "Totalrenovering i Nacka",
-  "lead": "När en villa ska renoveras från grunden är det ofta också läge att se över hur huset värms upp. Geal Entreprenad AB tar totalrenoveringar av villor i Nacka som en total entreprenad och planerar ett byte av värmesystem tillsammans med resten av ombyggnaden, så att rör, radiatorer och ventilation hamnar rätt från början.",
+  "lead": "När en villa ska renoveras från grunden är det ofta också läge att se över hur huset värms upp. Geal Entreprenad AB tar totalrenoveringar av villor i Nacka som en totalentreprenad och planerar ett byte av värmesystem tillsammans med resten av ombyggnaden, så att rör, radiatorer och ventilation hamnar rätt från början.",
   "card": "Nytt värmesystem när huset ändå görs om.",
   "sections": [
     {"id": "varmen-nacka", "anchor": "Värmen",

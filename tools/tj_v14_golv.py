@@ -71,7 +71,7 @@ _BRL = ("Riksdagen – Bostadsrättslag (1991:614), 7 kap. 7 och 9 §§",
 _OF = "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/"
 _SB = "https://bygglov.stockholm/nar-behovs-bygglov/"
 _SB_PLAN = ("Stockholms stad – Ändra planlösningen i en byggnad", _SB + "andra-inomhus/andra-planlosningen-i-en-byggnad/")
-_SB_KULT = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område",
+_SB_KULT = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område",
             _SB + "andra-byggnads-yttre-utseende/kulturhistorisk-vardefull-byggnad-och-omrade/")
 _SB_KLASS = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering",
              _SB + "bygga-nytt-och-bygga-till/stadsmuseets-kulturhistoriska-klassificering/")
@@ -328,7 +328,7 @@ PAGES_TJ = {
   "steps_h2": "Så går ett golvarbete till i Vasastan",
   "steps": [
     ("Platsbesök", "Vi tittar på springor, knarr och slitskiktet och frågar hur golvet har skötts."),
-    ("Bedömning", "Du får veta om golvet behöver underhåll, lagning, slipning eller bytas."),
+    ("Bedömning", "Du får veta om golvet behöver underhåll, lagning, slipning eller byte."),
     ("Skriftligt kostnadsförslag", "Lagning av stavar, slipning och ytbehandling redovisas som egna poster."),
     ("Förarbete", "Lösa stavar limmas och spikar och lister tas bort."),
     ("Slipning och behandling", "Golvet slipas i flera steg och får lack eller olja."),

@@ -195,7 +195,7 @@ PAGES_TJ = {
   ],
   "rot_h2": "ROT-avdrag för fasadarbete i Järfälla",
   "rot": [
-    "I ett småhus ger både byte och reparation av fasader, tilläggsisolering och fasadmålning rotavdrag, liksom byggnadsställningar som monteras i samband med arbetet. Är kedjehuset en bostadsrätt ger fasaden inget avdrag, eftersom Skatteverket räknar den som gemensam yta.",
+    "I ett småhus ger byte och reparation av fasader, tilläggsisolering och fasadmålning rotavdrag, liksom byggnadsställningar som monteras i samband med arbetet. Är kedjehuset en bostadsrätt ger fasaden inget avdrag, eftersom Skatteverket räknar den som gemensam yta.",
     "Avdraget är 30 procent av arbetskostnaden, högst 50 000 kr per person och år och högst 75 000 kr tillsammans med rutavdrag. Geal drar avdraget direkt på fakturan.",
   ],
   "price_h2": "Vad påverkar kostnaden i Järfälla?",
@@ -516,7 +516,7 @@ PAGES_TJ = {
      "h2": "Från arrendetomter till villastad",
      "paras": [
        "Stockholms stad köpte egendomarna Riddersvik och Lövsta 1885 och anlade några år senare en sopförbränningsstation där. Enligt en skrift som BOOM-gruppen vid KTH tog fram åt Stockholmshem 1996 räknas Villastadens födelse till 1893, när några av arbetarna fick arrendera var sin tomt för att själva bygga sina bostäder. Greve Carl Bonde lät sedan stycka av ytterligare 1 000 tunnland.",
-       "År 1914 blev samhället municipalsamhälle med namnet Hässelby Villastad, en stadsplan fastställdes 1926 och samma år blev orten köping. På 1920-talet byggdes ett hundratal sommarstugor på Lambarholmen. Inkorporeringen med Stockholm trädde i kraft 1949, och under 1950-talet rådde i princip byggnadsförbud medan staden planerade områdets framtid.",
+       "År 1914 blev samhället municipalsamhälle med namnet Hässelby Villastad, en stadsplan fastställdes 1926 och samma år blev orten köping. På 1920-talet byggdes ett hundratal sommarstugor på Lambarholmen. Inkorporeringen i Stockholm trädde i kraft 1949, och under 1950-talet rådde i princip byggnadsförbud medan staden planerade områdets framtid.",
        "För fasaden betyder historien att två hus på samma gata kan ha helt olika stommar. Ett hus som började som sommarstuga eller som ett egenbygge kan ha byggts till i flera omgångar, och under en senare fasadskiva kan det finnas äldre panel. Vi tar därför bort en bit av beklädnaden på ett dolt ställe innan vi föreslår en lösning.",
      ],
      "aside": {"title": "Hässelby villastad", "items": [

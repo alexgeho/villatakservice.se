@@ -441,7 +441,7 @@ PAGES_TJ = {
     {"id": "stallning-vasastan", "h2": "Ställningen mot gatan",
      "paras": [
        "Stockholms stad skriver att en byggställning på offentlig plats kräver polistillstånd, och att tillståndet ska vara utfärdat innan platsen används. Minst 1,6 meter ska vara fritt under ställningen, eller minst 2 meter av gångbanan ska finnas kvar för gående. Upplag för ställningsmaterial ska ingå i tillståndet.",
-       "I Vasastans gator står gatufasaden direkt mot trottoaren, så ställningen och dess tillstånd blir en del av tidplanen. Gårdsfasaderna kan ofta målas från ställning eller lift på gården utan tillstånd för gatan.",
+       "Längs Vasastans gator står gatufasaden direkt mot trottoaren, så ställningen och dess tillstånd blir en del av tidplanen. Gårdsfasaderna kan ofta målas från ställning eller lift på gården utan tillstånd för gatan.",
      ],
      "aside": {"title": "Ställning på gatan", "items": ["Polistillstånd före start", "1,6 m fritt under", "Eller 2 m gångbana kvar", "Upplag ingår i tillståndet"]}},
   ],

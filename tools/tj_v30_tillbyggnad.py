@@ -173,7 +173,7 @@ PAGES_TJ = {
   "h1": "Tillbyggnad i Spånga",
   "lead": "Spångas villastäder växte fram runt järnvägen, med fritt liggande villor på stora tomter. Där finns ofta "
           "plats att bygga till – men också en kulturmiljö att ta hänsyn till. Geal Entreprenad AB reder ut "
-          "reglerna för din tomt och bygger till huset med total entreprenad.",
+          "reglerna för din tomt och bygger till huset med totalentreprenad.",
   "card": "Villastäderna, tomterna och gatan.",
   "sections": [
     {"id": "villastaderna-spanga", "anchor": "Villastäderna",

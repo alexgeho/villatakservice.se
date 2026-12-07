@@ -742,7 +742,7 @@ PAGES_TJ["golvlaggare-sundbyberg.html"] = {
          "paras": [
              "Trä krymper och sväller med luftens fuktighet. Golvbranschen rekommenderar att rumstemperaturen hålls "
              "mellan cirka 15 och 25 grader och den relativa fuktigheten mellan 30 och 60 procent för att golvet "
-             "inte ska röra sig för mycket. Våta rengöringsmetoder avråds.",
+             "inte ska röra sig för mycket. Man avråder från våta rengöringsmetoder.",
              "I en gammal villa varierar klimatet mer än i ett nytt hus. Därför låter vi nytt virke vänja sig vid "
              "rummet innan det läggs, och vi lämnar råd om skötsel så att golvet håller sig fint."]},
         {"id": "lagenheter", "h2": "Lägenheter i Sundbyberg",
@@ -931,7 +931,7 @@ _EXTRA = {
             "vattnet rinner av: brädor med en liten springa emellan, stolpar som inte står i stående vatten och "
             "ändträ som skyddas.",
             "Vi bygger med det i tankarna och lämnar råd om när virket ska tvättas och behandlas. Ett plank som "
-            "målas om vart några år och en altan som rensas från löv mellan brädorna håller betydligt längre än "
+            "målas om med några års mellanrum och en altan som rensas från löv mellan brädorna håller betydligt längre än "
             "en som lämnas utan tillsyn. Vill du ha hjälp med det också kommer vi gärna tillbaka."]},
     "malare-skarholmen.html": {
         "id": "kulor", "h2": "Välja kulör i en äldre lägenhet",

@@ -170,7 +170,7 @@ PAGES_TJ = {
        "Ritning före och efter", "Var vatten och avlopp ansluts", "Fläkt och kanal", "Vem som gör arbetet"]}},
     {"id": "flytta-vasastan", "h2": "Flytta köket eller bygga nytt på samma plats",
      "paras": [
-       "Staden kräver inte bygglov för att flytta ett kök, men en anmälan om flytten innebär en ny VA-stam i ett nytt schakt, ändring av bärande konstruktion eller brandskydd, eller väsentligt ändrad ventilation. Det är därför oftast enklast att bygga köket där kokvrån redan finns, nära stammarna och kanalen.",
+       "Staden kräver inte bygglov för att flytta ett kök, men en anmälan krävs om flytten innebär en ny VA-stam i ett nytt schakt, ändring av bärande konstruktion eller brandskydd, eller väsentligt ändrad ventilation. Det är därför oftast enklast att bygga köket där kokvrån redan finns, nära stammarna och kanalen.",
        "I en liten lägenhet handlar resten om att få plats: smala skåp, en spis med två eller fyra plattor, diskmaskin i halv bredd och förvaring ända upp till taket. Vi ritar köket efter de mått lägenheten har, och vi tar hänsyn till fönster, dörrar och element så att skåpen inte tar ljuset eller blockerar en dörr. I äldre hus är väggarna sällan raka, och då måttbeställs ofta bänkskiva och passbitar efter att väggarna har kontrollerats. Mer om kök i allmänhet finns under " + _L.format("koksrenovering.html", "köksrenovering") + ", och om badrummet i samma lägenhet under " + _L.format("badrumsrenovering-vasastan.html", "badrumsrenovering i Vasastan") + ".",
      ],
      "aside": None},

@@ -62,7 +62,7 @@ HUDDINGE = {
        "På Huddinges blandfasader från 1950-talet bedöms puts och trä var för sig. Spritputs ska enligt "
        "samma skrift rengöras skonsamt med våt- eller vattenblästring snarare än med stålborste, och gamla lagningar med fel "
        "bruk kan behöva göras om innan något målas. Tegel och mexitegel på grupphusen lämnar vi omålat; "
-       "där gäller jobbet panelen, foder och fönster runt omkring.",
+       "där gäller jobbet panelen, fodren och fönstren runt omkring.",
        "Skriften påpekar också att söderfasader behöver målas oftare än norrfasader, och fönster oftare än "
        "väggen runt dem. På ett egnahem med fri söderfasad kan det därför vara rimligt att måla södersidan "
        "och fönstren nu och låta norrsidan vänta.",
@@ -220,7 +220,7 @@ NORRTALJE = {
        "Ett byte av färgtyp kan också vara en lovfråga. Boverket skriver att en övergång från slamfärg till "
        "silikonhartsfärg inte räknas som kulörbyte, men att den kan påverka byggnadens yttre karaktärsdrag.",
      ],
-     "aside": {"title": "Före vi väljer färg", "items": [
+     "aside": {"title": "Innan vi väljer färg", "items": [
        "Vilken färgtyp sitter på fasaden i dag?",
        "Är panelen hyvlad eller ohyvlad?",
        "Finns röta vid sockel och fönsterbleck?",
@@ -509,7 +509,7 @@ TABY = {
      "h2": "Putsade villor i Näsbypark",
      "paras": [
        "Kulturmiljöunderlaget visar bland annat en villa i Näsbypark från 1926 med putsad fasad avfärgad i "
-       "vitt och mörkt gröna fönstersnickerier. På en sådan fasad är det putsen och färgen på den som "
+       "vitt och mörkgröna fönstersnickerier. På en sådan fasad är det putsen och färgen på den som "
        "bestämmer metoden.",
        "Riksantikvarieämbetets " + X(U_RAA, "skrift om byggnadsmåleri") + " förklarar att kalkfärg i dag "
        "främst används för att måla om tidigare kalkavfärgade ytor. Den fäster bra på kalkputs men dåligt "

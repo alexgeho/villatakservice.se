@@ -75,7 +75,7 @@ LOC_X = {'Norrtälje': {'intro': 'Norrtälje kommun sträcker sig från Rimbo i 
                        'Hölö och Mörkö. Besök och etablering samordnar vi så att resvägen inte styr arbetet. '
                        'Efter platsbesöket får du en tydlig bedömning och offert.',
                 'faq': [('Tar ni uppdrag i Hölö och på Mörkö?',
-                         'Ja, hela kommunen ingår. Vi samlar platsbesöket och planerar leveranser i förväg. '
+                         'Ja, hela kommunen ingår. Vi samlar platsbesöken och planerar leveranser i förväg. '
                          'Vi arbetar även i Järna, Enhörna och i stadens villaområden.'),
                         ('Lägger ni om tak på radhus i Södertuna?',
                          'Ja. På radhus planerar vi gärna flera tak i samma etapp om grannarna vill, så att '
@@ -108,7 +108,7 @@ LOC_X = {'Norrtälje': {'intro': 'Norrtälje kommun sträcker sig från Rimbo i 
                       'Ja, hela Sigtuna kommun ingår. Vi bokar platsbesök och planerar arbetet därifrån. Vi '
                       'arbetar även i Märsta, Ekilla, Norrbacka och Sigtuna stad.'),
                      ('Kan ni lägga om taket på en hel radhuslänga i Arenberga?',
-                      'Ja. Vill flera grannar göra samtidigt planerar vi längan som en etapp, så att '
+                      'Ja. Vill flera grannar göra det samtidigt planerar vi längan som en etapp, så att '
                       'anslutningarna mellan husen blir lika. Ett enskilt radhus går också bra, men då '
                       'behöver anslutningarna mot grannhusen göras extra noga.'),
 ]}}

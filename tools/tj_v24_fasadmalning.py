@@ -455,7 +455,7 @@ PAGES_TJ = {
     {"id": "slamfargen-enskede", "h2": "Slamfärg, tjära och samma kulör",
      "paras": [
        "Riksantikvarieämbetet beskriver röd slamfärg som en av de bästa utomhusfärgerna för trähus och den mest underhållsvänliga: gammal färg borstas av, fasaden dammas av och målas oftast i en strykning. Har en röd slamfärg fått en tillsats av trätjära behöver tjära normalt tillsättas även vid ommålningen för att färgen ska fästa och kulören bli jämn.",
-       "Kulören kan skilja något mellan tillverkare, och det märks särskilt vid bättringsmålning. Vi tar därför fram kulören mot den befintliga fasaden innan vi beställer färgen, och lagningar med nytt trä målas så att de smälter in. Om målning i stadsdelen i stort kan du läsa under " + _L.format("malare-enskede.html", "målare i Enskede") + ".",
+       "Kulören kan skilja sig något mellan tillverkare, och det märks särskilt vid bättringsmålning. Vi tar därför fram kulören mot den befintliga fasaden innan vi beställer färgen, och lagningar med nytt trä målas så att de smälter in. Om målning i stadsdelen i stort kan du läsa under " + _L.format("malare-enskede.html", "målare i Enskede") + ".",
      ],
      "aside": None},
   ],
@@ -579,7 +579,7 @@ PAGES_TJ = {
   ],
   "sources": [("Stockholms stad – Områdesfakta 2025: Södermalms stadsdelsområde (pdf)", _OF + "inre-staden/sodermalm/sodermalm-stadsdelsomrade.pdf"),
               _BRL, _BV_FAS, _STH_FAS, _STH_KL,
-              ("Stockholms stad – Kulturhistorisk värdefull byggnad och område", _SB + "kulturhistorisk-vardefull-byggnad-och-omrade/"),
+              ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område", _SB + "kulturhistorisk-vardefull-byggnad-och-omrade/"),
               _RAA_MAL, _SKV],
   "cta": ("Ska föreningens fasad på Södermalm målas om?", "Boka ett gratis platsbesök, så går vi igenom fasaderna och lovfrågan innan föreningen får ett skriftligt kostnadsförslag."),
   "img": [

@@ -491,7 +491,7 @@ PAGES_TJ = {
      "paras": [
        "Bevarande- och förnyelseplanen för Sigtuna stad antogs av kommunfullmäktige den 28 november 2019 och är enligt planen tungt vägledande för planarbete och bygglov. Kapitlet om färgsättning är hämtat från den tidigare planen från 1986, där arkitekten Peter von Knorring analyserade panelarkitekturens fasadfärger från 1850 till 1930. Underlaget bygger på provtagningar på ett tjugotal äldre fasader, brandförsäkringar och äldre målningar.",
        "Planen beskriver Sigtuna under 1700-talet som en gul stad, med gult slamfärgade timmerväggar och oljemålade snickerier på de viktigare husen, medan den enklare bebyggelsen troligen var rödfärgad. Kring 1850–60-talet målades de nypanelade husen oftast med rödfärg. Omkring 1870 kom ljusa pastellfärger, rosa eller ljusgrönt, ofta med vita knutar, och vid sekelskiftet dominerade ljusgult och gröngrått.",
-       "Under 1920-talet slog en murrig färgskala igenom vid restaureringar, med olivgrönt, mörkgult och brunt och gröna eller bruna fönster, medan Malmen höll fast vid pastellerna. Sedan slutet av 1990-talet har man enligt planen ofta återskapat äldre husens kraftigare kulörer, gärna med olika färg på fasad, listverk och detaljer, och trefärgade fasader med kulörta fönsterbågar är vanliga.",
+       "Under 1920-talet slog en murrig färgskala igenom vid restaureringar, med olivgrönt, mörkgult och brunt och gröna eller bruna fönster, medan Malmen höll fast vid pastellerna. Sedan slutet av 1990-talet har man enligt planen ofta återskapat de äldre husens kraftigare kulörer, gärna med olika färg på fasad, listverk och detaljer, och trefärgade fasader med kulörta fönsterbågar är vanliga.",
      ],
      "aside": {"title": "Epoker i korthet", "items": [
        "1700-tal: gul slamfärg på timmer", "1850–60-tal: rödfärgad panel",
@@ -544,7 +544,7 @@ PAGES_TJ = {
     ("Vilken färg rekommenderar kommunen på ett 1950-talshus i Sigtuna stad?",
      "Planen rekommenderar traditionella färgtyper även för hus från 1950-talet, till exempel slamfärg på ohyvlad panel och oljefärg på fönster."),
     ("Vad menas med en trefärgad fasad i Sigtuna?",
-     "Att fasad, listverk och detaljer har olika kulörer, ofta med kulörta fönsterbågar. Planen beskriver det som vanligt sedan slutet av 1990-talet, när äldre husens kraftigare kulörer började återskapas."),
+     "Att fasad, listverk och detaljer har olika kulörer, ofta med kulörta fönsterbågar. Planen beskriver det som vanligt sedan slutet av 1990-talet, när de äldre husens kraftigare kulörer började återskapas."),
     ("Kan vi använda modern färg om vi grundar med linolja?",
      "Planen rekommenderar just det om man väljer en modern färgtyp, men påpekar att moderna färger åldras annorlunda och får en annan glans och struktur."),
     ("Gäller bevarandeplanen även vårt radhus i Märsta?",

@@ -397,7 +397,7 @@ PAGES_TJ = {
      "h2": "Villastäderna kring Spånga",
      "paras": [
        "Stadens vägledning Varsam utveckling av småhus- och villaområden berättar hur små stationssamhällen uppstod när järnvägen byggdes ut, och hur några av dem, till exempel Spånga, fick status som municipalsamhällen med egen administration. Vägledningen räknar Solhem, Bromsten, Flysta och Sundby till villastäderna. I Solhem fanns stora tomter där bara en tiondel av tomten fick bebyggas.",
-       "Områdesfakta för 2025 visar hur mycket småhus det finns: 1 946 småhus med äganderätt i Solhem, 916 i Bromsten, 657 i Flysta och 525 i Sundby. På de stora, äldre tomterna finns ofta plats för ett gårdshus – men platsen måste också klara reglerna för lov och gränser.",
+       "Områdesfakta för 2025 visar hur många småhus det finns: 1 946 småhus med äganderätt i Solhem, 916 i Bromsten, 657 i Flysta och 525 i Sundby. På de stora, äldre tomterna finns ofta plats för ett gårdshus – men platsen måste också klara reglerna för lov och gränser.",
      ],
      "aside": {"title": "Småhus med äganderätt 2025", "items": [
        "Solhem 1 946", "Bromsten 916", "Flysta 657", "Sundby 525"]}},

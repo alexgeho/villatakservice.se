@@ -255,7 +255,7 @@ PAGES_TJ = {
     ("Platsbesök", "Gratis besök där vi mäter och tittar på kanaler och stammar."),
     ("Underlag", "Ritning och beskrivning till styrelsen."),
     ("Tillstånd", "Styrelsen eller kommunen ger klartecken."),
-    ("Rivning", "Skåp, ytskikt och gamla installationer bort."),
+    ("Rivning", "Skåp, ytskikt och gamla installationer tas bort."),
     ("Installationer", "El, vatten, avlopp och imkanal."),
     ("Montage", "Skåp, bänkskiva och vitvaror."),
   ],

@@ -434,7 +434,7 @@ PAGES_TJ = {
      "paras": [
        "Har huset kommunalt vatten kommer det från Norrvatten, som renar vatten från Mälaren i Görvälnverket. Enligt "
        + X.format(NORRV, "Norrvattens frågor och svar") + " är vattnet medelhårt på gränsen till mjukt, 6–7 dH, med "
-       "pH 8,2–8,4. Vita fläckar på blankt metall är ofta ofarliga kalkutfällningar som kan tas bort med en mild syra.",
+       "pH 8,2–8,4. Vita fläckar på blank metall är ofta ofarliga kalkutfällningar som kan tas bort med en mild syra.",
        "Norrvatten ger inga råd om vilken varmvattenberedare du ska köpa men föreslår att du talar om vattnets pH för "
        "butiken. Samma uppgift är bra att ha när blandare och duschsystem väljs. Har huset egen brunn kan vattnet "
        "vara helt annorlunda, och då är ett vattenprov ett bättre underlag än Norrvattens siffror.",
@@ -737,7 +737,7 @@ PAGES_TJ = {
     ("Får vi sätta in en backventil själva i villan i Hässelby?",
      "Ja, Stockholm Vatten och Avfall skriver att du får installera en på eget initiativ, men du ansvarar för den. "
      "Först måste det vara säkert att inga egna dagvattenledningar är kopplade till samma ledning."),
-    ("Vem betalar om avloppet i vår tomt i Hässelby är stopp?",
+    ("Vem betalar om avloppet på vår tomt i Hässelby är stopp?",
      "Fastighetsägaren ansvarar för ledningarna inom den egna fastigheten. Stockholm Vatten och Avfall tar över vid "
      "förbindelsepunkten."),
     ("Vilket golv passar i ett källarbadrum som kan få in vatten?",

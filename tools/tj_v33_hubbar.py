@@ -225,7 +225,7 @@ PAGES_TJ = {
   ],
   "price_h2": "Vad beror priset på?",
   "price": [
-    "Vi publicerar inga prislistor för fasadmålning, eftersom förarbetet skiljer mycket mellan två hus av samma storlek. Det som väger tyngst är fasadens yta och höjd, hur mycket gammal färg som måste skrapas bort, om brädor behöver bytas, vilken färgtyp underlaget kräver och hur många foder, knutar, vindskivor och fönster som ska målas. Behovet av ställning eller lift påverkar också.",
+    "Vi publicerar inga prislistor för fasadmålning, eftersom förarbetet skiljer sig mycket mellan två hus av samma storlek. Det som väger tyngst är fasadens yta och höjd, hur mycket gammal färg som måste skrapas bort, om brädor behöver bytas, vilken färgtyp underlaget kräver och hur många foder, knutar, vindskivor och fönster som ska målas. Behovet av ställning eller lift påverkar också.",
     "Efter platsbesöket får du ett skriftligt kostnadsförslag där arbete, material och ställning står var för sig och ROT-avdraget är uträknat. Besöket och kostnadsförslaget är gratis.",
   ],
   "faq": [

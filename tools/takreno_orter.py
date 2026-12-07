@@ -918,7 +918,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
              'sections': [{'id': 'hus',
                            'h2': 'Från villastaden till 1979 års radhus i Käppala',
                            'paras': ['Lidingös villabebyggelse tog fart under 1900-talets första år. Enligt '
-                                     'stadens kulturmiljöprogram var redan 293 villor byggda i Lidingö '
+                                     'stadens kulturmiljöprogram var redan 293 villor byggda på Lidingö '
                                      'villastad i slutet av 1910, och även Brevik växte fram som villastad '
                                      'under samma period. Villastadens kärna består i dag av hus från '
                                      'ungefär 1905–1930, och under 1940- och 50-talen styckades många stora '
@@ -940,7 +940,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                           {'id': 'material',
                            'h2': 'Rött lertegel, skiffer och kopparplåt',
                            'paras': ['Kulturmiljöprogrammet beskriver taken ovanligt noga. De äldre '
-                                     'jugendvillorna i Lidingö villastad har höga tak med rött lertegel, '
+                                     'jugendvillorna på Lidingö villastad har höga tak med rött lertegel, '
                                      'villorna från omkring 1910 har branta sadeltak, och 1920-talets '
                                      'klassicerande villor har sadeltak eller brutna tak med tegel. Villor '
                                      'från 1930- och 40-talen fick antingen sadeltak med lertegel eller '
@@ -975,7 +975,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                            'h2': 'Utökad lovplikt – kolla den blå markeringen',
                            'paras': ['Sedan 1 december 2025 behövs inget bygglov för att byta '
                                      'taktäckningsmaterial eller kulör på ett en- eller tvåbostadshus, så '
-                                     'länge huset inte är särskilt värdefullt, saknar skyddsbestämmelser i '
+                                     'länge huset inte är särskilt värdefullt, inte har skyddsbestämmelser i '
                                      'detaljplan eller områdesbestämmelser och planen inte har utökad '
                                      'lovplikt. Det framgår av Boverkets vägledning. Höjs taket kan det räknas som tillbyggnad, så stäm av med kommunen innan takets form eller höjd ändras.',
                                      'Lidingö stad skriver på sidan om <a class="text-link" '
@@ -1013,7 +1013,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                            'aside': None},
                           {'id': 'arbetet',
                            'h2': 'Så lägger vi om ett tak i villastäderna',
-                           'paras': ['På en villa i Lidingö villastad eller Brevik tar vi ner teglet eller '
+                           'paras': ['På en villa på Lidingö villastad eller Brevik tar vi ner teglet eller '
                                      'skiffern och sorterar det. Därefter byts underlagspapp och läkt, och '
                                      'råspont som tagit skada vid takfot, skorsten eller kupor ersätts. '
                                      'Pannorna läggs tillbaka, och där det saknas kompletterar vi med '
@@ -1060,7 +1060,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                        'vara i koppar spelar också in. Läs mer i <a class="text-link" '
                        'href="vad-kostar-takrenovering.html">vad kostar en takrenovering</a> och testa <a '
                        'class="text-link" href="kalkylator-takbyte.html">kalkylatorn</a>.'],
-             'faq': [('Får jag byta lertegel mot plåt på en villa i Lidingö villastad?',
+             'faq': [('Får jag byta lertegel mot plåt på en villa på Lidingö villastad?',
                       'Ligger huset i ett område med utökad lovplikt krävs bygglov för fasadändringar, och '
                       'byte av taktäckningsmaterial räknas dit. Kulturmiljöprogrammet beskriver det röda '
                       'lertegeltaket som typiskt för området. Kontrollera webbkartan, så hjälper vi med '
@@ -2295,8 +2295,8 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                                     'och att en del hus är helt ombyggda eller nybyggda.',
                                     'Det betyder att ett tak i östra Tyresö ofta är en blandning: en '
                                     'ursprunglig stugdel med tegel, en tillbyggnad med betongpannor eller '
-                                    'plåt, och en anslutning däremellan som aldrig var tänkt för ett '
-                                    'helårsboende hus. Läckage uppstår ofta just i övergångarna och vid '
+                                    'plåt, och en anslutning däremellan som aldrig var tänkt för '
+                                    'helårsboende. Läckage uppstår ofta just i övergångarna och vid '
                                     'skorstenen.',
                                     'Underlagspapp från tiden när stugan byggdes har normalt passerat sin '
                                     'livslängd, och läkten kan vara klenare än dagens. Se <a '
@@ -2748,7 +2748,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                         'behöver sökas.'),
                        ('Samordning med grannen',
                         'På dubbelhus och radhus pratar vi igenom anslutningen mellan halvorna och om båda '
-                        'tak ska göras samtidigt.'),
+                        'taken ska göras samtidigt.'),
                        ('Pannor ner, underlag nytt',
                         'Teglet märks och staplas, och läkt, papp och skadad råspont byts mot nytt.'),
                        ('Teglet tillbaka med rätt komplettering',
@@ -2761,7 +2761,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                      'och resor ingår inte. Vi gör avdraget direkt på fakturan.',
                      'Äger två personer huset kan båda använda sitt eget utrymme. I ett dubbelhus där '
                      'halvorna har olika ägare gör var och en avdrag för arbetet på sin egen halva, även om '
-                     'båda tak läggs om samtidigt. Mer om reglerna finns på <a class="text-link" '
+                     'båda taken läggs om samtidigt. Mer om reglerna finns på <a class="text-link" '
                      'href="rot-avdrag-takarbete.html">rotavdrag för takarbete</a>.'],
              'price': ['På ett Enskedehus beror kostnaden mest på hur mycket av teglet som kan läggas '
                        'tillbaka och hur svårt det är att hitta kompletterande pannor av rätt typ. Brutna '
@@ -2994,7 +2994,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                                        'och där ökade befolkningen från omkring 3 800 år 1960 till drygt '
                                        '5 100 år 1975. I båda orterna finns därför många villor från '
                                        'efterkrigstiden.',
-                                       'Oavsett hustyp gör vi en samlad bedömning innan något river upp '
+                                       'Oavsett hustyp gör vi en samlad bedömning innan vi river upp något på '
                                        'taket. Mer om hur vi arbetar i kommunen finns på sidan om <a '
                                        'class="text-link" href="taklaggare-norrtalje.html">takläggare i '
                                        'Norrtälje</a>.'],
@@ -3169,7 +3169,7 @@ TRP = {'Bromma': {'title': 'Takrenovering i Bromma – tegel, funkisplåt och sm
                                         'Under 1960- och 70-talen byggdes i stället storskaliga '
                                         'bostadsområden i stadsdelar som Västergård, Bårsta, Ronna, '
                                         'Saltskog, Geneta, Pershagen och Hovsjö. På flera håll ligger därför '
-                                        'sekelskiftsvillor och efterkrigstidens hus nära varandra.',
+                                        'sekelskiftesvillor och efterkrigstidens hus nära varandra.',
                                         'Utanför staden finns stationsorterna Järna och Hölö och landsbygden '
                                         'i Enhörna med sina sommarstugeområden vid Mälaren. Kommunens '
                                         'fritidshusområden tillkom främst under 1960–70-talen, och i dag är '

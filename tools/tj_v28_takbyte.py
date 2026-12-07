@@ -349,7 +349,7 @@ PAGES_TJ = {
      "aside": None},
     {"id": "konstruktionen-solna", "h2": "Ett tyngre tak och anmälan",
      "paras": [
-       "Solna stad skriver att du behöver göra en anmälan om byggåtgärd om en fasadändring påverkar byggnadens konstruktion, brandskydd eller tekniska installationer. Ett byte från plåt eller papp till betong- eller lertegel innebär mer vikt på takstolarna, och då kan det behövas en bedömning av konstruktören.",
+       "Solna stad skriver att du behöver göra en anmälan om byggåtgärd om en fasadändring påverkar byggnadens konstruktion, brandskydd eller tekniska installationer. Ett byte från plåt eller papp till betong- eller lertegel innebär mer vikt på takstolarna, och då kan det behövas en bedömning av en konstruktör.",
        "Vid en anmälan som gäller bärande delar räknar staden upp handlingar som utlåtande från konstruktör och intyg om utförd dimensioneringskontroll, och du får inte börja förrän du har fått startbesked. Vi tar upp viktfrågan tidigt, så att den inte dyker upp när materialet redan är beställt.",
      ],
      "aside": {"title": "Anmälan kan krävas", "items": [

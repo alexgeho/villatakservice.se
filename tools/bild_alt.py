@@ -50,7 +50,7 @@ TOPIC = {
     "attefallshus-regler": "Litet modernt gästhus på 30 m² med svart plåttak i en villaträdgård",
     "attefallshus": "Litet modernt attefallshus med mörk träfasad och svart plåttak i en trädgård",
     "byggfirma": "Tillbyggnad på villa under arbete med byggställning, skyddsräcke och nya takstolar",
-    "energieffektivt-tak": "Vindsbjälklag med tjockt nytt lösull mellan bjälkarna",
+    "energieffektivt-tak": "Vindsbjälklag med tjock ny lösull mellan bjälkarna",
     "bygglov-takbyte": "Villa från 1930-talet med nybytt svart falsat plåttak vid en lugn gata",
     "dalarna": "Falurött trähus med svart plåttak vid en sjö i Dalarna",
     "falsat-plattak": "Närbild av nytt svart falsat plåttak på en villa",

@@ -258,13 +258,13 @@ PAGES_TJ = {
      "aside": None},
     {"id": "granssnittet-alvsjo", "h2": "Gränsen mellan puts och trä",
      "paras": [
-       "Kalkfärg ska enligt Riksantikvarieämbetet målas utan avbrott på en fasadyta och får bara göra uppehåll vid hörn eller andra naturliga gränser. På en Älvsjövilla är övergången mellan puts och panel en sådan gräns, och vi planerar arbetet så att putsen målas klart innan panelen ovanför strykes.",
+       "Kalkfärg ska enligt Riksantikvarieämbetet målas utan avbrott på en fasadyta och får bara göra uppehåll vid hörn eller andra naturliga gränser. På en Älvsjövilla är övergången mellan puts och panel en sådan gräns, och vi planerar arbetet så att putsen målas klart innan panelen ovanför stryks.",
        "Kalkfärg målas utomhus från senvåren till eftersommaren och i god tid före frost, med ett skikt per dag. Eftersom linoljefärgen på panelen har sin bästa period under samma månader lägger vi upp ett schema där de två färgtyperna inte stör varandra.",
      ],
      "aside": None},
     {"id": "omradet-alvsjo", "h2": "Värdefull miljö med generösa byggrätter",
      "paras": [
-       "I stadens strategi Varsam är del av Älvsjö markerad som kulturhistoriskt värdefull miljö och som område med generösa byggrätter i äldre planer. Stockholms stad räknar byte av kulör som fasadändring och påpekar att utökad lovplikt gäller i särskilt kulturhistoriskt värdefulla områden.",
+       "I stadens strategi Varsam är en del av Älvsjö markerad som kulturhistoriskt värdefull miljö och som område med generösa byggrätter i äldre planer. Stockholms stad räknar byte av kulör som fasadändring och påpekar att utökad lovplikt gäller i särskilt kulturhistoriskt värdefulla områden.",
        "Behålls kulören är det underhåll, men ska den ändras kontrollerar vi Stadsmuseets klassificeringskarta först. Om puts och panel som material kan du läsa under " + _L.format("fasadrenovering-alvsjo.html", "fasadrenovering i Älvsjö") + ".",
      ],
      "aside": None},
@@ -275,7 +275,7 @@ PAGES_TJ = {
     ("Putsen", "Lagningar och underlag kontrolleras innan färgtyp väljs."),
     ("Skriftligt kostnadsförslag", "Puts och panel redovisas var för sig."),
     ("Schema", "Kalkning och oljemålning planeras så att de inte krockar."),
-    ("Målning", "Putsen kalkas yta för yta, panelen strykes tunt med linoljefärg."),
+    ("Målning", "Putsen kalkas yta för yta, panelen stryks tunt med linoljefärg."),
     ("Genomgång", "Vi går igenom fasaderna och lämnar uppgift om färgtyperna."),
   ],
   "rot_h2": "ROT-avdrag för fasadmålning i Älvsjö",
@@ -330,7 +330,7 @@ PAGES_TJ = {
        "Sportstugorna beskrivs med mörkt bruna fasader och gröna snickerier, men också med faluröda fasader och vita snickerier. Vid en ommålning tar vi reda på vilken grupp huset hör till och vilken kulör det hade, innan vi föreslår färgsättning.",
      ],
      "aside": {"title": "Kulörer enligt riktlinjerna", "items": [
-       "Sommarvillor: bruna, gula, grå, beige", "Foder och listverk: avvikande färg", "Sportstugor: mörkbrunt eller faluröd"]}},
+       "Sommarvillor: bruna, gula, grå, beige", "Foder och listverk: avvikande färg", "Sportstugor: mörkbruna eller faluröda"]}},
     {"id": "nyahus-osteraker", "h2": "Rådet för nya hus och tillbyggnader",
      "paras": [
        "För ny bebyggelse skriver riktlinjerna att fasadmaterialet i huvudsak bör vara trä målat i ljusa kulörer med oljefärg eller Falu rödfärg, alternativt andra slamfärgskulörer, och att alternativa material prövas i bygglov. Det rådet är också en bra utgångspunkt när en tillbyggnad ska målas i samma veva som huset.",
@@ -536,7 +536,7 @@ PAGES_TJ = {
     ("Platsbesök", "Tegel, trä, skivor och nuvarande målning bedöms var för sig."),
     ("Husgruppen", "Kulören stäms av mot grannhusen och detaljplanen."),
     ("Skriftligt kostnadsförslag", "Per hus eller per grupp när flera målas samtidigt."),
-    ("Målning", "Tvätt, förarbete och strykning anpassad efter varje material."),
+    ("Målning", "Tvätt, förarbete och strykning anpassade efter varje material."),
     ("Dokumentation", "Färgtyp, kulör och tillverkare lämnas efter arbetet."),
   ],
   "rot_h2": "ROT-avdrag för fasadmålning i Kista",

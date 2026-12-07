@@ -77,7 +77,7 @@ PAGES_TJ = {
     {"id": "sprojsen-enskede", "h2": "Spröjsar som kom tillbaka",
      "paras": [
        "Riksantikvarieämbetet beskriver hur glasformaten växte under 1800-talet tills spröjsarna inte behövdes. Kring sekelskiftet och fram till 1930 kom stilideal med historiska förebilder, och spröjsarna kom tillbaka. Det är den tiden Gamla Enskedes fönster hör till.",
-       "Spröjsarna är ofta smäckra och det är där rötskador och lös kitt syns först. Vid en renovering byts bara skadade spröjsar och delar av bågen, med nytt virke som skarvas in efter det gamla. Profilerna behålls, så att fönstret ser likadant ut efteråt.",
+       "Spröjsarna är ofta smäckra och det är där rötskador och löst kitt syns först. Vid en renovering byts bara skadade spröjsar och delar av bågen, med nytt virke som skarvas in efter det gamla. Profilerna behålls, så att fönstret ser likadant ut efteråt.",
      ],
      "aside": None},
     {"id": "lovet-enskede", "h2": "Renovering eller ändring",

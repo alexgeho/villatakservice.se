@@ -62,7 +62,7 @@ PAGES_TJ = {
 "koksrenovering-ekero.html": {
   "kind": "district", "service": "koksrenovering", "ort": "Ekerö", "svc_label": "Köksrenovering",
   "title": "Köksrenovering på Ekerö – vedspis, brunn och sortering",
-  "description": "Köksrenovering på Ekerö: anmälan av vedspis och kakelugn, köksfläkt och sotning, vatten från egen brunn och plats för nya sopsorteringen.",
+  "description": "Köksrenovering på Ekerö: anmälan av vedspis och kakelugn, köksfläkt och sotning, vatten från egen brunn och plats för den nya sopsorteringen.",
   "h1": "Köksrenovering på Ekerö",
   "lead": "På Mälaröarna kan köket stå i ett hus med egen eldstad eller egen brunn, och med de nya sorteringsreglerna ska fler fraktioner sorteras ut hemma. Geal Entreprenad AB bygger om kök i villor och fritidshus på Ekerö, med gratis platsbesök, skriftligt kostnadsförslag och ROT-avdraget direkt på fakturan.",
   "card": "Vedspis, egen brunn och nya sopsorteringen.",

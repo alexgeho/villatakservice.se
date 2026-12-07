@@ -57,7 +57,7 @@ _FLERBO = ("Stockholms stad – Flerbostadshus", _S + "andra-byggnads-yttre-utse
 _SKORST = ("Stockholms stad – Eldstad, braskamin och skorsten", _S + "andra-byggnads-yttre-utseende/eldstad-braskamin-och-skorsten/")
 _HUV = ("Stockholms stad – Luftvärmepump, ventilationsaggregat och ventilationshuv",
         _S + "andra-byggnads-yttre-utseende/luftvarmepump-ventilationsaggregat-och-ventilationshuv/")
-_KULT = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område",
+_KULT = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område",
          _S + "andra-byggnads-yttre-utseende/kulturhistorisk-vardefull-byggnad-och-omrade/")
 _KLASS = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering",
           _S + "andra-byggnads-yttre-utseende/stadsmuseets-kulturhistoriska-klassificering/")

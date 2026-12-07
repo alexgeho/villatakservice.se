@@ -422,7 +422,7 @@ PAGES_TJ = {
     {"id": "lov-norrtalje", "h2": "Lov inom och utanför detaljplan",
      "paras": [
        "Norrtälje kommuns sida om fasadändring skiljer på läget. Inom detaljplan krävs inget bygglov för fasadändringar på ett en- eller tvåbostadshus, utom när detaljplanen har utökad lovplikt. Utanför detaljplan krävs lov om fastigheten ligger inom ett område som är särskilt värdefullt. I kommunens karta går det att kontrollera om fastigheten ligger i ett detaljplanerat område och om den är särskilt värdefull.",
-       "Kommunen ger allmän rådgivning men skriver att den inte kan bedöma enskilda åtgärder via e-post eller telefon. Den som vill ha ett bindande besked om ett fönsterbyte kräver lov kan ansöka om frivilligt lov, så att byggnadsnämnden gör en formell prövning.",
+       "Kommunen ger allmän rådgivning men skriver att den inte kan bedöma enskilda åtgärder via e-post eller telefon. Den som vill ha ett bindande besked om huruvida ett fönsterbyte kräver lov kan ansöka om frivilligt lov, så att byggnadsnämnden gör en formell prövning.",
        "Är huset ett gammalt sommarhus som ska bli åretruntbostad hör fönstren ofta ihop med tak och väggar. Läs mer under " + _L.format("takbyte-norrtalje.html", "takbyte i Norrtälje") + " och " + _L.format("snickare-norrtalje.html", "snickare i Norrtälje") + ".",
      ],
      "aside": None},

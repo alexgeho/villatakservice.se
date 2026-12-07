@@ -42,7 +42,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Danderyd – tillbyggnad, tomt och riktlinjer",
   "description": "Byggföretag i Danderyd: tillbyggnad och nybyggnad på villatomten med kommunens riktlinjer från 2024, fornlämningar, grannmedgivande och lovplikt.",
   "h1": "Byggföretag i Danderyd",
-  "lead": "Att bygga till eller bygga nytt på en tomt i Danderyd handlar lika mycket om tomten som om huset. Kommunens riktlinjer för kulturmiljön från 2024 säger något om var garaget får stå, hur mycket marken får sprängas och om stora tomter bör delas. Geal Entreprenad AB tar hand om byggprojektet som total entreprenad, från första skissen till slutbesiktning, och första steget är att läsa vad som gäller för just din fastighet.",
+  "lead": "Att bygga till eller bygga nytt på en tomt i Danderyd handlar lika mycket om tomten som om huset. Kommunens riktlinjer för kulturmiljön från 2024 säger något om var garaget får stå, hur mycket marken får sprängas och om stora tomter bör delas. Geal Entreprenad AB tar hand om byggprojektet som totalentreprenad, från första skissen till slutbesiktning, och första steget är att läsa vad som gäller för just din fastighet.",
   "card": "Tillbyggnad, tomt och kommunens riktlinjer.",
   "sections": [
     {"id": "riktlinjer-danderyd", "anchor": "Riktlinjerna",
@@ -135,7 +135,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Sollentuna – tillbyggnad, tomtdelning och lov",
   "description": "Byggföretag i Sollentuna: tillbyggnad nära järnvägen, minsta tomtstorlek i villastäderna, handlingar till bygglovet och översiktsplanens syn på förtätning.",
   "h1": "Byggföretag i Sollentuna",
-  "lead": "Sollentunas villastäder är gamla och lummiga, och kommunen vill att de ska förbli det. Det märks när du vill dela tomten, bygga ett hus till eller bygga ut det du har. Geal Entreprenad AB driver byggprojekt i Sollentuna som total entreprenad, med en kontakt från skiss till slutbesiktning, och vi börjar med vad detaljplanen och översiktsplanen säger om just din tomt.",
+  "lead": "Sollentunas villastäder är gamla och lummiga, och kommunen vill att de ska förbli det. Det märks när du vill dela tomten, bygga ett hus till eller bygga ut det du har. Geal Entreprenad AB driver byggprojekt i Sollentuna som totalentreprenad, med en kontakt från skiss till slutbesiktning, och vi börjar med vad detaljplanen och översiktsplanen säger om just din tomt.",
   "card": "Tillbyggnad, tomtdelning och lov.",
   "sections": [
     {"id": "villastad", "anchor": "Villastäderna",
@@ -228,7 +228,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Järfälla – planbesked, extra bostad och ansvar",
   "description": "Byggföretag i Järfälla: tillbyggnad, extra bostad i villan och nytt hus på tomten, planbesked i Skälby, lovfria regler och vem som har arbetsmiljöansvaret.",
   "h1": "Byggföretag i Järfälla",
-  "lead": "I Järfälla handlar många byggfrågor om att få plats med fler: en extra bostad i villan, en tillbyggnad för en växande familj eller ett nytt hus på en del av tomten. Geal Entreprenad AB bygger i Järfälla som total entreprenad. Du har en kontakt, ett skriftligt avtal och vi tar ansvar för att delarna passar ihop.",
+  "lead": "I Järfälla handlar många byggfrågor om att få plats med fler: en extra bostad i villan, en tillbyggnad för en växande familj eller ett nytt hus på en del av tomten. Geal Entreprenad AB bygger i Järfälla som totalentreprenad. Du har en kontakt, ett skriftligt avtal och vi tar ansvar för att delarna passar ihop.",
   "card": "Planbesked, extra bostad och ansvar.",
   "sections": [
     {"id": "skalby", "anchor": "Planbesked",
@@ -236,7 +236,7 @@ PAGES_TJ = {
      "paras": [
        "Järfällas gällande översiktsplan, Järfälla – nu till 2030, antogs 2014 och bedömdes som aktuell 2018. Där beskrivs Skälby som ett område med bibehållen karaktär, där en varsam förtätning är möjlig med bostäder som är anpassade till den befintliga bebyggelsen, till exempel med likartad utformning och likartad placering på tomten.",
        "Hur det kan gå till syns i ett planuppdrag från 2020 för två parhus vid Hjälmvägen i Skälby. Ägarna ville dela två fastigheter till fyra och begärde planbesked. Den gällande detaljplanen angav en minsta fastighetsstorlek på 850 kvadratmeter, att huvudbyggnaden inte fick vara större än 140 kvadratmeter och att garage och uthus fick vara högst 30 kvadratmeter. Kommunen påpekade att varje ny fastighet får egna lovfria åtgärder, vilket kan göra att mer av marken hårdgörs och att mer dagvatten rinner till grannarna.",
-       "Av samma handling framgår att kommunen kan prioritera planärenden för privata bostadstomter där minst två fastighetsägare samordnar sig och begär planbesked tillsammans, och att kostnaden för detaljplanen bekostas av sökanden genom ett plankostnadsavtal.",
+       "Av samma handling framgår att kommunen kan prioritera planärenden för privata bostadstomter där minst två fastighetsägare samordnar sig och begär planbesked tillsammans, och att detaljplanen bekostas av sökanden genom ett plankostnadsavtal.",
      ],
      "aside": {"title": "Innan tomten delas", "items": [
        "Läs detaljplanens minsta tomtstorlek",
@@ -263,7 +263,7 @@ PAGES_TJ = {
     {"id": "arbetsmiljo-jarfalla", "h2": "Vem har arbetsmiljöansvaret på din tomt?",
      "paras": [
        "Enligt arbetsmiljölagen är den som låter utföra ett byggarbete byggherre och ska bland annat utse byggarbetsmiljösamordnare för planering och projektering och för utförandet. Anlitar du som privatperson ett företag som självständigt ansvarar för planeringen eller utförandet, och konsumenttjänstlagen gäller för uppdraget, ligger de skyldigheterna i stället på företaget vid arbetets utförande, om ni inte skriftligen har avtalat något annat.",
-       "Det är en av fördelarna med en total entreprenad. Du köper hela projektet av ett företag, vi samordnar alla som arbetar på tomten och du slipper hålla ihop flera avtal. Läs mer om hur det fungerar på sidan om " + _L.format("byggfirma.html", "byggfirma i Stockholm") + ", eller om " + _L.format("villarenovering.html", "renovering av hela villan") + ".",
+       "Det är en av fördelarna med en totalentreprenad. Du köper hela projektet av ett företag, vi samordnar alla som arbetar på tomten och du slipper hålla ihop flera avtal. Läs mer om hur det fungerar på sidan om " + _L.format("byggfirma.html", "byggfirma i Stockholm") + ", eller om " + _L.format("villarenovering.html", "renovering av hela villan") + ".",
      ],
      "aside": None},
   ],
@@ -320,7 +320,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Haninge – bygga i omvandlingsområden",
   "description": "Byggföretag i Haninge: nytt hus eller tillbyggnad när fritidshusområdet blir permanentboende, anstånd med bygglov, genomförandetid och VA-anslutning.",
   "h1": "Byggföretag i Haninge",
-  "lead": "Haninge har många fritidshusområden där allt fler bor året runt, och kommunen planlägger dem för permanentboende. För den som vill bygga nytt eller bygga ut betyder det att tidpunkten styrs av detaljplanen och av när gator och vatten och avlopp är klara. Geal Entreprenad AB bygger i Haninge som total entreprenad och hjälper dig att planera projektet efter kommunens tidsplan.",
+  "lead": "Haninge har många fritidshusområden där allt fler bor året runt, och kommunen planlägger dem för permanentboende. För den som vill bygga nytt eller bygga ut betyder det att tidpunkten styrs av detaljplanen och av när gator och vatten och avlopp är klara. Geal Entreprenad AB bygger i Haninge som totalentreprenad och hjälper dig att planera projektet efter kommunens tidsplan.",
   "card": "Nytt hus och tillbyggnad i omvandlingsområden.",
   "sections": [
     {"id": "omvandling", "anchor": "Omvandlingen",
@@ -412,7 +412,7 @@ PAGES_TJ = {
   "title": "Byggföretag på Värmdö – byggrätt, PFO och strandskydd",
   "description": "Byggföretag på Värmdö: bygga ut eller bygga nytt när fritidshusområdet planläggs, kommunens riktlinjer för PFO-områdena, strandskydd och lovfria regler.",
   "h1": "Byggföretag på Värmdö",
-  "lead": "På Värmdö hänger frågan om vad du får bygga ofta ihop med var ditt område befinner sig i kommunens planering. I de prioriterade förändringsområdena ses byggrätterna över, och nära vattnet gäller strandskyddet. Geal Entreprenad AB bygger på Värmdö som total entreprenad, och vi börjar med att reda ut vad som gäller för tomten innan något ritas.",
+  "lead": "På Värmdö hänger frågan om vad du får bygga ofta ihop med var ditt område befinner sig i kommunens planering. I de prioriterade förändringsområdena ses byggrätterna över, och nära vattnet gäller strandskyddet. Geal Entreprenad AB bygger på Värmdö som totalentreprenad, och vi börjar med att reda ut vad som gäller för tomten innan något ritas.",
   "card": "Byggrätt, PFO-områden och strandskydd.",
   "sections": [
     {"id": "pfo", "anchor": "PFO-områdena",
@@ -504,7 +504,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Tyresö – från startbesked till slutbesked",
   "description": "Byggföretag i Tyresö: tillbyggnad och nytt hus med startbesked, utstakning och slutbesked, kommunens tillsyn, avstyckning och råd om vatten vid huset.",
   "h1": "Byggföretag i Tyresö",
-  "lead": "Ett byggprojekt i Tyresö har flera kontrollpunkter mellan idé och inflyttning: lov eller anmälan, startbesked, utstakning, lägeskontroll och slutbesked. Hoppar man över någon kan det bli ett tillsynsärende. Geal Entreprenad AB driver byggprojekt i Tyresö som total entreprenad och håller ordning på stegen åt dig, med en kontakt genom hela bygget.",
+  "lead": "Ett byggprojekt i Tyresö har flera kontrollpunkter mellan idé och inflyttning: lov eller anmälan, startbesked, utstakning, lägeskontroll och slutbesked. Hoppar man över någon kan det bli ett tillsynsärende. Geal Entreprenad AB driver byggprojekt i Tyresö som totalentreprenad och håller ordning på stegen åt dig, med en kontakt genom hela bygget.",
   "card": "Startbesked, utstakning och slutbesked.",
   "sections": [
     {"id": "lov-tyreso", "anchor": "Lov och anmälan",

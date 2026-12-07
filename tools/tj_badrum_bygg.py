@@ -461,11 +461,11 @@ PAGES_TJ = {
 "byggforetag-taby.html": {
   "kind": "district", "service": "byggforetag", "ort": "Täby", "svc_label": "Byggföretag",
   "title": "Byggföretag i Täby – tillbyggnad, gästhus och renovering",
-  "description": "Byggföretag i Täby: tillbyggnad, gästhus och renovering av villor och grupphus som total "
-                 "entreprenad, med kommunens kulturmiljöråd och nya PBL.",
+  "description": "Byggföretag i Täby: tillbyggnad, gästhus och renovering av villor och grupphus som "
+                 "totalentreprenad, med kommunens kulturmiljöråd och nya PBL.",
   "h1": "Byggföretag i Täby",
-  "lead": "Som byggföretag i Täby bygger vi till, bygger nytt på tomten och renoverar villor och radhus som total "
-          "entreprenad, med en kontakt från ritning till slutbesiktning. I Täby styrs mycket av vilken epok huset "
+  "lead": "Som byggföretag i Täby bygger vi till, bygger nytt på tomten och renoverar villor och radhus som "
+          "totalentreprenad, med en kontakt från ritning till slutbesiktning. I Täby styrs mycket av vilken epok huset "
           "tillhör och av kommunens råd för kulturmiljöer, så vi börjar med huset och reglerna innan något ritas.",
   "card": "Tillbyggnad, gästhus och renovering.",
   "sections": [
@@ -477,7 +477,7 @@ PAGES_TJ = {
        "eller " + L.format("attefallshus.html", "attefallshus") + " för en vuxen son eller dotter, en inredd vind "
        "eller en " + L.format("villarenovering.html", "renovering av hela villan") + " med nytt kök, badrum och "
        "ytskikt. Ofta blir det en kombination, och då är det en fördel att ett företag håller ihop helheten.",
-       "Vi arbetar som total entreprenad: du har en kontakt, vi samordnar snickare, plattsättare, målare och "
+       "Vi arbetar som totalentreprenad: du har en kontakt, vi samordnar snickare, plattsättare, målare och "
        "behöriga installatörer för el och VVS, och vi ansvarar för att delarna passar ihop. Vill du veta mer om "
        "hur det fungerar, se " + L.format("byggfirma.html", "byggfirma i Stockholm") + ".",
      ],
@@ -662,7 +662,7 @@ PAGES_TJ = {
     {"id": "material",
      "h2": "Bygga till så att det ser ut att höra till",
      "paras": [
-       "I Lidingö villastad har de äldre villorna höga tak med rött lertegel, i Brevik ligger tegel, skiffer eller "
+       "På Lidingö villastad har de äldre villorna höga tak med rött lertegel, i Brevik ligger tegel, skiffer eller "
        "plåt på sadeltaken och i Mölna radhusby är tak- och gavelsprången avtäckta med koppar. En tillbyggnad som "
        "ska bli godkänd, och som ska se ut att ha funnits där länge, behöver därför ofta samma takmaterial, samma "
        "takfot och en fasad som möter originalet.",
@@ -670,7 +670,7 @@ PAGES_TJ = {
        "ansökan. Ska huset också renoveras i samma veva samordnar vi det i en och samma entreprenad, se "
        + L.format("villarenovering.html", "villarenovering") + ". Mer om ytan du kan vinna finns under "
        + L.format("tillbyggnad.html", "tillbyggnad") + " och " + L.format("attefallshus.html", "attefallshus") +
-       ", och om hur total entreprenad fungerar under " + L.format("byggfirma.html", "byggfirma i Stockholm") + ".",
+       ", och om hur totalentreprenad fungerar under " + L.format("byggfirma.html", "byggfirma i Stockholm") + ".",
      ],
      "aside": None},
   ],

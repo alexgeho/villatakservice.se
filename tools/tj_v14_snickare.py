@@ -70,7 +70,7 @@ _STH_TILL = ("Stockholms stad – Tillbyggnad, bygglovsbefriad (bygglov.stockhol
 _STH_MPA = ("Stockholms stad – Mur, plank, altan (bygglov.stockholm)", _SB + "bygga-nytt-och-bygga-till/mur-plank-altan/")
 _STH_HACK = ("Stockholms stad – Häckar och träd (bygglov.stockholm)", _SB + "andra-mark/hackar-och-trad/")
 _STH_FD = ("Stockholms stad – Fönster och dörrar (bygglov.stockholm)", _SB + "andra-byggnads-yttre-utseende/fonster-och-dorrar/")
-_STH_KVB = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område (bygglov.stockholm)",
+_STH_KVB = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område (bygglov.stockholm)",
             _SB + "andra-byggnads-yttre-utseende/kulturhistorisk-vardefull-byggnad-och-omrade/")
 _STH_KLASS = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering (bygglov.stockholm)",
               _SB + "bygga-nytt-och-bygga-till/stadsmuseets-kulturhistoriska-klassificering/")
@@ -192,11 +192,11 @@ PAGES_TJ = {
      "paras": [
        "Stadens vägledning Varsam utveckling av småhus- och villaområden berättar att järnvägen gav upphov till små stationssamhällen utanför stadens dåvarande gränser. På 1910-talet växte de till större samhällen, och några, till exempel Spånga och Älvsjö, fick status som municipalsamhällen med egen administration och beskattningsrätt.",
        "Stadsplanen för Älvsjö villastad togs fram av Per Olof Hallman enligt samma grundprinciper som hans planer för den tidiga trädgårdsstaden. Fritt liggande hus på tomter om 1 500–3 000 kvadratmeter blev karakteristiskt för villastäderna. När nya planer gjordes för delar av dem under 1930-talet blev tomterna mindre, 700–1 000 kvadratmeter. Husen var som regel indragna från gatan med en grön förgård, och gatorna kantades av klippta häckar eller staket.",
-       "I vägledningens tabell är del av Älvsjö både kulturhistoriskt värdefull miljö och ett område med generösa byggrätter, medan delar av Långbro, Långsjö och delar av Herrängen har generösa byggrätter. I basområdet Älvsjö fanns 2025 enligt stadens områdesfakta 214 bostäder i småhus, och 191 av dem var äganderätter.",
+       "I vägledningens tabell är en del av Älvsjö både kulturhistoriskt värdefull miljö och ett område med generösa byggrätter, medan delar av Långbro, Långsjö och delar av Herrängen har generösa byggrätter. I basområdet Älvsjö fanns 2025 enligt stadens områdesfakta 214 bostäder i småhus, och 191 av dem var äganderätter.",
      ],
      "aside": {"title": "Villastaden enligt vägledningen", "items": [
        "Stadsplan av Per Olof Hallman", "Tomter om 1 500–3 000 m²",
-       "Grön förgård mot gatan", "Häck eller staket i gatan"]}},
+       "Grön förgård mot gatan", "Häck eller staket mot gatan"]}},
     {"id": "staket-alvsjo", "h2": "Staket, spaljé eller plank – det avgör lovet",
      "paras": [
        "Stockholms stad beskriver ett plank som en tät och relativt hög konstruktion som skyddar mot insyn eller buller. Ett staket är lägre och glesare och har en avgränsande funktion, och en spaljé består till övervägande del av luft. Vanligtvis behövs inget bygglov för ett glesare staket eller en spaljé, men det beror på höjd, täthet, längd och utformning.",
@@ -215,7 +215,7 @@ PAGES_TJ = {
      "aside": None},
     {"id": "altan-alvsjo", "h2": "Altanen på den stora trädgårdstomten",
      "paras": [
-       "En altan kräver bygglov på samma höjdgränser som ett plank: 1,8 meter inom 3,6 meter från en byggnad och 1,2 meter längre bort. Lovfria altaner får avvika från detaljplanen så länge den totala ytan inte överstiger 50,0 kvadratmeter. Får altanen tak eller väggar kan det i stället bli en tillbyggnad.",
+       "En altan kräver bygglov vid samma höjdgränser som ett plank: 1,8 meter inom 3,6 meter från en byggnad och 1,2 meter längre bort. Lovfria altaner får avvika från detaljplanen så länge den totala ytan inte överstiger 50,0 kvadratmeter. Får altanen tak eller väggar kan det i stället bli en tillbyggnad.",
        "Vägledningen ber också om omsorg när marknivån ändras, om befintlig vegetation, berghällar och stödmurar. Inom detaljplan krävs marklov om höjdläget ändras mer än 0,5 meter. Om husets fasad läser du mer under " + _L.format("fasadrenovering-alvsjo.html", "fasadrenovering i Älvsjö") + ".",
      ],
      "aside": None},
@@ -382,7 +382,7 @@ PAGES_TJ = {
     {"id": "vaggar-kista", "h2": "Flytta en vägg: bärande eller inte?",
      "paras": [
        "Ändrar du planlösningen inom lägenheten utan att något tekniskt egenskapskrav påverkas behövs ingen anmälan, enligt Stockholms stad. Påverkas däremot den bärande konstruktionen, brandskyddet, ventilationen eller vatten och avlopp krävs anmälan, och arbetet får inte börja förrän du har fått startbesked. Delar du en lägenhet till två krävs bygglov, eftersom det skapar ytterligare en bostad. Att flytta eller bygga ut kök eller badrum inom lägenheten kräver ingen anmälan så länge inget tekniskt egenskapskrav påverkas, men andra anmälningspliktiga delar kan följa med.",
-       "Om väggen bär kan du få en första bild av husets ritningar, som går att se i stadens e-tjänst Bygg- och plantjänsten. Staden varnar för att ritningar kan vara ofullständiga och att det inte är säkert att de som byggde följde dem. Staden kan inte heller bedöma åt dig om ändringen rör den bärande konstruktionen, utan hänvisar till en konstruktör när du är osäker.",
+       "En första bild av om väggen bär kan du få från husets ritningar, som går att se i stadens e-tjänst Bygg- och plantjänsten. Staden varnar för att ritningar kan vara ofullständiga och att det inte är säkert att de som byggde följde dem. Staden kan inte heller bedöma åt dig om ändringen rör den bärande konstruktionen, utan hänvisar till en konstruktör när du är osäker.",
      ],
      "aside": None},
     {"id": "inredning-kista", "h2": "Garderober, innerdörrar och foder",
@@ -468,7 +468,7 @@ PAGES_TJ = {
        "Placering och omgivning", "Ändamål"]}},
     {"id": "sikt-sundbyberg", "h2": "Plank vid utfarten och sikttriangeln",
      "paras": [
-       "Ett plank eller en mur över 1,2 meter ska stå 4,5 meter från gränsen mot granne, samfällighet eller allmän plats, annars krävs skriftligt medgivande. Mot allmän platsmark skickas förfrågan till kommunstyrelsen. Avståndet till järnvägsspår ska vara minst 30 meter. Ibland kan det krävas en utstakning och en lägeskontroll, så att planket hamnar på rätt sida gränsen.",
+       "Ett plank eller en mur över 1,2 meter ska stå 4,5 meter från gränsen mot granne, samfällighet eller allmän plats, annars krävs skriftligt medgivande. Mot allmän platsmark skickas förfrågan till kommunstyrelsen. Avståndet till järnvägsspår ska vara minst 30 meter. Ibland kan det krävas en utstakning och en lägeskontroll, så att planket hamnar på rätt sida om gränsen.",
        "Staden lägger också vikt vid trafiksäkerheten. Vid en utfart mot gata bör staket, plank, mur och växter inte vara högre än 0,7 meter inom sikttriangeln, och sikten bör vara fri minst 2,5 meter från gatan eller gångbanan. På en hörntomt sträcker sig triangeln minst 10 meter åt vardera hållet, och mot en cykelväg 5 meter utmed cykelvägen och 10 meter utmed gatan.",
      ],
      "aside": {"title": "Sikttriangel vid utfart", "items": [
@@ -564,7 +564,7 @@ PAGES_TJ = {
     {"id": "entre-vallingby", "h2": "Entrétrappa, skärmtak och förråd",
      "paras": [
        "Vägledningen beskriver hur radhusen i tunnelbanestäderna byggdes på bryn och platåer utanför centrum, med en mjuk anpassning till terrängen där nivåskillnaderna ofta tas upp med en suterrängvåning.",
-       "En ruttnad entrétrappa i trä eller ett räcke som har lossnat kan ofta byggas om i samma form. Ett nytt skärmtak över entrén räknas däremot som en tillbyggnad och ett förråd som en komplementbyggnad, och inom riksintresset gäller inte lovbefrielsen för dem. Om kulörerna på radhuset läser du under " + _L.format("malare-vallingby.html", "målare i Vällingby") + ", och om plåten på taket under " + _L.format("platslagare-vallingby.html", "plåtslagare i Vällingby") + ".",
+       "En rutten entrétrappa i trä eller ett räcke som har lossnat kan ofta byggas om i samma form. Ett nytt skärmtak över entrén räknas däremot som en tillbyggnad och ett förråd som en komplementbyggnad, och inom riksintresset gäller inte lovbefrielsen för dem. Om kulörerna på radhuset läser du under " + _L.format("malare-vallingby.html", "målare i Vällingby") + ", och om plåten på taket under " + _L.format("platslagare-vallingby.html", "plåtslagare i Vällingby") + ".",
      ],
      "aside": None},
   ],

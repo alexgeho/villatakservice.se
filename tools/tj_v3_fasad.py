@@ -562,7 +562,7 @@ PAGES_TJ = {
     ("Behöver vi lov för att foga om tegelfasaden i Hersby åker?",
      "Omfogning i samma utförande är underhåll. Har detaljplanen utökad lovplikt för underhåll eller en skyddsbestämmelse kan lov ändå krävas, så kontrollera planen och stadens karta."),
     ("Går det att tilläggsisolera ett radhus på Stureplatån?",
-     "Utvändigt är det svårt utan att putsfasadens uttryck förändras, och området är utpekat som särskilt värdefullt. Vinden eller invändiga åtgärder är ofta ett bättre ställe att börja."),
+     "Utvändigt är det svårt utan att putsfasadens uttryck förändras, och området är utpekat som särskilt värdefullt. Vinden eller invändiga åtgärder är ofta ett bättre ställe att börja på."),
     ("Varför släpper putsen på vårt hus på Lidingö?",
      "Enligt Boverket beror putsbortfall i de allra flesta fall på fukt. Vi letar efter källan, som bleck, sockel eller sprickor, innan putsen lagas."),
     ("Är kulturmiljöprogrammets råd för Hersby bindande?",

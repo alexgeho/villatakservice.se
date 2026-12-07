@@ -112,7 +112,7 @@ _SFV = ("Statens fastighetsverk – Tekniska anvisningar: Byggnadsmåleri (pdf)"
         "https://cms.sfv.se/Media/rjipfhvw/sfv-byggnadsmaleri-2012.pdf")
 _RIKS = ("Stockholms stad – Översiktsplan: Riksintressen enligt miljöbalken (pdf)",
          "https://vaxer.stockholm/siteassets/stockholm-vaxer/tema/oversiktsplan-for-stockholm/riksintresse-ta.pdf")
-_SB_KV = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område",
+_SB_KV = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område",
           "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/kulturhistorisk-vardefull-byggnad-och-omrade/")
 _OF = "https://start.stockholm/globalassets/start/om-stockholms-stad/utredningar-statistik-och-fakta/statistik/omradesfakta/"
 _BRL = ("Riksdagen – Bostadsrättslag (1991:614)",
@@ -155,7 +155,7 @@ PAGES_TJ = {
      "aside": None},
     {"id": "ansvar-kungsholmen", "h2": "Vem underhåller vad i bostadsrätten?",
      "paras": [
-       "Enligt bostadsrättslagens sjunde kapitel, 12 §, ska bostadsrättshavaren på egen bekostnad hålla lägenheten i gott skick, om inte stadgarna bestämmer något annat. Föreningen ska enligt 4 § hålla lägenheten, huset och marken i gott skick i den mån ansvaret inte ligger på medlemmen. Lagen drar alltså bara en ram. Var gränsen går för fönster, lägenhetsdörr och element står i den egna föreningens stadgar, och dem läser vi tillsammans med dig innan arbetet planeras.",
+       "Enligt bostadsrättslagens sjunde kapitel, 12 §, ska bostadsrättshavaren på egen bekostnad hålla lägenheten i gott skick, om inte stadgarna bestämmer något annat. Föreningen ska enligt 4 § hålla lägenheten, huset och marken i gott skick i den mån ansvaret inte ligger på medlemmen. Lagen drar alltså bara upp en ram. Var gränsen går för fönster, lägenhetsdörr och element står i den egna föreningens stadgar, och dem läser vi tillsammans med dig innan arbetet planeras.",
        "Samma kapitel säger i 9 § att den som bor i lägenheten ska se till att grannarna inte utsätts för störningar som inte skäligen bör tålas, och att föreningens ordningsregler ska följas. Vi frågar därför efter reglerna för arbetstider och trapphus, täcker golvet där vi bär in material och lägger slipning och spackling på tider som föreningen godtar. Hur dammet från en " + _L.format("golvslipning-kungsholmen.html", "golvslipning på Kungsholmen") + " hanteras beskrivs på sin egen sida.",
      ],
      "aside": {"title": "Läs i stadgarna", "items": [
@@ -237,7 +237,7 @@ PAGES_TJ = {
      "aside": None},
     {"id": "tvatta-sodermalm", "h2": "Tvätta för gott innan något målas om",
      "paras": [
-       "Riksantikvarieämbetet påpekar att en hel ommålning inomhus inte är nödvändig i varje fall. Är ytorna i gott skick bortsett från smuts och mindre skador kan man \"tvätta för gott\", alltså rengöra milt och bättra skadorna med samma färgtyp. Metoden används sällan i dag, skriver handboken, trots att resultatet ofta blir lättare att renovera nästa gång och äldre målerihantverk inte suddas ut. Ett oskadat limfärgstak som bara är smutsigt kan i regel torrborstas med en mjuk borste, och mindre partier kan gnuggas rena med inkråm från ett färskt franskbröd.",
+       "Riksantikvarieämbetet påpekar att en hel ommålning inomhus inte är nödvändig i varje fall. Är ytorna i gott skick bortsett från smuts och mindre skador kan man ”tvätta för gott”, alltså rengöra milt och bättra skadorna med samma färgtyp. Metoden används sällan i dag, skriver handboken, trots att resultatet ofta blir lättare att renovera nästa gång och äldre målerihantverk inte suddas ut. Ett oskadat limfärgstak som bara är smutsigt kan i regel torrborstas med en mjuk borste, och mindre partier kan gnuggas rena med inkråm från ett färskt franskbröd.",
        "Bättring fungerar olika bra beroende på färgtypen. Statens fastighetsverk skriver att det kan vara svårt att bättra en yta som är målad med emulsionsfärg, eftersom bättringarna ofta syns. Linoljefärg går däremot att måla i många skikt utan att den gamla färgen måste bort. Därför tittar vi på färgtypen innan vi lovar att en skadad vägg kan lagas med några penseldrag, och säger till om ett helt rum behöver strykas för att resultatet ska bli jämnt.",
      ],
      "aside": {"title": "Före ommålning", "items": [
@@ -558,7 +558,7 @@ PAGES_TJ = {
        "971 småhus", "404 bostadsrätter, 482 äganderätter"]}},
     {"id": "asbest-kista", "h2": "Slipa inte innan du vet vad som sitter i väggen",
      "paras": [
-       "Boverket skriver att det är sannolikt att det finns asbest någonstans i en byggnad som är uppförd mellan 1940 och 1980, och att asbest även kan ha kommit in med produkter vid senare renoveringar. Bland exemplen på var den kan finnas nämner Boverket färger, puts, väggskivor, fogmassor, tätmassor och kakelfix. Användningen förbjöds i byggsektorn först 1982, och husen i Kista byggdes alltså innan förbudet.",
+       "Boverket skriver att det är sannolikt att det finns asbest någonstans i en byggnad som är uppförd mellan 1940 och 1980, och att asbest även kan ha kommit in med produkter vid senare renoveringar. Bland exemplen på var den kan finnas nämner Boverket färger, puts, väggskivor, fogmassor, tätmassor och kakelfix. Användningen förbjöds i byggsektorn först 1982, och husen i Kista byggdes alltså före förbudet.",
        "Så länge asbesten är bunden är den ingen fara. Men när materialet slipas, skrapas eller borras kan fibrer frigöras, och de kan sväva i inomhusluften i många timmar. Det enda säkra sättet att veta är enligt Boverket att ta prover och låta analysera dem. Ska en vägg, en fog eller ett gammalt färglager slipas ner låter vi därför ta ett prov först, och visar det asbest är det ett företag med tillstånd från Arbetsmiljöverket som får sanera.",
      ],
      "aside": {"title": "Kan innehålla asbest enligt Boverket", "items": [

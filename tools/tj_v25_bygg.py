@@ -70,7 +70,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Farsta – en ny bostad i villan",
   "description": "Byggföretag i Farsta: inreda en ny bostad i villan, när det är bygglovsbefriat, utökad lovplikt i småstugeområdena och kraven på den nya bostaden.",
   "h1": "Byggföretag i Farsta",
-  "lead": "Många villor i Farsta är små, och fler familjer funderar på att inreda en egen bostad i huset för en förälder, ett vuxet barn eller för uthyrning. Geal Entreprenad AB bygger om villor i Farsta som total entreprenad och reder först ut om det räcker med en anmälan eller om bygglov krävs.",
+  "lead": "Många villor i Farsta är små, och fler familjer funderar på att inreda en egen bostad i huset för en förälder, ett vuxet barn eller för uthyrning. Geal Entreprenad AB bygger om villor i Farsta som totalentreprenad och reder först ut om det räcker med en anmälan eller om bygglov krävs.",
   "card": "En ny bostad i villan.",
   "sections": [
     {"id": "smahusen-farsta", "anchor": "Småhusen i Farsta",
@@ -162,7 +162,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Spånga – riva och bygga nytt hus",
   "description": "Byggföretag i Spånga: riva en villa och bygga nytt i villastäderna, rivningslov, materialinventering, kontrollansvarig och klimatdeklarationen.",
   "h1": "Byggföretag i Spånga",
-  "lead": "I Spångas villastäder står hus från olika epoker sida vid sida, och ibland är det ett gammalt hus som ska ersättas med ett nytt. Geal Entreprenad AB bygger nya villor i Spånga som total entreprenad och tar hand om både rivningen och det nya huset.",
+  "lead": "I Spångas villastäder står hus från olika epoker sida vid sida, och ibland är det ett gammalt hus som ska ersättas med ett nytt. Geal Entreprenad AB bygger nya villor i Spånga som totalentreprenad och tar hand om både rivningen och det nya huset.",
   "card": "Riva och bygga nytt hus.",
   "trust": _TRUST_NY,
   "sections": [
@@ -355,7 +355,7 @@ PAGES_TJ = {
   "title": "Byggföretag på Södermalm – inreda vinden till bostäder",
   "description": "Byggföretag på Södermalm: inreda vinden i ett flerbostadshus, bygglov, tillgänglighet och 35-kvadratsundantaget, brandskydd och detaljplanens förbud.",
   "h1": "Byggföretag på Södermalm",
-  "lead": "När en bostadsrättsförening på Södermalm vill bygga nya lägenheter är vinden ofta den enda plats som finns kvar. Geal Entreprenad AB bygger vindslägenheter som total entreprenad och hjälper föreningen genom bygglov, brandskydd och projektering.",
+  "lead": "När en bostadsrättsförening på Södermalm vill bygga nya lägenheter är vinden ofta den enda plats som finns kvar. Geal Entreprenad AB bygger vindslägenheter som totalentreprenad och hjälper föreningen genom bygglov, brandskydd och projektering.",
   "card": "Inreda vinden till bostäder.",
   "trust": _TRUST_BRF,
   "sections": [
@@ -454,7 +454,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Vasastan – när en lokal blir bostad",
   "description": "Byggföretag i Vasastan: bygga om en lokal till bostad, bygglov för ändrad användning, den senaste faktiska användningen och kraven på den nya bostaden.",
   "h1": "Byggföretag i Vasastan",
-  "lead": "I Vasastans stenhus finns butiker, kontor och lager i gatuplanet och källaren, och ibland vill en förening eller fastighetsägare göra om en sådan lokal till bostad. Geal Entreprenad AB bygger om lokaler till bostäder som total entreprenad och börjar med lovfrågan.",
+  "lead": "I Vasastans stenhus finns butiker, kontor och lager i gatuplanet och källaren, och ibland vill en förening eller fastighetsägare göra om en sådan lokal till bostad. Geal Entreprenad AB bygger om lokaler till bostäder som totalentreprenad och börjar med lovfrågan.",
   "card": "När en lokal blir bostad.",
   "trust": _TRUST_BRF,
   "sections": [
@@ -553,11 +553,11 @@ PAGES_TJ = {
   "title": "Byggföretag på Östermalm – slå ihop två lägenheter",
   "description": "Byggföretag på Östermalm: slå ihop två lägenheter, när anmälan krävs, bärande väggar och ofullständiga ritningar, styrelsens tillstånd och klassade hus.",
   "h1": "Byggföretag på Östermalm",
-  "lead": "Att slå ihop två lägenheter till en större våning är ett vanligt önskemål på Östermalm. Geal Entreprenad AB tar sådana projekt som total entreprenad och reder ut vad som kräver anmälan, styrelsens tillstånd och en konstruktörs bedömning.",
+  "lead": "Att slå ihop två lägenheter till en större våning är ett vanligt önskemål på Östermalm. Geal Entreprenad AB tar sådana projekt som totalentreprenad och reder ut vad som kräver anmälan, styrelsens tillstånd och en konstruktörs bedömning.",
   "card": "Slå ihop två lägenheter.",
   "sections": [
     {"id": "sammanslagning-ostermalm", "anchor": "Sammanslagningen",
-     "h2": "Ingen bygglov, men ofta anmälan",
+     "h2": "Inget bygglov, men ofta anmälan",
      "paras": [
        "Stockholms stad skriver att en sammanslagning av flera lägenheter inte kräver bygglov, men att du kan behöva skicka in en anmälan och invänta startbesked. Att dela en lägenhet i två kräver däremot bygglov, eftersom det tillkommer en bostad.",
        "Anmälan krävs för åtgärder som avsevärt påverkar något av de tekniska egenskapskraven. När två lägenheter blir en gäller det i regel bärande konstruktion och brandskydd, och ofta också ventilation och vatten och avlopp.",

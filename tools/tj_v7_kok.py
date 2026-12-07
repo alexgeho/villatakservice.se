@@ -166,7 +166,7 @@ PAGES_TJ = {
   ],
   "price_h2": "Vad påverkar priset på ett kök i Enskede?",
   "price": [
-    "Mest om köket stannar vid stammen eller flyttas, om en ny kanal behövs och om ett andra kök kräver lov "
+    "Mest avgör om köket stannar vid stammen eller flyttas, om en ny kanal behövs och om ett andra kök kräver lov "
     "och anpassning till dagens krav. Små rum med sneda väggar gör också att mer inredning måste anpassas på "
     "plats. Efter ett gratis besök får du ett skriftligt kostnadsförslag.",
   ],
@@ -264,7 +264,7 @@ PAGES_TJ = {
        "frånluft och ska uppfylla kraven för imkanal. Ska spisen flyttas bort från den befintliga kanalen "
        "måste en ny dras, och påverkar den nya fläkten eller kanalen ventilationsflödena räknas det som en "
        "väsentlig ändring som kräver anmälan.",
-       "I en villa med inredd vind kan en ny kanal behöva gå genom flera bjälklag och ut genom taket. Ta hål "
+       "I en villa med inredd vind kan en ny kanal behöva gå genom flera bjälklag och ut genom taket. Att ta hål "
        "i bjälklag eller bärande delar kan påverka konstruktionen, och då ska en konsult bedöma det. "
        "Staden råder också till att fråga sotaren tidigt, eftersom en del äldre kanaler inte har de mått som "
        "ett modernt kök kräver.",

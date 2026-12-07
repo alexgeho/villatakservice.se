@@ -162,7 +162,7 @@ _SB_F = ("Stockholms stad – Fönster och dörrar (bygglov.stockholm)",
          "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/fonster-och-dorrar/")
 _SB_KLASS = ("Stockholms stad – Stadsmuseets kulturhistoriska klassificering (bygglov.stockholm)",
              "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/stadsmuseets-kulturhistoriska-klassificering/")
-_SB_KVB = ("Stockholms stad – Kulturhistorisk värdefull byggnad och område (bygglov.stockholm)",
+_SB_KVB = ("Stockholms stad – Kulturhistoriskt värdefull byggnad och område (bygglov.stockholm)",
            "https://bygglov.stockholm/nar-behovs-bygglov/andra-byggnads-yttre-utseende/kulturhistorisk-vardefull-byggnad-och-omrade/")
 _OP_RIKS = ("Stockholms stad – Översiktsplan: Riksintressen enligt miljöbalken (pdf)",
             "https://vaxer.stockholm/siteassets/stockholm-vaxer/tema/oversiktsplan-for-stockholm/riksintresse-ta.pdf")

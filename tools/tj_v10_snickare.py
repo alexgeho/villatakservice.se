@@ -361,7 +361,7 @@ PAGES_TJ = {
      "paras": [
        "Stockholms stad skriver att du kan inreda ytterligare en bostad i ett enbostadshus utan bygglov, även om det inte följer detaljplanen, så länge huset eller området inte är särskilt kulturhistoriskt värdefullt. Ändras brandskydd eller bärande konstruktion, eller installeras vatten, avlopp eller en eldstad, krävs anmälan och startbesked. Fasadändringar i samband med den nya bostaden kräver inte heller bygglov under samma förutsättning.",
        "Att inreda vinden som en del av den egna bostaden handlar mer om bjälklag, trappa och väggar. Boverket nämner att ett takfönster som sätts mellan två takstolar, utan att någon av dem behöver kapas, normalt inte påverkar den bärande konstruktionen väsentligt.",
-       "En trappa upp till vinden tar plats på planet under, och ett nytt hål i bjälklaget kan påverka bärigheten. Vi går igenom placeringen med dig och konstruktören innan bjälklaget öppnas, och bygger trappa, väggar och platsbyggda förvaringar när underlaget är klart.",
+       "En trappa upp till vinden tar plats på planet under, och ett nytt hål i bjälklaget kan påverka bärigheten. Vi går igenom placeringen med dig och konstruktören innan bjälklaget öppnas, och bygger trappa, väggar och platsbyggd förvaring när underlaget är klart.",
      ],
      "aside": None},
     {"id": "veranda", "h2": "Glasverandan och entrén",
@@ -546,7 +546,7 @@ PAGES_TJ = {
      "paras": [
        "Kommunens riktlinjer för bebyggelseutveckling i dalgången mellan Odensala och Hova antogs av bygg- och trafiknämnden i december 2020. De beskriver ett landskap där storskaliga moderna ekonomibyggnader står sida vid sida med ålderdomliga små uthus från månghussystemets tid, då det fanns ett hus för varje funktion på gården, som hönshus, vedbod och fäbod.",
        "För ombyggnader är rådet att förändra så lite som möjligt i de äldsta husen, att behålla de gamla gårdshusen och försöka finna användning för dem, och att låta trähus förbli trähus. En tillbyggnad görs helst på längden, så att gavelproportionerna och takvinkeln behålls.",
-       "Riktlinjerna ger också råd om detaljer. En ytterdörr bör vara enkel och målad, utan onödiga och överdrivna detaljer, och ädelträ bör undvikas. Överljus, ett fönster ovanför dörren, är ett bra sätt att få ljus i hallen. Tomten behöver inte inhägnas, men vill man ha staket är ett enkelt rödfärgat trästaket lämpligt. Allt för låga staket är främmande på landsbygden, och ibland passar en gärdesgård i trä eller sten.",
+       "Riktlinjerna ger också råd om detaljer. En ytterdörr bör vara enkel och målad, utan onödiga och överdrivna detaljer, och ädelträ bör undvikas. Överljus, ett fönster ovanför dörren, är ett bra sätt att få ljus i hallen. Tomten behöver inte inhägnas, men vill man ha staket är ett enkelt rödfärgat trästaket lämpligt. Alltför låga staket är främmande på landsbygden, och ibland passar en gärdesgård i trä eller sten.",
      ],
      "aside": {"title": "Dörrar i dalgången", "items": [
        "Förr ofta dubbeldörrar", "Målade i gul ockra eller brun umbra",

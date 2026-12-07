@@ -256,7 +256,7 @@ PAGES_TJ = {
     {"id": "lov-tyreso", "h2": "Lovfritt i de flesta fall, men inte i värdefulla miljöer",
      "paras": [
        "Tyresö kommun skriver att det sedan 1 december 2025 inte krävs bygglov för fasadförändringar som ommålning, nytt tak eller nya fönster på en- och tvåbostadshus, men att lov krävs om fastigheten ligger inom ett kulturhistoriskt särskilt värdefullt område eller om byggnaden i sig är särskilt värdefull. Sådana områden kan vara utpekade i översiktsplan, kulturmiljöprogram eller detaljplan. Kommunen påpekar att uppdaterad information i vissa fall saknas och uppmanar fastighetsägare att höra av sig.",
-       "Museets inventering föreslog skyddsbestämmelser som omfattar flera av husens äldre stomme, fasad- och takmaterial och den röda färgsättningen. Om sådana bestämmelser har förts in i detaljplanen gäller utökad lovplikt. Vill du ha ett formellt besked kan du söka frivilligt bygglov.",
+       "Museets inventering föreslog skyddsbestämmelser som omfattar flera av husens äldre stommar, fasad- och takmaterial och den röda färgsättningen. Om sådana bestämmelser har förts in i detaljplanen gäller utökad lovplikt. Vill du ha ett formellt besked kan du söka frivilligt bygglov.",
      ],
      "aside": None},
   ],

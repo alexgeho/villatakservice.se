@@ -634,7 +634,7 @@ PAGES_TJ = {
      "h2": "Trästaden vid Stora gatan och på Malmen",
      "paras": [
        "Kommunens bevarande- och förnyelseplan för Sigtuna stad beskriver en trähusbebyggelse från 1700-talet fram till våra dagar. Enligt brandförsäkringshandlingar från mitten av 1800-talet bestod staden mest av låga trähus, med bostadshus i timmer och uthus i timmer, korsvirke eller som stolphus. Redan på 1850-talet började många hus få panel, och husen var rödmålade med slam- eller oljefärg.",
-       "Den småskaliga trähusbebyggelsen i den centrala staden och på Malmen är enligt planen ett starkt karaktärsdrag: byggnader i huvudsak i timmer med rödfärgad eller oljemålad panel och tegeltak. De långsmala kvarteren som utgår från Stora gatan har i vissa fall en hävd på över 1000 år, och flera av dem har trähus som är upp mot nästan 300 år gamla.",
+       "Den småskaliga trähusbebyggelsen i den centrala staden och på Malmen är enligt planen ett starkt karaktärsdrag: byggnader i huvudsak i timmer med rödfärgad eller oljemålad panel och tegeltak. De långsmala kvarteren som utgår från Stora gatan har i vissa fall en hävd på över 1000 år, och flera av dem har trähus som är nästan 300 år gamla.",
      ],
      "aside": {"title": "Sigtuna stad", "items": [
        "Trähus från 1700-talet till i dag", "Timmer i bostadshusen", "Panel från 1850-talet", "Kvarter med över 1000 års hävd"]}},

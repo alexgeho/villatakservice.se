@@ -79,7 +79,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Bromma – vind, bärande väggar och ny bostad",
   "description": "Byggföretag i Bromma: inreda vinden, flytta bärande väggar och göra en andra bostad i villan – anmälan, lovplikt och stadens krav.",
   "h1": "Byggföretag i Bromma",
-  "lead": "En villa i Bromma kan ha mer yta innanför väggarna än vad som används i dag: en kall vind under det branta taket, en källare eller en planlösning från en annan tid. Geal Entreprenad AB tar sådana ombyggnader som total entreprenad – från ritningar och handlingar till färdiga rum – och här går vi igenom vad Stockholms stad kräver när man bygger om inifrån.",
+  "lead": "En villa i Bromma kan ha mer yta innanför väggarna än vad som används i dag: en kall vind under det branta taket, en källare eller en planlösning från en annan tid. Geal Entreprenad AB tar sådana ombyggnader som totalentreprenad – från ritningar och handlingar till färdiga rum – och här går vi igenom vad Stockholms stad kräver när man bygger om inifrån.",
   "card": "Vind, bärande väggar och en andra bostad.",
   "sections": [
     {"id": "volymen-bromma", "anchor": "Husen och vinden",
@@ -176,7 +176,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Ekerö – nytt hus, vattenskydd och bergvärme",
   "description": "Byggföretag på Ekerö: förhandsbesked för nytt hus, strandskydd, vattenskyddsområdet som täcker hela kommunen och tillstånd för bergvärme.",
   "h1": "Byggföretag i Ekerö",
-  "lead": "Ett nytt hus på Mälaröarna börjar sällan med ritningarna. Först ska det visa sig om platsen får bebyggas, om strandskyddet berör tomten och hur bygget ska hållas rent i en kommun som i sin helhet ligger inom skyddsområde för dricksvatten. Geal Entreprenad AB bygger nya hus och större tillbyggnader som total entreprenad, och här är de frågor som kommer först i Ekerö kommun.",
+  "lead": "Ett nytt hus på Mälaröarna börjar sällan med ritningarna. Först ska det visa sig om platsen får bebyggas, om strandskyddet berör tomten och hur bygget ska hållas rent i en kommun som i sin helhet ligger inom skyddsområde för dricksvatten. Geal Entreprenad AB bygger nya hus och större tillbyggnader som totalentreprenad, och här är de frågor som kommer först i Ekerö kommun.",
   "card": "Nytt hus, vattenskydd och bergvärme.",
   "sections": [
     {"id": "forhandsbesked-ekero", "anchor": "Förhandsbesked",
@@ -271,7 +271,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Hässelby – riva, bygga nytt och delad tomt",
   "description": "Byggföretag i Hässelby: riva ett äldre hus, bygga nytt på en delad tomt i villastaden, marklov, träd och stadens krav före startbesked.",
   "h1": "Byggföretag i Hässelby",
-  "lead": "Hässelby villastad har förändrats i omgångar: stora tomter har delats, äldre villor har ersatts och nya hus har byggts mellan de gamla. Står du inför att riva ett uttjänt hus eller bygga på en avstyckad del av tomten är det ett nybygge med allt vad det innebär. Geal Entreprenad AB tar sådana projekt som total entreprenad, och här är ordningen som Stockholms stad kräver.",
+  "lead": "Hässelby villastad har förändrats i omgångar: stora tomter har delats, äldre villor har ersatts och nya hus har byggts mellan de gamla. Står du inför att riva ett uttjänt hus eller bygga på en avstyckad del av tomten är det ett nybygge med allt vad det innebär. Geal Entreprenad AB tar sådana projekt som totalentreprenad, och här är ordningen som Stockholms stad kräver.",
   "card": "Riva, bygga nytt och delad tomt.",
   "sections": [
     {"id": "villastad-hasselby", "anchor": "Villastaden",
@@ -364,7 +364,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Enskede – byggplatsen, gatan och träden",
   "description": "Byggföretag i Enskede: polistillstånd för container och ställning på gatan, bygglov för bodar, schakt i gatumark och skydd för gatuträd.",
   "h1": "Byggföretag i Enskede",
-  "lead": "I Enskedes trädgårdsstad och på småstugegatorna står husen nära gatan, häckarna är täta och utrymmet framför tomten är litet. En tillbyggnad eller större ombyggnad kräver ändå plats för container, material och ibland en ställning. Geal Entreprenad AB tar byggprojekt som total entreprenad, och i Enskede hör planeringen av själva byggplatsen till det första vi gör.",
+  "lead": "I Enskedes trädgårdsstad och på småstugegatorna står husen nära gatan, häckarna är täta och utrymmet framför tomten är litet. En tillbyggnad eller större ombyggnad kräver ändå plats för container, material och ibland en ställning. Geal Entreprenad AB tar byggprojekt som totalentreprenad, och i Enskede hör planeringen av själva byggplatsen till det första vi gör.",
   "card": "Byggplatsen, gatan och träden.",
   "sections": [
     {"id": "gatorna-enskede", "anchor": "Gatorna",
@@ -460,7 +460,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Sigtuna – nytt hus, gästhus och större tomt",
   "description": "Byggföretag i Sigtuna: bygglov och handlingar för nytt småhus, regler för komplementbostadshus, köpa till kommunal mark och vatten och avlopp.",
   "h1": "Byggföretag i Sigtuna",
-  "lead": "I Sigtuna kommun, från Märsta och Rosersberg till Sigtuna stad och landsbygden runt omkring, kan ett större byggprojekt vara ett nytt hus eller ett extra bostadshus på tomten. Geal Entreprenad AB bygger nytt och bygger till som total entreprenad, och här är vad kommunen kräver för ett nytt småhus, när ett gästhus behöver bygglov och hur man gör om tomten är för liten.",
+  "lead": "I Sigtuna kommun, från Märsta och Rosersberg till Sigtuna stad och landsbygden runt omkring, kan ett större byggprojekt vara ett nytt hus eller ett extra bostadshus på tomten. Geal Entreprenad AB bygger nytt och bygger till som totalentreprenad, och här är vad kommunen kräver för ett nytt småhus, när ett gästhus behöver bygglov och hur man gör om tomten är för liten.",
   "card": "Nytt hus, gästhus och större tomt.",
   "sections": [
     {"id": "nytt-sigtuna", "anchor": "Nytt småhus",
@@ -554,7 +554,7 @@ PAGES_TJ = {
   "title": "Byggföretag i Upplands Väsby – karta, VA och tomtgräns",
   "description": "Byggföretag i Upplands Väsby: rätt karta till bygglovet, anslutning till kommunalt VA, avstyckning och regler för lovfri tillbyggnad på 30 kvm.",
   "h1": "Byggföretag i Upplands Väsby",
-  "lead": "Innan ett nytt hus eller en större tillbyggnad i Upplands Väsby kan ritas klart behöver tre saker vara på plats: en karta som håller för bygglovet, en plan för hur huset ansluts till vatten och avlopp och en tydlig bild av var tomtgränsen går. Geal Entreprenad AB bygger nytt, bygger till och bygger om som total entreprenad, och här är hur kommunen hanterar de frågorna.",
+  "lead": "Innan ett nytt hus eller en större tillbyggnad i Upplands Väsby kan ritas klart behöver tre saker vara på plats: en karta som håller för bygglovet, en plan för hur huset ansluts till vatten och avlopp och en tydlig bild av var tomtgränsen går. Geal Entreprenad AB bygger nytt, bygger till och bygger om som totalentreprenad, och så här hanterar kommunen de frågorna.",
   "card": "Karta, VA och tomtgräns.",
   "sections": [
     {"id": "karta-upplands-vasby", "anchor": "Rätt karta",

@@ -191,7 +191,7 @@ PAGES_TJ = {
   "title": "Fönsterrenovering i Danderyd – villorna i Gamla Djursholm",
   "description": "Fönsterrenovering i Danderyd: varsamt underhåll av villafönster i Djursholm, linoljekitt, besiktning fönster för fönster och justering av beslag.",
   "h1": "Fönsterrenovering i Danderyd",
-  "lead": "Villorna i Gamla Djursholm vid Stora Värtans strand spänner från 1890-talet till 1960-talet, och fönstren är lika olika som husen. Geal Entreprenad AB renoverar fönster i Djursholm, Stocksund och resten av Danderyd. Vi börjar med att gå igenom varje fönster för sig, eftersom en villa ofta har bågar som bara behöver bättras bredvid bågar som måste lagas.",
+  "lead": "Villorna i Gamla Djursholm vid Stora Värtans strand spänner från 1890-talet till 1960-talet, och fönstren är lika olika som husen. Geal Entreprenad AB renoverar fönster i Djursholm, Stocksund och resten av Danderyd. Vi börjar med att gå igenom varje fönster för sig, eftersom en villa ofta har bågar som bara behöver bättringsmålas bredvid bågar som måste lagas.",
   "card": "Varsamt underhåll av villafönster i Djursholm.",
   "sections": [
     {"id": "gamla-djursholm", "anchor": "Gamla Djursholm",

@@ -158,7 +158,7 @@ PAGES_TJ = {
     {"id": "uppreglat", "h2": "Uppreglade golv ovanpå kall betong",
      "paras": [
        "När isoleringen ligger ovanpå plattan blir betongens överdel nästan lika kall som marken under huset, och då blir också luftfuktigheten i betongen hög. Boverket skriver att träreglarna och smuts eller byggrester på betongytan då riskerar att bli fuktiga, särskilt där spikreglar har gjutits in eller där reglarna står direkt mot betongen. Det kan ge mikrobiologisk påväxt, dålig lukt och ibland röta. Ingjutna reglar av tryckimpregnerat virke kan lukta särskilt illa.",
-       "Boverket konstaterar att den här typen av golv med tiden har fått omfattande fuktskador och att man i dag bygger på andra sätt. För dig som ska byta golv betyder det att vi gärna öppnar en mindre yta vid en vägg innan vi bestämmer något. Ser underlaget friskt ut kan det nya golvet läggas som planerat. Gör det inte det behöver golvkonstruktionen ses över först, annars hamnar det nya golvet på samma problem.",
+       "Boverket konstaterar att den här typen av golv med tiden har fått omfattande fuktskador och att man i dag bygger på andra sätt. För dig som ska byta golv betyder det att vi gärna öppnar en mindre yta vid en vägg innan vi bestämmer något. Ser underlaget friskt ut kan det nya golvet läggas som planerat. Gör det inte det behöver golvkonstruktionen ses över först, annars hamnar det nya golvet ovanpå samma problem.",
      ],
      "aside": None},
     {"id": "golvvarme-vallentuna", "h2": "Golvvärme kräver en välisolerad grund",

@@ -68,7 +68,7 @@ _VALL_OP = ("Vallentuna kommun – Översiktsplan 2040 (pdf)",
 _ROT_SMAHUS = ("För ett småhus räknar Skatteverket bland annat att riva väggar och bygga om planlösningen, arbeta med "
                "tilläggsisolering, sätta kakel och klinker och göra förbättringsarbeten som rotarbete.")
 _ROT_SUM = ("Avdraget är högst 30 procent av arbetskostnaden och högst 50 000 kronor per person och år, och äger ni huset "
-            "två kan båda göra avdrag. Material och resor ger inget avdrag.")
+            "tillsammans kan båda göra avdrag. Material och resor ger inget avdrag.")
 
 PAGES_TJ = {
 
@@ -84,7 +84,7 @@ PAGES_TJ = {
     {"id": "tullinge-botkyrka", "anchor": "Tullinge",
      "h2": "Från stationssamhälle till storstad",
      "paras": [
-       "Botkyrkas utvecklingsprogram för Tullinge beskriver en stadsdel som förändrats från ett litet stationssamhälle med inslag av fritidshus till en del av storstaden Stockholm. Under de trettio åren före programmet mer än fördubblades befolkningen.",
+       "Botkyrkas utvecklingsprogram för Tullinge beskriver en stadsdel som förändrats från ett litet stationssamhälle med inslag av fritidshus till en del av storstaden Stockholm. Under de trettio åren före programmet blev befolkningen mer än dubbelt så stor.",
        "Programmet beskriver också vad Tullingeborna värdesätter: en omväxlande miljö med slingrande gator i kuperad terräng och charmiga hus från olika epoker. För den som köper ett äldre hus här betyder det ofta att huset har vuxit i takt med samhället.",
      ],
      "aside": {"title": "Tullinge enligt programmet", "items": [
@@ -180,7 +180,7 @@ PAGES_TJ = {
     {"id": "villorna-ekero", "anchor": "Villakommunen",
      "h2": "En villakommun som vuxit snabbt",
      "paras": [
-       "Ekerö kommuns kulturmiljöprogram berättar att kommunen har fördubblat sin befolkning sedan 1970, och att villabebyggelsen ökat kraftigt. Kring östra Ekerö och södra Färingsö dominerar småhus från 1900-talets andra hälft, och under 1990- och 2000-talet tillkom inte mindre än 2 475 villor.",
+       "Ekerö kommuns kulturmiljöprogram berättar att kommunen har fördubblat sin befolkning sedan 1970, och att villabebyggelsen ökat kraftigt. Kring östra Ekerö och södra Färingsö dominerar småhus från 1900-talets andra hälft, och under 1990- och 2000-talen tillkom inte mindre än 2 475 villor.",
        "Programmet nämner också att fritidshus permanentas i snabb takt. Många av husen som renoveras i dag är alltså byggda för en annan tid och ett annat sätt att bo, och en totalrenovering handlar ofta om att anpassa dem till helårsboende med dagens krav.",
      ],
      "aside": {"title": "Ekerö enligt programmet", "items": [

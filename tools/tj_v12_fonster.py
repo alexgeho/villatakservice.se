@@ -534,7 +534,7 @@ PAGES_TJ = {
     {"id": "krock-vasby", "h2": "När ljudkravet krockar med husets kulturvärde",
      "paras": [
        "Boverket beskriver ett mål där Trafikverket ville byta fönstren på ett bostadshus till specialfönster för att klara ett föreläggande om ljudnivån inomhus (MÖD 2015-10-14, P 3853–15). Domstolen ansåg att bytet var en förvanskning och inte varsamt. Trafikverket hade inte visat att ljudkravet inte kunde nås på något annat sätt, och det var inte uteslutet att åtgärder som både dämpade ljudet och bevarade kulturvärdena fanns.",
-       "Upplands Väsby kommun skriver att en byggnad kan vara kulturhistoriskt värdefull utan att vara utpekad i förväg. Exempel som kommunen nämner är skydd i detaljplan, ingå i ett riksintresse, vara utpekad i en inventering eller vara uppförd före 1920 med bibehållen karaktär. Kommunen har också tagit fram ett kommunövergripande kunskapsunderlag som uppdaterar kulturmiljöprogrammet från 1988.",
+       "Upplands Väsby kommun skriver att en byggnad kan vara kulturhistoriskt värdefull utan att vara utpekad i förväg. Exempel som kommunen nämner är att ha skydd i detaljplan, ingå i ett riksintresse, vara utpekad i en inventering eller vara uppförd före 1920 med bibehållen karaktär. Kommunen har också tagit fram ett kommunövergripande kunskapsunderlag som uppdaterar kulturmiljöprogrammet från 1988.",
        "I ett äldre hus kan ljudet därför ofta dämpas genom att behålla bågarna och komplettera dem, med nytt glas i innerbågen och nya tätningslister, i stället för att byta hela fönstret. Läs mer om fasaden kring fönstren under " + _L.format("fasadrenovering-upplands-vasby.html", "fasadrenovering i Upplands Väsby") + ".",
      ],
      "aside": {"title": "Kan huset vara värdefullt?", "items": [

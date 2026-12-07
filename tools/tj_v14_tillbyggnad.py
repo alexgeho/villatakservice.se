@@ -87,7 +87,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Danderyd – funkis, grupphus och 1950-tal",
   "description": "Tillbyggnad i Danderyd: riktlinjerna för funkisvillor, grupphus och 1940–50-talens hus – bygg mot trädgården, inte mot gatan, och lov i värdefulla områden.",
   "h1": "Tillbyggnad i Danderyd",
-  "lead": "Danderyds riktlinjer för kulturmiljön handlar inte bara om sekelskiftesvillorna i Djursholm. Även funkishusen i Klingsta och Stocksund, grupphusområdena och 1940- och 50-talens villor har egna råd för hur ett hus får växa. Geal Entreprenad AB bygger till villor och småhus som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök. Här går vi igenom vad som gäller för de yngre husen.",
+  "lead": "Danderyds riktlinjer för kulturmiljön handlar inte bara om sekelskiftesvillorna i Djursholm. Även funkishusen i Klingsta och Stocksund, grupphusområdena och 1940- och 50-talens villor har egna råd för hur ett hus får växa. Geal Entreprenad AB bygger till villor och småhus som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök. Här går vi igenom vad som gäller för de yngre husen.",
   "card": "Funkis, grupphus och 1950-talsvillor.",
   "sections": [
     {"id": "yngre-hus-danderyd", "anchor": "Yngre villor",
@@ -181,7 +181,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Sollentuna – på höjden, regler och ritningar",
   "description": "Tillbyggnad i Sollentuna: volym uppåt, åt sidan eller nedåt, Boverkets nya byggregler, kommunens krav på ritningar och kontrollplanen när mallen saknas.",
   "h1": "Tillbyggnad i Sollentuna",
-  "lead": "Sollentuna kommun räknar allt som gör huset större som en tillbyggnad – uppåt, åt sidan eller nedåt. Samtidigt har byggreglerna bytts ut, och kommunens mall för kontrollplan finns inte att få just nu. Geal Entreprenad AB bygger till villor och småhus som total entreprenad, från ritning till färdigt hus. Här går vi igenom vad som gäller för tillbyggnaden och handlingarna.",
+  "lead": "Sollentuna kommun räknar allt som gör huset större som en tillbyggnad – uppåt, åt sidan eller nedåt. Samtidigt har byggreglerna bytts ut, och kommunens mall för kontrollplan finns inte att få just nu. Geal Entreprenad AB bygger till villor och småhus som totalentreprenad, från ritning till färdigt hus. Här går vi igenom vad som gäller för tillbyggnaden och handlingarna.",
   "card": "På höjden, nya byggregler och ritningar.",
   "sections": [
     {"id": "volym-sollentuna", "anchor": "Uppåt eller utåt",
@@ -200,7 +200,7 @@ PAGES_TJ = {
      "paras": [
        "Boverkets byggregler, BBR, och reglerna om konstruktion, EKS, har ersatts av ett antal nya författningar, en för varje sakområde, som brand, buller, bärförmåga och energi. Enligt Boverket upphävdes BBR den 1 oktober 2026. För energihushållning och värmeisolering får de äldre bestämmelserna i BBR 31 ändå tillämpas under en begränsad tid, om vissa förutsättningar är uppfyllda. Sollentuna kommun skriver att bara de nya byggreglerna gäller från den 1 juli 2026.",
        "Varje ny författning avslutas med regler för ändring av byggnader, och kraven är formulerade som funktioner snarare än som anvisade lösningar. I föreskrifterna om bostäders lämplighet för sitt ändamål står till exempel att det vid en ändring ska klarläggas om huset har brister i lämplighet som kan åtgärdas inom ramen för arbetet, om åtgärden kan försämra lämpligheten i det befintliga huset och hur en negativ påverkan på kulturvärden kan undvikas. Vid ändring får enligt Boverket erfarenheter från den befintliga byggnaden användas.",
-       "Ansvaret ligger hos byggherren även när ingen lov eller anmälan krävs. Därför bestämmer vi tidigt vilken regelversion projektet följer och skriver in det i handlingarna.",
+       "Ansvaret ligger hos byggherren även när varken lov eller anmälan krävs. Därför bestämmer vi tidigt vilken regelversion projektet följer och skriver in det i handlingarna.",
      ],
      "aside": None},
     {"id": "ritningar-sollentuna", "h2": "Sektionen visar mötet mellan gammalt och nytt",
@@ -273,7 +273,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Tyresö – byggrätten i omvandlingsområdena",
   "description": "Tillbyggnad i Tyresö: byggrätten i östra Tyresös omvandlingsområden – från 50 till 200 m², tre varianter, skredrisk och lovfria 30 m² utöver planen.",
   "h1": "Tillbyggnad i Tyresö",
-  "lead": "På Brevikshalvön har antalet åretruntboende ökat sedan 1990-talet, och kommunen har beslutat att möta att allt fler vill bo permanent på östra Tyresö. Hur mycket ett hus där får växa beror på vilken detaljplan som gäller för tomten. Geal Entreprenad AB bygger till småhus som total entreprenad. Här använder vi detaljplanen för Fasanvägen etapp 13 som exempel på hur byggrätten kan se ut.",
+  "lead": "På Brevikshalvön har antalet åretruntboende ökat sedan 1990-talet, och kommunen har beslutat att möta att allt fler vill bo permanent på östra Tyresö. Hur mycket ett hus där får växa beror på vilken detaljplan som gäller för tomten. Geal Entreprenad AB bygger till småhus som totalentreprenad. Här använder vi detaljplanen för Fasanvägen etapp 13 som exempel på hur byggrätten kan se ut.",
   "card": "Byggrätten i omvandlingsområdena.",
   "sections": [
     {"id": "byggratt-tyreso", "anchor": "Byggrätten",
@@ -365,7 +365,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad på Värmdö – fritidshusplaner och lovfria 30 m²",
   "description": "Tillbyggnad på Värmdö: byggrätten 60 + 40 i fritidshusplanerna, lovfria 30 m² som får strida mot planen, liten avvikelse enligt domstolarna och avloppet.",
   "h1": "Tillbyggnad på Värmdö",
-  "lead": "Värmdö har enligt kommunens översiktsplan från 2003 inte byggts ut med villor och egnahem i någon större utsträckning, utan med ett stort antal fritidshus. När ett sådant hus ska bli större är det ofta detaljplanens små byggrätter som sätter gränsen. Geal Entreprenad AB bygger till småhus som total entreprenad, och här går vi igenom hur byggrätt, lovfria tillbyggnader och avvikelser hänger ihop.",
+  "lead": "Värmdö har enligt kommunens översiktsplan från 2003 inte byggts ut med villor och egnahem i någon större utsträckning, utan med ett stort antal fritidshus. När ett sådant hus ska bli större är det ofta detaljplanens små byggrätter som sätter gränsen. Geal Entreprenad AB bygger till småhus som totalentreprenad, och här går vi igenom hur byggrätt, lovfria tillbyggnader och avvikelser hänger ihop.",
   "card": "Fritidshusplaner och lovfria 30 m².",
   "sections": [
     {"id": "byggratt-varmdo", "anchor": "60 + 40",
@@ -460,7 +460,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Österåker – grannmedgivande och utstakning",
   "description": "Tillbyggnad i Österåker: grannmedgivande närmare än 4,5 m, vägföreningen som granne, vad medgivandet omfattar, strandskydd och utstakning före gjutning.",
   "h1": "Tillbyggnad i Österåker",
-  "lead": "En tillbyggnad nära tomtgränsen hänger ofta på ett papper: grannens skriftliga medgivande. I Österåker kan grannen dessutom vara en vägförening, och kommunens geodataenhet kan staka ut huset innan grunden gjuts. Geal Entreprenad AB bygger till villor och småhus som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök. Här är stegen från medgivande till lägeskontroll.",
+  "lead": "En tillbyggnad nära tomtgränsen hänger ofta på ett papper: grannens skriftliga medgivande. I Österåker kan grannen dessutom vara en vägförening, och kommunens geodataenhet kan staka ut huset innan grunden gjuts. Geal Entreprenad AB bygger till villor och småhus som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök. Här är stegen från medgivande till lägeskontroll.",
   "card": "Grannmedgivande, strandskydd och utstakning.",
   "sections": [
     {"id": "medgivande-osteraker", "anchor": "Grannmedgivande",
@@ -552,7 +552,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Upplands Väsby – radhus, kedjehus och Skälby",
   "description": "Tillbyggnad i Upplands Väsby: radhus och kedjehus i kommunens kulturmiljöunderlag – Skälby, Ägget, bygglov i värdefulla områden och anmälan för stommen.",
   "h1": "Tillbyggnad i Upplands Väsby",
-  "lead": "Radhus och kedjehus från 1950-, 60- och 70-talen står i grupper där varje hus är en del av en helhet. Upplands Väsbys kunskapsunderlag för kulturmiljö från maj 2025 pekar ut flera sådana områden som särskilt värdefulla, och där gäller andra regler för en tillbyggnad än på resten av tomterna i kommunen. Geal Entreprenad AB bygger till småhus som total entreprenad. Här går vi igenom vad underlaget och kommunen säger.",
+  "lead": "Radhus och kedjehus från 1950-, 60- och 70-talen står i grupper där varje hus är en del av en helhet. Upplands Väsbys kunskapsunderlag för kulturmiljö från maj 2025 pekar ut flera sådana områden som särskilt värdefulla, och där gäller andra regler för en tillbyggnad än på resten av tomterna i kommunen. Geal Entreprenad AB bygger till småhus som totalentreprenad. Här går vi igenom vad underlaget och kommunen säger.",
   "card": "Radhus, kedjehus och utpekade områden.",
   "sections": [
     {"id": "grupper-upplands-vasby", "anchor": "Husgrupperna",

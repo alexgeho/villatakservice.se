@@ -80,7 +80,7 @@ PAGES_TJ = {
        "Järnvägsstationen öppnade 1903", "Hamra egnahem på 1920-talet", "Kataloghus, bland annat Björkhamra", "Funkis och Folkvillan"]}},
     {"id": "spik-botkyrka", "h2": "Spikar under mattan",
      "paras": [
-       "Byggnadsvårdsföreningen svarar i en fråga om en villa från 1920 där en linoleummatta från 1943 togs bort och mörkfernissade trägolv kom fram, med breda tiljor i hallen och smalare brädor i övriga rum. Vissa golv var spikade med mängder av spik, och föreningens förklaring var att golvet förmodligen täckts med masonit och linoleum, därav alla spikar.",
+       "Byggnadsvårdsföreningen svarar på en fråga om en villa från 1920 där en linoleummatta från 1943 togs bort och mörkfernissade trägolv kom fram, med breda tiljor i hallen och smalare brädor i övriga rum. Vissa golv var spikade med mängder av spik, och föreningens förklaring var att golvet förmodligen täckts med masonit och linoleum, därav alla spikar.",
        "Golvbranschens riktlinjer SLIP 22 säger att spikar ska tas bort före slipningen. De kan förstöra slippappret och orsaka gnistor med risk för dammexplosion i slipdammpåsen. Vi drar därför alla spikar och sänker de spikhuvuden som håller brädorna innan maskinen startas. Är golvet för skadat för att slipas finns " + _L.format("golvlaggare-botkyrka.html", "golvläggare i Botkyrka") + ".",
      ],
      "aside": {"title": "Före slipning enligt SLIP 22", "items": [
@@ -150,11 +150,11 @@ PAGES_TJ = {
     {"id": "trahus-sigtuna", "anchor": "Trähusen",
      "h2": "Den småskaliga trähusbebyggelsen",
      "paras": [
-       "Sigtuna kommuns bevarande- och förnyelseplan för Sigtuna stad, antagen 2019, beskriver den småskaliga trähusbebyggelsen i den centrala staden och på Malmen som ett av stadens starkaste karaktärsdrag. Husen uppfördes före andra halvan av 1800-talet, i huvudsak i timmer med rödfärgad eller oljemålad panel och tegeltak. Kvartersindelningen har på sina håll en hävd på över tusen år, och trots åtskilliga stadsbränder har flera kvarter trähus som är upp mot nästan 300 år gamla.",
+       "Sigtuna kommuns bevarande- och förnyelseplan för Sigtuna stad, antagen 2019, beskriver den småskaliga trähusbebyggelsen i den centrala staden och på Malmen som ett av stadens starkaste karaktärsdrag. Husen uppfördes före andra halvan av 1800-talet, i huvudsak i timmer med rödfärgad eller oljemålad panel och tegeltak. Kvartersindelningen har på sina håll en hävd på över tusen år, och trots åtskilliga stadsbränder har flera kvarter trähus som är nästan 300 år gamla.",
        "I sådana hus kan golven vara lika gamla som stommen, eller ha lagts om flera gånger. Vi börjar därför med att ta reda på vad som ligger där: breda plank, smalare brädor eller ett senare golv ovanpå ett äldre. Det avgör hur hårt golvet kan slipas.",
      ],
      "aside": {"title": "Sigtuna stad i planen", "items": [
-       "Antagen 2019", "Trähus upp mot nästan 300 år", "Timmer med panel och tegeltak", "Ungefär 60 detaljplaner"]}},
+       "Antagen 2019", "Trähus nästan 300 år", "Timmer med panel och tegeltak", "Ungefär 60 detaljplaner"]}},
     {"id": "skydd-sigtuna", "h2": "När detaljplanen skyddar interiören",
      "paras": [
        "Planen berättar att det finns ungefär 60 gällande detaljplaner inom området. Kulturvärden kan skyddas med skydds- och varsamhetsbestämmelser. En skyddsbestämmelse, betecknad q, kan enligt planen omfatta både exteriör och interiör och gälla utformning, material, teknik och underhåll, och ibland föreskrivs vissa arbetstekniker.",
@@ -164,7 +164,7 @@ PAGES_TJ = {
        "q kan omfatta interiör", "Material och teknik", "Vissa arbetstekniker kan föreskrivas", "Kommunen bedömer utifrån bilder"]}},
     {"id": "springor-sigtuna", "h2": "Breda plank och springor",
      "paras": [
-       "Byggnadsvårdsföreningen svarar i en fråga om ett furugolv med runt 25 centimeter breda plank i ett sommarhus från omkring 1900, där springorna var upp till 5 millimeter. Föreningen påpekar att plankorna i regel har en kraftig not och spont som är djupare än springan, att golvet rör sig och att plankorna torkar ihop i ett torrt inomhusklimat. Springorna kan fyllas, men det blir sällan vackert; snyggast är enligt svaret om man kan plocka upp plankorna.",
+       "Byggnadsvårdsföreningen svarar på en fråga om ett furugolv med runt 25 centimeter breda plank i ett sommarhus från omkring 1900, där springorna var upp till 5 millimeter. Föreningen påpekar att plankorna i regel har en kraftig not och spont som är djupare än springan, att golvet rör sig och att plankorna torkar ihop i ett torrt inomhusklimat. Springorna kan fyllas, men det blir sällan vackert; snyggast är enligt svaret om man kan plocka upp plankorna.",
        "Vi slipar därför inte bort springorna, utan bedömer om golvet ska läggas om innan det slipas. Att ta upp plankorna, rengöra noten och lägga dem tätare igen är mer arbete än en slipning, men det gör att golvet behåller sitt material. Ska golvet ersättas helt finns " + _L.format("golvlaggare-sigtuna.html", "golvläggare i Sigtuna") + ".",
      ],
      "aside": None},
@@ -199,7 +199,7 @@ PAGES_TJ = {
     ("Ska breda springor i ett gammalt plankgolv fyllas innan det slipas?",
      "Byggnadsvårdsföreningen skriver att fyllning sällan blir vackert och att det snyggaste är om plankorna kan plockas upp."),
     ("Hur gamla är de äldsta trähusen i Sigtuna stad?",
-     "Bevarande- och förnyelseplanen nämner trähus som är upp mot nästan 300 år gamla."),
+     "Bevarande- och förnyelseplanen nämner trähus som är nästan 300 år gamla."),
     ("Varför ska dammpåsen tömmas utomhus efter golvslipningen?",
      "Slipdamm som blandats med lack eller olja kan självantända. Golvbranschen anger att påsen ska tömmas och förvaras utomhus."),
   ],
@@ -234,7 +234,7 @@ PAGES_TJ = {
        "Skärholmen: 960", "Sätra: 959", "Bredäng: 718", "Vårberg: 678"]}},
     {"id": "lamell-skarholmen", "h2": "Parkett som egentligen är lamellträ",
      "paras": [
-       "Byggnadsvårdsföreningen svarar i en fråga om en bostadsrätt från 1961 med parkett i original. Föreningen bedömer att golvet sannolikt inte är massiva parkettstavar utan lamellträ, alltså ett slitskikt i holländskt mönster limmat på två meter långa, spontade plywoodbrädor. Slitskiktet är normalt 4 millimeter och går att slipa någon gång.",
+       "Byggnadsvårdsföreningen svarar på en fråga om en bostadsrätt från 1961 med parkett i original. Föreningen bedömer att golvet sannolikt inte är massiva parkettstavar utan lamellträ, alltså ett slitskikt i holländskt mönster limmat på två meter långa, spontade plywoodbrädor. Slitskiktet är normalt 4 millimeter och går att slipa någon gång.",
        "Golvbranschens riktlinjer SLIP 22 säger att det vid slipning av lamellkonstruktioner finns en generell risk för stavsläpp, alltså att slitskiktet lossnar, och att golventreprenören ska upplysa kunden om det. Vid misstanke om stavsläpp, till exempel efter en vattenskada, bör man avråda från omslipning. Vi kontrollerar slitskiktet med en kniv i en springa i ett hörn och berättar vad vi ser innan något bestäms.",
      ],
      "aside": {"title": "Golv från 1960-talet", "items": [

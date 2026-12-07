@@ -198,7 +198,7 @@ PAGES_TJ = {
     {"id": "isolering-botkyrka", "h2": "Tilläggsisolering och gammal eternit",
      "paras": [
        "Boverket skriver att utvändig tilläggsisolering ofta är bäst ur energi- och fuktsynpunkt, men att den ur kulturmiljösynpunkt ofta är problematisk. Fönster och dörrar kan hamna längre in i fasaden, takfoten skjuter inte ut lika mycket och fasaden kan hänga ut över sockeln, så att huset får ett överjäst uttryck.",
-       "Arbetsmiljöverket skriver att man ska räkna med att det finns asbest i hus byggda fram till 1982, bland annat i asbestcementskivor, eternit, på tak och väggar. Innan gamla skivor rivs ska materialen undersökas, och för att riva asbesthaltigt material krävs tillstånd. Vi tar in en provtagning innan rivningen planeras.",
+       "Arbetsmiljöverket skriver att man ska räkna med att det finns asbest i hus byggda fram till 1982, bland annat i asbestcementskivor, eternit, på tak och väggar. Innan gamla skivor rivs ska materialen undersökas, och för att riva asbesthaltigt material krävs tillstånd. Vi beställer en provtagning innan rivningen planeras.",
      ],
      "aside": None},
     {"id": "missgrepp-botkyrka", "h2": "När ett hus redan är ombyggt",

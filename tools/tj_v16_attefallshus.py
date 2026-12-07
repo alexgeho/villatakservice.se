@@ -177,7 +177,7 @@ PAGES_TJ = {
      "h2": "Inom detaljplan gäller 30 kvadratmeter – om huset är lovfritt",
      "paras": [
        "Stadens vägledning för småhusområden konstaterar att nästan varje tomt i trädgårdsstäderna har en detaljplan. För ett attefallshus i Bromma är det därför plan- och bygglagens regler för detaljplanelagt område som gäller: huset får ha högst 30,0 kvadratmeter byggnadsarea och 4,0 meter taknockshöjd, och alla lovfria komplementbyggnader på tomten får tillsammans uppta högst 45,0 kvadratmeter. En friggebod eller ett förråd som redan står där tar alltså en del av utrymmet. Samma vägledning skriver att Stockholms trädgårdsstadsmiljöer och områden av riksintresse inte omfattas av bygglovsbefrielsen, så i trädgårdsstaden kan huset i stället kräva bygglov.",
-       "Stockholms stad skriver att ett komplementbostadshus som inte kräver lov får strida mot detaljplanen och därför kan stå på prickmark. Planen kan ändå innehålla egna bestämmelser om skydd eller krav på lov, så vi läser den i stadens Bygg- och plantjänsten innan vi ritar. Vägledningen pekar också ut vad som påverkar ett villaområde mest när det förtätas: volymen på komplementbyggnader, den gröna karaktären med träd och häckar och hur byggnader förhåller sig till gatan. Vår bedömning är att ett litet hus längre in på tomten, bakom huvudbyggnaden, stör minst.",
+       "Stockholms stad skriver att ett komplementbostadshus som inte kräver lov får strida mot detaljplanen och därför kan stå på prickmark. Planen kan ändå innehålla egna bestämmelser om skydd eller krav på lov, så vi läser den i stadens e-tjänst Bygg- och plantjänsten innan vi ritar. Vägledningen pekar också ut vad som påverkar ett villaområde mest när det förtätas: volymen på komplementbyggnader, den gröna karaktären med träd och häckar och hur byggnader förhåller sig till gatan. Vår bedömning är att ett litet hus längre in på tomten, bakom huvudbyggnaden, stör minst.",
      ],
      "aside": {"title": "Inom detaljplan", "items": [
        "Högst 30,0 m² byggnadsarea", "Taknock högst 4,0 m",
@@ -379,7 +379,7 @@ PAGES_TJ = {
   "faq": [
     ("Hur stort attefallshus får vi bygga på en tomt utan detaljplan på Ekerö?",
      "Upp till 50,0 kvadratmeter byggnadsarea och 4,5 meter till nocken, men mindre än bostadshuset. Alla lovfria byggnader på tomten får tillsammans vara 65,0 kvadratmeter."),
-    ("Behöver vi tillstånd om attefallshusets toalett kopplas till vårt egna avlopp?",
+    ("Behöver vi tillstånd om attefallshusets toalett kopplas till vårt eget avlopp?",
      "Ja. Att ansluta en vattentoalett till en befintlig avloppsanordning kräver tillstånd enligt förordningen om miljöfarlig verksamhet och hälsoskydd."),
     ("Hur långt från Mälaren gäller strandskyddet på Ekerö?",
      "Normalt 100 meter från strandkanten, på vissa ställen upp till 300 meter, både på land och i vattnet."),

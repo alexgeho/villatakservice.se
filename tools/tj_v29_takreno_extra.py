@@ -56,7 +56,7 @@ EXTRA_SECTIONS = {
     "Kungsholmen": [
         {"id": "sakerhet", "h2": "Arbete på ett tak mot gatan",
          "paras": [
-             "Ett brant plåttak i fem eller sex våningar kan inte renoveras från en stege. Beroende på vad som ska "
+             "Ett brant plåttak på fem eller sex våningars höjd kan inte renoveras från en stege. Beroende på vad som ska "
              "göras behövs ställning mot gatan, skyddsräcken vid takfoten eller arbete från gårdssidan. Gångbanan "
              "under ska skyddas, och de boende behöver veta när balkonger och fönster mot taket påverkas.",
              "Vi planerar etableringen tillsammans med styrelsen innan arbetet börjar och lämnar ett underlag som "

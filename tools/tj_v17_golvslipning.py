@@ -294,11 +294,11 @@ PAGES_TJ = {
     {"id": "villakommunen-ekero", "anchor": "Villorna",
      "h2": "En villakommun som har vuxit sedan 1970",
      "paras": [
-       "Ekerö kulturmiljöprogram från 2015 beskriver hur kommunen har fördubblat sin befolkning sedan 1970 och hur framför allt villabebyggelsen har ökat. Kring östra Ekerö och södra Färingsö dominerar småhus från 1900-talets andra hälft, och under 1990- och 2000-talet tillkom inte mindre än 2 475 villor i kommunen, framför allt i anslutning till befintliga villaområden och byar.",
+       "Ekerö kulturmiljöprogram från 2015 beskriver hur kommunen har fördubblat sin befolkning sedan 1970 och hur framför allt villabebyggelsen har ökat. Kring östra Ekerö och södra Färingsö dominerar småhus från 1900-talets andra hälft, och under 1990- och 2000-talen tillkom inte mindre än 2 475 villor i kommunen, framför allt i anslutning till befintliga villaområden och byar.",
        "På östra Ekerö nämner programmet Väsby med enhetlig bebyggelse från tidigt 1970-tal och Närlunda, som domineras av villor från 1960-talet. I ett hus från vilket av decennierna som helst kan golvvärmen vara original eller ha kommit till vid en senare ombyggnad. Vi frågar efter värmesystemet redan vid platsbesöket, eftersom det påverkar både tidplanen och valet av ytbehandling.",
      ],
      "aside": {"title": "Ur kulturmiljöprogrammet", "items": [
-       "Befolkningen fördubblad sedan 1970", "2 475 villor under 1990- och 2000-talet", "Väsby: tidigt 1970-tal", "Närlunda: 1960-talet"]}},
+       "Befolkningen fördubblad sedan 1970", "2 475 villor under 1990- och 2000-talen", "Väsby: tidigt 1970-tal", "Närlunda: 1960-talet"]}},
     {"id": "temperatur-ekero", "h2": "Rätt yttemperatur när lack eller olja stryks",
      "paras": [
        "Golvbranschens riktlinjer för lackering, LACK 22, säger att yttemperaturen på ett golv med golvvärme kontrolleras med en termometer som läggs på golvet. Under behandlingen ska den vara 20 ± 2 grader, och golvets yta ska vara kallare än rumsluften, annars torkar lacken för fort. Efter behandlingen kan temperaturen höjas successivt under 2–3 dagar till normal drift, men inte över 27 grader på golvytan.",

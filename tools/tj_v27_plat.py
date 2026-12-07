@@ -428,7 +428,7 @@ PAGES_TJ = {
     {"id": "rannor-sundbyberg", "h2": "Rännor, stuprör och detaljer",
      "paras": [
        "På en sekelskiftesvilla sitter plåten inte bara på taket. Hängrännor, stuprör, fönsterbleck, plåt på verandatak och beslag runt torn och kupoler hör till samma helhet. Vi byter det som är skadat och anpassar nya delar efter det som finns kvar, så att huset behåller sitt uttryck. Runda hängrännor och stuprör i plåt passar de flesta äldre villor, och vi målar dem gärna i en kulör som stämmer med huset.",
-       "Innan vi lägger om någon plåt kontrollerar vi underlaget och takassarna. Programmet räknar de synliga, kontursågade taktassarna till sekelskiftesvillornas karaktär, så vi skyddar dem under arbetet. Programmet påminner också om plan- och bygglagens krav på att ändringar ska utföras varsamt, så att byggnadens särdrag beaktas och dess byggnadstekniska, historiska och kulturhistoriska värden tas till vara. Mer om tjänsten finns under " + _L.format("platslagare.html", "plåtslagare") + ".",
+       "Innan vi lägger om någon plåt kontrollerar vi underlaget och taktassarna. Programmet räknar de synliga, kontursågade taktassarna till sekelskiftesvillornas karaktär, så vi skyddar dem under arbetet. Programmet påminner också om plan- och bygglagens krav på att ändringar ska utföras varsamt, så att byggnadens särdrag beaktas och dess byggnadstekniska, historiska och kulturhistoriska värden tas till vara. Mer om tjänsten finns under " + _L.format("platslagare.html", "plåtslagare") + ".",
      ],
      "aside": None},
   ],

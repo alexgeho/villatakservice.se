@@ -272,7 +272,7 @@ PAGES_TJ = {
      "h2": "Spara ett prov innan du river",
      "paras": [
        "Ett vanligt sätt att ta vara på vackra tapeter är enligt föreningen att skära ut ett fält, lösa upp lagren och rama in dem i kronologisk ordning. Lagren löses med blött tidningspapper runt fältet och en plastpåse runt paketet i ett dygn. Var försiktig, eftersom limfärg är vattenlöslig.",
-       "Man kan också samla proverna i en tapetpärm eller lägga några hela våder av tapetpaketet på vinden. Hela våder får med sig bårder, hela mönster och andra spår som kan intressera den som forskar om huset i framtiden.",
+       "Man kan också samla proven i en tapetpärm eller lägga några hela våder av tapetpaketet på vinden. Hela våder får med sig bårder, hela mönster och andra spår som kan intressera den som forskar om huset i framtiden.",
      ],
      "aside": {"title": "Sätt att spara lagren", "items": [
        "Inramat fält i kronologisk ordning", "Tapetpärm", "Hela våder på vinden", "Lagren kvar bakom nya skivor"]}},

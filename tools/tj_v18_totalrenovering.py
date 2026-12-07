@@ -160,7 +160,7 @@ PAGES_TJ = {
   "title": "Totalrenovering i Bromma – ordningen när hela villan görs om",
   "description": "Totalrenovering i Bromma: villor i trädgårdsstäderna som görs om invändigt – arbetenas ordning, anmälan när kök eller badrum flyttas och rotavdraget.",
   "h1": "Totalrenovering i Bromma",
-  "lead": "När kök, badrum, el, rör och ytskikt i en villa ska göras om samtidigt avgör ordningen mellan arbetena både tidplanen och slutresultatet. Geal Entreprenad AB tar totalrenoveringar i Brommas villor och radhus som en total entreprenad, med en kontakt för hela projektet från första rivningen till sista listen.",
+  "lead": "När kök, badrum, el, rör och ytskikt i en villa ska göras om samtidigt avgör ordningen mellan arbetena både tidplanen och slutresultatet. Geal Entreprenad AB tar totalrenoveringar i Brommas villor och radhus som en totalentreprenad, med en kontakt för hela projektet från första rivningen till sista listen.",
   "card": "Hela villan i rätt ordning.",
   "sections": [
     {"id": "husen-bromma", "anchor": "Husen",
@@ -239,7 +239,7 @@ PAGES_TJ = {
   "title": "Totalrenovering i Danderyd – riva varsamt, spara det bästa",
   "description": "Totalrenovering i Danderyd: villor i Djursholm och Stocksund – inventera före rivning, sortera avfallet och återbruka dörrar och fönster.",
   "h1": "Totalrenovering i Danderyd",
-  "lead": "En totalrenovering börjar ofta med rivning, och i en äldre villa är det där mycket av husets värde kan gå förlorat eller räddas. Geal Entreprenad AB tar totalrenoveringar av villor i Danderyd som en total entreprenad och planerar rivningen lika noga som det som ska byggas nytt.",
+  "lead": "En totalrenovering börjar ofta med rivning, och i en äldre villa är det där mycket av husets värde kan gå förlorat eller räddas. Geal Entreprenad AB tar totalrenoveringar av villor i Danderyd som en totalentreprenad och planerar rivningen lika noga som det som ska byggas nytt.",
   "card": "Riva varsamt, bygga om helt.",
   "sections": [
     {"id": "villastaderna-danderyd", "anchor": "Villastäderna",
@@ -317,7 +317,7 @@ PAGES_TJ = {
   "title": "Totalrenovering i Enskede – nyköpt hus före inflyttningen",
   "description": "Totalrenovering i Enskede: renovera ett nyköpt hus i Gamla Enskede innan ni flyttar in – vad som krävs för rotavdrag, lagfart och planering av tiden.",
   "h1": "Totalrenovering i Enskede",
-  "lead": "En bra tid att renovera hela huset är mellan tillträdet och inflyttningen, när rummen står tomma. Geal Entreprenad AB tar totalrenoveringar av villor, radhus och bostadsrätter i Enskede som en total entreprenad, och vi hjälper dig att lägga upp arbetet så att det är klart när flyttlasset kommer.",
+  "lead": "En bra tid att renovera hela huset är mellan tillträdet och inflyttningen, när rummen står tomma. Geal Entreprenad AB tar totalrenoveringar av villor, radhus och bostadsrätter i Enskede som en totalentreprenad, och vi hjälper dig att lägga upp arbetet så att det är klart när flyttlasset kommer.",
   "card": "Renovera innan ni flyttar in.",
   "sections": [
     {"id": "husen-enskede", "anchor": "Husen",
@@ -396,7 +396,7 @@ PAGES_TJ = {
   "title": "Totalrenovering i Huddinge – grupphus från 60- och 70-talet",
   "description": "Totalrenovering i Huddinge: grupphus och radhus från 1960–80-talet – asbest och PCB före rivning, bärande väggar enligt kommunen och rotavdraget.",
   "h1": "Totalrenovering i Huddinge",
-  "lead": "Ett grupphus eller radhus från rekordåren kan ha kök, badrum, el och ytskikt kvar från byggåret eller från en tidig renovering. När allt ska göras om på en gång är det husets ålder som styr vad som behöver undersökas innan något rivs. Geal Entreprenad AB tar totalrenoveringar i Huddinge som en total entreprenad med en kontakt för hela projektet.",
+  "lead": "Ett grupphus eller radhus från rekordåren kan ha kök, badrum, el och ytskikt kvar från byggåret eller från en tidig renovering. När allt ska göras om på en gång är det husets ålder som styr vad som behöver undersökas innan något rivs. Geal Entreprenad AB tar totalrenoveringar i Huddinge som en totalentreprenad med en kontakt för hela projektet.",
   "card": "Rekordårens hus inifrån och ut.",
   "sections": [
     {"id": "rekordaren-huddinge", "anchor": "Husen",
@@ -554,7 +554,7 @@ PAGES_TJ = {
   "title": "Totalrenovering på Lidingö – bygga om utan att riva huset",
   "description": "Totalrenovering på Lidingö: bygga om villan i stället för att riva – stommen och rotavdraget, anmälan och slutbesked och stadens inventeringar.",
   "h1": "Totalrenovering på Lidingö",
-  "lead": "När en villa är sliten genom hela huset kommer frågan om det är bättre att riva och bygga nytt. Ett alternativ är att behålla stommen och bygga om resten. Geal Entreprenad AB tar totalrenoveringar av villor på Lidingö som en total entreprenad, och vi hjälper dig att se var gränsen går – både tekniskt och för rotavdraget.",
+  "lead": "När en villa är sliten genom hela huset kommer frågan om det är bättre att riva och bygga nytt. Ett alternativ är att behålla stommen och bygga om resten. Geal Entreprenad AB tar totalrenoveringar av villor på Lidingö som en totalentreprenad, och vi hjälper dig att se var gränsen går – både tekniskt och för rotavdraget.",
   "card": "Behåll stommen, bygg om resten.",
   "sections": [
     {"id": "stommen-lidingo", "anchor": "Stommen",

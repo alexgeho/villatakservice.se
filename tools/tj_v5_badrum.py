@@ -360,7 +360,7 @@ PAGES_TJ = {
   ],
   "cta": ("Ska badrummet på Värmdö göras om?", "Boka ett gratis besök, så tittar vi på badrummet, brunnen och avloppet."),
   "img": [
-    ("Ljust badrum med vattensnål dusch i ett helårsbostad på Värmdö",
+    ("Ljust badrum med vattensnål dusch i en helårsbostad på Värmdö",
      "bright newly renovated bathroom in a converted Swedish archipelago house, white painted wooden ceiling boards, "
      "light grey floor tiles, white wall tiles, compact walk-in shower with a small water-saving shower head and glass "
      "screen, window with a view of pine trees and a glimpse of the Baltic sea, clean and empty"),
@@ -572,7 +572,7 @@ PAGES_TJ = {
      "h2": "Ungefär 2 800 enskilda avlopp i kommunen",
      "paras": [
        "I Vallentuna finns ungefär 2 800 enskilda avloppsanläggningar, och ett standardhushåll använder enligt "
-       + X.format(VAL_ENSK, "kommunen") + " cirka 800–1 000 liter vatten om dagen som måste tas omhand. Ska en ny "
+       + X.format(VAL_ENSK, "kommunen") + " cirka 800–1 000 liter vatten om dagen som måste tas om hand. Ska en ny "
        "anläggning byggas eller en befintlig ändras krävs ansökan om tillstånd eller anmälan till Bygg- och "
        "miljötillsynsnämnden, och den som bygger utan riskerar miljösanktionsavgift.",
        "En komplett ansökan består av blankett, situationsplan och sektionsritning. På situationsplanen ska "
@@ -836,7 +836,7 @@ PAGES_TJ = {
        "som tätas direkt i rätt brandteknisk klass.",
        "I fastigheter med skyddsbestämmelse i detaljplanen eller med områdesbestämmelser gäller en utökad "
        "anmälningsplikt och eventuellt bygglovsplikt. Kommunen påpekar att delar av informationen på webbplatsen "
-       "kan vara inaktuell sedan de nya bygglovsreglerna började gälla den 1 december 2025, så stäm av med "
+       "kan vara inaktuella sedan de nya bygglovsreglerna började gälla den 1 december 2025, så stäm av med "
        "kommunen innan arbetet planeras i detalj.",
      ],
      "aside": {"title": "Anmälan krävs vid", "items": [

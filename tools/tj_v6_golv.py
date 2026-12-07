@@ -153,7 +153,7 @@ PAGES_TJ = {
        "Boverket rekommenderar att du mäter radon när du bygger om eller till huset. I villor och radhus ska mätningen göras under eldningssäsongen, oktober till och med april, och pågå i minst två, helst tre månader. Ska vi ta upp ett golv mot marken eller öppna ett bjälklag i ett hus från perioden är det bra att ha ett aktuellt mätvärde, och att planera en ny mätning när arbetet är klart.",
      ],
      "aside": {"title": "Radon och golvbyte", "items": [
-       "Finns en mätning från senaste tio åren?", "Mät oktober till april",
+       "Finns en mätning från de senaste tio åren?", "Mät oktober till april",
        "Minst två månader i bostaden", "Mät igen efter ombyggnaden"]}},
     {"id": "permanentat-ekero", "h2": "Sommarvillor som har blivit helårshus",
      "paras": [

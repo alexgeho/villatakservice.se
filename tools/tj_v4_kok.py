@@ -74,7 +74,7 @@ PAGES_TJ = {
        "Under rekordåren och fram till början av 1980-talet tillkom grupphusområden som Sörskogen, Utsälje "
        "och Östra Skogås. Där byggdes många hus med samma planlösning, och köket ligger därför ofta på samma "
        "ställe i varje hus i längan, med samma mått på stommen och samma dragning av rör.",
-       "Vid Mellansjö och Trehörningen byggdes sportstugor på 1910–30-talet, och vid Gömmaren växte ett "
+       "Vid Mellansjö och Trehörningen byggdes sportstugor på 1910–30-talen, och vid Gömmaren växte ett "
        "sportstugeområde fram. Många av stugorna har permanentats och byggts till. Där kan köket ha flyttat med varje tillbyggnad, och det är först när "
        "golv och väggar öppnas som det syns hur ledningarna verkligen går.",
      ],

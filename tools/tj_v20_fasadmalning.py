@@ -228,7 +228,7 @@ PAGES_TJ = {
     {"id": "ncs-sigtuna", "h2": "Kulörer ur stadens provtagningar – som utgångspunkt",
      "paras": [
        "Planens underlag bygger på provtagningar på ett tjugotal bevarade fasader, uppgifter i brandförsäkringar och äldre målningar. För flera fastigheter anges kulörerna med NCS-koder. Gamla tvåan (Humlegården 13) är avfärgad med röd slamfärg på fasaderna, ockra på fönsterspröjsen och grön umbra eller grönjord på fönsterfodren. Malmgårdens gula fasad anges som 2030-Y30R och de grågröna listverken som 4005-G50Y, samma färgsättning som Geijersgården i Uppsala.",
-       "Planen skriver samtidigt att NCS-beteckningarna är ungefärliga och att färgåtergivningen kan vara missvisande. Vi använder därför koderna som ett första förslag och jämför dem med lagren som kommer fram på ditt hus. På gårdssidan är det rödfärgen som ska stämma. Riksantikvarieämbetet påpekar att kulören kan skilja något mellan tillverkare, och att en slamfärgad yta bara ska målas om med slamfärg. När bara en del av en gårdsfasad bättras väljer vi därför samma färg som sitter där.",
+       "Planen skriver samtidigt att NCS-beteckningarna är ungefärliga och att färgåtergivningen kan vara missvisande. Vi använder därför koderna som ett första förslag och jämför dem med lagren som kommer fram på ditt hus. På gårdssidan är det rödfärgen som ska stämma. Riksantikvarieämbetet påpekar att kulören kan skilja sig något mellan tillverkare, och att en slamfärgad yta bara ska målas om med slamfärg. När bara en del av en gårdsfasad bättras väljer vi därför samma färg som sitter där.",
      ],
      "aside": {"title": "Exempel ur planen", "items": [
        "Röd slamfärg – Gamla tvåan", "Ockra på fönsterspröjsen",
@@ -251,7 +251,7 @@ PAGES_TJ = {
   ],
   "rot_h2": "ROT-avdrag för fasadmålning i Sigtuna",
   "rot": [
-    "Skatteverket räknar målning av fasader i ett småhus som rotarbete, liksom att montera och montera ner byggnadsställningen. Komplementhus som förråd och andra mindre byggnader kan höra till småhuset, men målning av staket och murar ger inget avdrag.",
+    "Skatteverket räknar målning av fasader på ett småhus som rotarbete, liksom att montera och montera ner byggnadsställningen. Komplementhus som förråd och andra mindre byggnader kan höra till småhuset, men målning av staket och murar ger inget avdrag.",
     _ROT_SUM + " Du ska äga huset medan arbetet utförs. Geal drar avdraget direkt på fakturan.",
   ],
   "price_h2": "Vad påverkar priset i Sigtuna?",

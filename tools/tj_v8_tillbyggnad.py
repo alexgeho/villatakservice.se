@@ -45,7 +45,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Bromma – småstugor, trädgårdsstad, prickmark",
   "description": "Tillbyggnad i Bromma: lovfria 30 kvadratmeter, prickmark, Stadsmuseets karta och stadens råd för småstugorna i Norra Ängby och för trädgårdsstaden.",
   "h1": "Tillbyggnad i Bromma",
-  "lead": "I Bromma handlar en tillbyggnad oftast om att ge ett litet hus mer plats utan att förstöra det som gör gatan fin. Småstugorna i Norra Ängby och Olovslund och villorna i trädgårdsstäderna ritades som enkla volymer, och staden har skrivit ner hur de kan byggas till. Geal Entreprenad AB utgår från Bromma, bygger till villor och småhus som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
+  "lead": "I Bromma handlar en tillbyggnad oftast om att ge ett litet hus mer plats utan att förstöra det som gör gatan fin. Småstugorna i Norra Ängby och Olovslund och villorna i trädgårdsstäderna ritades som enkla volymer, och staden har skrivit ner hur de kan byggas till. Geal Entreprenad AB utgår från Bromma, bygger till villor och småhus som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
   "card": "Småstugor, trädgårdsstad och prickmark.",
   "sections": [
     {"id": "lovfritt-bromma", "anchor": "Lovfritt eller lov",
@@ -134,7 +134,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Täby – Byle, kyrkbyn och detaljplanens pott",
   "description": "Tillbyggnad i Täby: lovfria 30 kvadratmeter, när detaljplanen ändå kräver lov och kommunens råd för villorna i Byle, Täby kyrkby och Norra Viggbyholm.",
   "h1": "Tillbyggnad i Täby",
-  "lead": "En tillbyggnad på upp till 30 kvadratmeter kan i dag göras utan bygglov, men i Täby är det värt att läsa detaljplanen först. Kommunen påpekar att vissa planer kräver lov även för det som annars är lovfritt, och i de äldre villastäderna finns råd om hur huset bör byggas till. Geal Entreprenad AB bygger till villor och radhus i Täby som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
+  "lead": "En tillbyggnad på upp till 30 kvadratmeter kan i dag göras utan bygglov, men i Täby är det värt att läsa detaljplanen först. Kommunen påpekar att vissa planer kräver lov även för det som annars är lovfritt, och i de äldre villastäderna finns råd om hur huset bör byggas till. Geal Entreprenad AB bygger till villor och radhus i Täby som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
   "card": "Byle, kyrkbyn och detaljplanen.",
   "sections": [
     {"id": "potten-taby", "anchor": "Potten",
@@ -222,7 +222,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad på Lidingö – kartan och kulturmiljöprogrammet",
   "description": "Tillbyggnad på Lidingö: 30 kvadratmeter utan bygglov, stadens webbkarta med utökad lovplikt, kulturmiljöprogrammet från 2024 och frivilligt bygglov.",
   "h1": "Tillbyggnad på Lidingö",
-  "lead": "På Lidingö avgörs frågan om bygglov för en tillbyggnad ofta av ett blått lager i stadens webbkarta. Där syns de områden och fastigheter som har utökad lovplikt, och de särskilt värdefulla miljöerna beskrivs i stadens kulturmiljöprogram från 2024. Geal Entreprenad AB bygger till villor och radhus på Lidingö som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
+  "lead": "På Lidingö avgörs frågan om bygglov för en tillbyggnad ofta av ett blått lager i stadens webbkarta. Där syns de områden och fastigheter som har utökad lovplikt, och de särskilt värdefulla miljöerna beskrivs i stadens kulturmiljöprogram från 2024. Geal Entreprenad AB bygger till villor och radhus på Lidingö som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
   "card": "Webbkartan, programmet och frivilligt lov.",
   "sections": [
     {"id": "kartan-lidingo", "anchor": "Webbkartan",
@@ -312,7 +312,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Nacka – strandskydd, Storängen, Saltsjöbaden",
   "description": "Tillbyggnad i Nacka: lovfritt upp till 30 kvadratmeter, när strandskyddet kräver dispens och råden för villasamhällena vid Saltsjöbanan.",
   "h1": "Tillbyggnad i Nacka",
-  "lead": "I Nacka ligger många villor nära vatten, och då räcker det inte att fråga om bygglov. Strandskyddet är en egen prövning, och kommunen påminner om att dispens kan behövas även när bygglov inte gör det. I villasamhällena längs Saltsjöbanan finns dessutom råd för hur husen ska byggas till. Geal Entreprenad AB bygger till villor i Nacka som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
+  "lead": "I Nacka ligger många villor nära vatten, och då räcker det inte att fråga om bygglov. Strandskyddet är en egen prövning, och kommunen påminner om att dispens kan behövas även när bygglov inte gör det. I villasamhällena längs Saltsjöbanan finns dessutom råd för hur husen ska byggas till. Geal Entreprenad AB bygger till villor i Nacka som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
   "card": "Strandskydd och villasamhällen.",
   "sections": [
     {"id": "strandskydd-nacka", "anchor": "Strandskyddet",
@@ -406,7 +406,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Huddinge – egnahem, folkhem och 70-talsvillor",
   "description": "Tillbyggnad i Huddinge: kommunens råd för egnahem, folkhemsvillor och rekordårens hus, lovfria 30 kvadratmeter och handlingarna till bygglov.",
   "h1": "Tillbyggnad i Huddinge",
-  "lead": "Huddinge kommun har gett råd för tillbyggnader i småhusområden från tre epoker, och råden gäller även områden som inte är utpekade som kulturmiljö. Ett egnahem från 1920-talet byggs till på ett annat sätt än en kedjehuslänga från 1970-talet. Geal Entreprenad AB bygger till villor och radhus i Huddinge som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
+  "lead": "Huddinge kommun har gett råd för tillbyggnader i småhusområden från tre epoker, och råden gäller även områden som inte är utpekade som kulturmiljö. Ett egnahem från 1920-talet byggs till på ett annat sätt än en kedjehuslänga från 1970-talet. Geal Entreprenad AB bygger till villor och radhus i Huddinge som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
   "card": "Råd för tre epoker av småhus.",
   "sections": [
     {"id": "epoker-huddinge", "anchor": "Tre epoker",
@@ -459,7 +459,7 @@ PAGES_TJ = {
     "Tomtens terräng och grund, om bygglov och ritningar krävs, hur tillbyggnaden anpassas till husets epok och material, anslutningen mot det befintliga taket och vilka installationer som ska in. Efter ett gratis platsbesök får du ett skriftligt kostnadsförslag.",
   ],
   "faq": [
-    ("Gäller kulturmiljöprogrammets råd om vårt villaområde i Huddinge inte är utpekat?",
+    ("Gäller kulturmiljöprogrammets råd även om vårt villaområde i Huddinge inte är utpekat?",
      "Ja. Programmet skriver att råden för respektive epok kan tillämpas på alla småhusområden från perioden i kommunen, även de som inte ingår i ett utpekat område."),
     ("Kan vi bygga ett uterum mot gatan på vårt 50-talshus i Huddinge?",
      "Programmet råder att undvika större skärmtak och inglasade uteplatser mot gatan i folkhemsbyggets områden. Trädgårdssidan är det bättre valet."),
@@ -495,7 +495,7 @@ PAGES_TJ = {
   "title": "Tillbyggnad i Enskede – små tomträttstomter och riksintresse",
   "description": "Tillbyggnad i Enskede: 1908 års tomträttskontrakt, riksintresset Gamla Enskede, stadens råd för trädgårdsstad och småstugor och vad som är lovfritt i dag.",
   "h1": "Tillbyggnad i Enskede",
-  "lead": "Gamla Enskede byggdes på små tomter som staden upplät med tomträtt, och redan 1908 skulle ritningar för en större ombyggnad godkännas av staden. I dag är det plan- och bygglagen och riksintresset som sätter ramarna, men tomternas storlek är densamma. Geal Entreprenad AB bygger till hus i Enskede som total entreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
+  "lead": "Gamla Enskede byggdes på små tomter som staden upplät med tomträtt, och redan 1908 skulle ritningar för en större ombyggnad godkännas av staden. I dag är det plan- och bygglagen och riksintresset som sätter ramarna, men tomternas storlek är densamma. Geal Entreprenad AB bygger till hus i Enskede som totalentreprenad och lämnar ett skriftligt kostnadsförslag efter ett gratis platsbesök.",
   "card": "Små tomter och riksintresse.",
   "sections": [
     {"id": "kontraktet-enskede", "anchor": "1908 års regler",

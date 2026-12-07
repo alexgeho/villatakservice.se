@@ -563,7 +563,7 @@ PAGES_TJ = {
        "är vanliga och att fönstren ofta är spröjsade. Fasaderna har ofta liggande spontad panel, "
        "målad med Falu rödfärg eller i ljusa toner, med vita foder, vindskivor och knutar.",
        "I Näsbypark står villor från 1920–30-talen, bland annat en vitputsad villa från 1926 med "
-       "mörkt gröna fönstersnickerier och en villa från 1939 med snidad entrédörr i mörkt trä. "
+       "mörkgröna fönstersnickerier och en villa från 1939 med snidad entrédörr i mörkt trä. "
        "Efterkrigstiden gav grupphusen, där ett par hus från 1968 har tegel i bottenvåningen och "
        "träpanel under fönstren, och envåningshusen ofta har platt tak med brett panelat takband.",
        "Det är alltså stor skillnad på att byta en dörr i Byle och i ett 1970-talshus i Gribbylund. "
@@ -626,7 +626,7 @@ PAGES_TJ = {
      "h2": "Ny planlösning i villa och kedjehus",
      "paras": [
        "I villorna från 1970- och 1980-talen i Gribbylund och Skarpäng önskar många ett "
-       "öppnare kök och vardagsrum eller ett extra rum på övervåningen. Vi tar fram om väggen är "
+       "öppnare kök och vardagsrum eller ett extra rum på övervåningen. Vi tar reda på om väggen är "
        "bärande, bygger nya väggar med ljudisolering och sätter dörrar, foder och lister som "
        "passar huset. Platsbyggda garderober och trappor anpassas efter de mått som finns.",
        "I en äldre villa i Roslags-Näsby eller Viggbyholm är det tvärtom ofta de gamla "
@@ -744,7 +744,7 @@ PAGES_TJ = {
        "anmälas.",
        "Vi börjar med en genomgång av huset och diskuterar i vilken ordning arbetena bör göras, så "
        "att inget behöver rivas upp igen. Större ombyggnader samordnar vi som en "
-       + a("byggfirma.html", "total entreprenad") + "."],
+       + a("byggfirma.html", "totalentreprenad") + "."],
      "aside": None},
     {"id": "strand",
      "h2": "Strandskyddet gäller även lovfria altaner och bryggor",
