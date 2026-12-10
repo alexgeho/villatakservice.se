@@ -7,6 +7,7 @@
 ## 🟢 2026-12-10 — Title med orten först (ägarens «ok»; SearchPilot 2025: +8,5 % organisk trafik)
 - 505 titlar «<Tjänst> i/på <Ort> – …» → «<Ort> – <tjänst>: …» (t.ex. «Bromma – takbyte: lertegel, småstugor och solceller»): 481 ortsidor automatiskt + 24 hubbar/startsida handskrivna (HUB i `tools/title_ort_forst.py`). Bara `<title>` + og:title; H1, URL, brödtext oförändrade. ≤ 60 tecken.
 - Inte ändrat: titlar utan «i/på» («Golvslipning Bromma – …», «Fasadmålning Älvsjö – …», 168 st, bl.a. GSC-titlarna i seo_overrides.py), guider och servicesidor.
+- 10.12 steg 2: även 118 ortsidor utan «i/på» (fasadmålning, fönsterrenovering, golvslipning, tapetsering): «Golvslipning Bromma – …» → «Bromma – golvslipning: …». Orten måste stämma med filnamnet. Blir titeln 61 tecken: «gratis offert» → «gratis besök», annars sista «, ROT» bort (6 st). De 35 GSC-titlarna i seo_overrides.py är orörda.
 - `title_ort_forst.py` körs sist i generate.py (efter seo_score_fix.py), idempotent, `--check`. seo_score_fix.py tar sökordet ur H1 när titeln har orten först.
 
 ## 🟢 2026-12-04 — SEO-plan segment Stroyka: «totalentreprenad bromma» + indexanalys

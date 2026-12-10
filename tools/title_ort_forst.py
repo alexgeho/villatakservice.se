@@ -7,7 +7,8 @@ SearchPilot-test 2025: orten först i title på lokala sidor gav +8,5 % organisk
 
 Bara <title> och og:title ändras – H1, URL och brödtext är som förut. Bara titlar i formen
 «<Tjänst> i/på <Ort> – <resten>» (ortsidor och Stockholm-hubbar); hubbarna har handskrivna titlar i HUB.
-Titlar utan «i/på» («Golvslipning Bromma – …», bl.a. GSC-titlarna i seo_overrides.py) rörs inte.
+10.12 (andra steget): även ortsidor utan «i/på» («Golvslipning Bromma – …» → «Bromma – golvslipning: …»),
+bara <tjänst>-<ort>.html där orten stämmer med filnamnet. GSC-titlarna i seo_overrides.py (OVERRIDES) rörs inte.
 Körs ALLRA SIST i generate.py (efter seo_score_fix.py). Idempotent.
 
 Användning: python3 tools/title_ort_forst.py           (skriver)
@@ -60,9 +61,50 @@ def new_title(fn, raw):
     if HUB.get(fn):
         return HUB[fn] if raw != HUB[fn] else None
     m = OLD.match(raw)
-    if not m:
+    if m:
+        return f"{m['ort']} – {lcfirst(m['svc'])}: {m['tail']}"
+    # «<Tjänst> <Ort> – <resten>» utan i/på: bara ortsidor, orten = filnamnets ortdel, inte GSC-overrides.
+    m = NOPREP.match(raw)
+    if not m or fn in overrides() or "-" not in fn[:-5]:
         return None
-    return f"{m['ort']} – {lcfirst(m['svc'])}: {m['tail']}"
+    slug = fn[:-5].split("-", 1)[1]
+    pre, ort = m["pre"], None
+    words = pre.split(" ")
+    prefix = fn[:-5].split("-", 1)[0]
+    for i in range(1, len(words)):
+        cand = " ".join(words[i:])
+        if cand[:1].isupper() and fold(cand).startswith(slug) and fold(" ".join(words[:i])) == prefix:
+            ort, svc = cand, " ".join(words[:i])
+            break
+    if not ort:
+        return None
+    t = f"{ort} – {lcfirst(svc)}: {m['tail']}"
+    # kolonet gör titeln 1 tecken längre: «gratis offert» → «gratis besök» (står på sidan), annars sista «, ROT» bort
+    if len(html.unescape(t)) > TITLE_MAX:
+        t = t.replace(", gratis offert", ", gratis besök") if t.endswith(", gratis offert") else re.sub(r", [^,]+$", "", t)
+    return t
+
+
+NOPREP = re.compile(r"^(?P<pre>[A-ZÅÄÖ][^–]*?) – (?P<tail>.+)$")
+
+
+def fold(s):
+    s = html.unescape(s).lower()
+    for a, b in (("å", "a"), ("ä", "a"), ("ö", "o"), ("é", "e"), (" ", "-")):
+        s = s.replace(a, b)
+    return s
+
+
+_OV = None
+
+
+def overrides():
+    global _OV
+    if _OV is None:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        from seo_overrides import OVERRIDES
+        _OV = set(OVERRIDES)
+    return _OV
 
 
 def main(check=False):

@@ -101,7 +101,7 @@ def fix(fn, s):
     h1m = re.search(r"<h1\b[^>]*>(.*?)</h1>", s, re.S)
     h1t = H.unescape(re.sub(r"<[^>]+>", "", h1m.group(1))).strip() if h1m else ""
     seg = title.split(" – ")[0]
-    kw = keyword(fn, re.split(r"\s–\s", h1t)[0] if re.search(rf"\s(?:i|på)\s{re.escape(seg)}(?:\s–|$)", h1t) else title)
+    kw = keyword(fn, re.split(r"\s–\s", h1t)[0] if re.search(rf"^\S.*?\s(?:(?:i|på)\s)?{re.escape(seg)}(?:\s–|$)", h1t) else title)
     k = fold(kw)
     notes = []
 
