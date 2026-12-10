@@ -97,7 +97,11 @@ def fix(fn, s):
     if fn in H1:
         s = re.sub(r'(<h1 class="hero-title">)(.*?)(</h1>)', lambda g: g.group(1) + H.escape(H1[fn], quote=False) + g.group(3),
                    s, count=1, flags=re.S)
-    kw = keyword(fn, title)
+    # 10.12: title med orten först («Bromma – takbyte: …», tools/title_ort_forst.py) → sökordet tas ur H1 («Takbyte i Bromma»).
+    h1m = re.search(r"<h1\b[^>]*>(.*?)</h1>", s, re.S)
+    h1t = H.unescape(re.sub(r"<[^>]+>", "", h1m.group(1))).strip() if h1m else ""
+    seg = title.split(" – ")[0]
+    kw = keyword(fn, re.split(r"\s–\s", h1t)[0] if re.search(rf"\s(?:i|på)\s{re.escape(seg)}(?:\s–|$)", h1t) else title)
     k = fold(kw)
     notes = []
 

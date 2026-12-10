@@ -4,6 +4,11 @@
 > Statuslegend: ☐ ej påbörjad · 🔄 pågår · ✅ klar. Vid omstart: fortsätt från första ☐/🔄.
 > Sidor byggs via `tools/generate.py` (kör `python3 tools/generate.py`).
 
+## 🟢 2026-12-10 — Title med orten först (ägarens «ok»; SearchPilot 2025: +8,5 % organisk trafik)
+- 505 titlar «<Tjänst> i/på <Ort> – …» → «<Ort> – <tjänst>: …» (t.ex. «Bromma – takbyte: lertegel, småstugor och solceller»): 481 ortsidor automatiskt + 24 hubbar/startsida handskrivna (HUB i `tools/title_ort_forst.py`). Bara `<title>` + og:title; H1, URL, brödtext oförändrade. ≤ 60 tecken.
+- Inte ändrat: titlar utan «i/på» («Golvslipning Bromma – …», «Fasadmålning Älvsjö – …», 168 st, bl.a. GSC-titlarna i seo_overrides.py), guider och servicesidor.
+- `title_ort_forst.py` körs sist i generate.py (efter seo_score_fix.py), idempotent, `--check`. seo_score_fix.py tar sökordet ur H1 när titeln har orten först.
+
 ## 🟢 2026-12-04 — SEO-plan segment Stroyka: «totalentreprenad bromma» + indexanalys
 - GSC 90 d, «totalentreprenad»-frågor per sida: byggforetag-bromma 126 visn./pos 14,5, totalrenovering-bromma 111/16,2, kontakt 65/18,7 (kontoret i Bromma), http://-startsidan 55/7,0 (gammal, 301 fungerar). byggforetag-bromma äger frågan sedan 13.11 (title); nu även H1 «Byggföretag Bromma – totalentreprenad för villa» via H1-tabellen i seo_score_fix.py. totalrenovering-bromma har egen fråga (totalrenovering) och länkar redan dit med ankaret «totalentreprenad i Bromma» – ingen 301 behövs.
 - Index (GSC 03.12): 573 i index, 137 utanför: 112 «Crawled – not indexed», 10 «Discovered», 7 noindex (avsiktligt), 5 redirect, 1 canonical (kontakt.html?tjanst=), 2 «404» (takreparation-stockholm/bygg-renovering – live 301 OK).

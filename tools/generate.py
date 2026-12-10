@@ -3502,3 +3502,5 @@ if __name__ == "__main__":
     _sp.run([sys.executable, os.path.join(ROOT, "tools", "seo_overrides.py")], check=True)
     # SEO-poäng ≥ 80 (26.11.2026): alt/aria-hidden, sökord i H2/alt/description. Allra sist.
     _sp.run([sys.executable, os.path.join(ROOT, "tools", "seo_score_fix.py")], check=True)
+    # Title med orten först (10.12.2026, SearchPilot +8,5 %): «Bromma – takbyte: …». Efter seo_score_fix.
+    _sp.run([sys.executable, os.path.join(ROOT, "tools", "title_ort_forst.py")], check=True)
