@@ -159,7 +159,8 @@ TJ_HUB = {"malare": "malare.html", "badrumsrenovering": "badrumsrenovering.html"
           "totalrenovering": "villarenovering.html"}
 
 # Hubbar som listar en deltjänsts ortsidor fast deltjänsten har egen hubb (golvlaggning.html behåller sin lista).
-TJ_HUB_EXTRA = [("golvslipning", "golvlaggning.html"), ("fasadmalning", "malare.html"), ("tapetsering", "malare.html"),
+# 12.12: fasadmålning har egen hubb (fasadmalning.html) – listan tas bort från malare.html
+TJ_HUB_EXTRA = [("golvslipning", "golvlaggning.html"), ("tapetsering", "malare.html"),
                 ("fonsterrenovering", "fonsterbyte.html")]
 
 TJ = {}

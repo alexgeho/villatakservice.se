@@ -44,7 +44,7 @@ PAGES_TJ = {
   "card": "Fasad, fönster och invändig målning.",
   "sections": [
     {"id": "fasad", "anchor": "Fasadmålning",
-     "h2": "Fasadmålning: färgtypen betyder mer än kulören",
+     "h2": "Färgtyp på fasaden – det viktigaste valet",
      "paras": [
        "Det viktigaste beslutet när en träfasad ska målas om är vilken färgtyp som ska på. Riksantikvarieämbetets "
        f"handbok {_x(RAA, 'Byggnadsmåleri')} råder fastighetsägare att i de flesta fall stanna vid samma färgtyp "
@@ -104,11 +104,8 @@ PAGES_TJ = {
        "partierna när omkring tio procent av färgskiktet är skadat, medan hela ytan bör grundas när 30–40 "
        "procent är skadat. Fönstersnickerier, vindskivor och sydfasader tar mest stryk och behöver målas oftare "
        "än resten av huset. Att bättra dem i tid kan skjuta upp en hel ommålning.",
-       "Väder och säsong spelar stor roll. Linoljefärg bör strykas när det är varmt och torrt, med en fukthalt i "
-       "träet på högst cirka 15 procent. Riksantikvarieämbetet nämner maj–augusti som bästa period och avråder "
-       "från stark direkt sol, som kan ge blåsor. I praktiken följer man solen runt huset och målar de väggar "
-       "som redan har varit solbelysta. Ska huset målas i grått, vitt eller en annan ny kulör gäller samma "
-       "förarbete – det är underlaget som avgör resultatet.",
+       "Linoljefärg stryks när det är varmt och torrt och träets fukthalt är högst cirka 15 procent – "
+       "Riksantikvarieämbetet nämner maj–augusti som bästa period.",
      ],
      "aside": {"title": "Förarbete i ordning", "items": [
        "Tvätt av fasaden",

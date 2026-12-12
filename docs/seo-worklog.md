@@ -1,3 +1,5 @@
+🟢 2026-12-12 (kritik) — attefallshus utan «regler 2026» (regelartikeln indexeras och äger frågan), järnvägsmedgivande, «Nyckelfärdigt» i st. f. ROT-kort på nybyggen, takrenovering = reparation (omläggning 2 meningar + länk), betongpannor 30–50 år, målare utan fasadmålning-områdeslista, inga «Illustration»-bildtexter, en prisfråga på takbesiktning, nya bilder (checklista, tegeltak-1/2/3, takomlaggning-2), footer 320 px, «Uppdaterad 12 december 2026» + dateModified på ändrade artiklar.
+
 # SEO-worklog — villatakservice.se
 
 > Läs `docs/seo-agent-brief.md` för hela briefen. **Svara ägaren kort och rakt på sak.**

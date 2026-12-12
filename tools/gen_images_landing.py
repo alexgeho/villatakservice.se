@@ -92,7 +92,7 @@ TOPIC = {
  "villatak": ["Swedish villa street with several houses with different roof types"],
  # 12.12.2026: nya sidor takomläggning och tegeltak
  "takomlaggning": ["Swedish 1970s villa with scaffolding and guard rail along the eaves; the roof tiles have been removed from the roof, exposing gray roofing underlay and new light wooden battens running horizontally; neat stacks of black concrete roof tiles placed on the roof"],
- "tegeltak": ["1920s plastered Swedish villa with a well-kept red clay tile roof, brick chimney with black metal flashing, mature garden, Stockholm suburb"],
+ "tegeltak": ["simple 1930s Swedish villa in Bromma, Stockholm: rectangular two-storey house with smooth light beige plastered facade, small white wooden windows without bay windows, steep red clay tile gable roof, slim chimney, birch and apple trees, gravel path, Swedish suburban street"],
 }
 DETAIL = "close-up detail of new roof battens, underlay and neatly stacked roof tiles on scaffolding with safety railing"
 DONE = "finished new roof with clean ridge, flashings and gutters"
@@ -108,7 +108,10 @@ for t, (d,) in TOPIC.items():
     jobs[t + "-2"] = ("3:2", "detail view: " + d)
     jobs[t + "-3"] = ("3:2", DONE + ", Swedish villa, context: " + d)
 # 12.12: egna detalj-/resultatbilder för takomläggning (standardprompterna gav otydliga motiv)
-jobs["takomlaggning-2"] = ("3:2", "close-up of a pitched roof under renovation: gray roofing underlay felt, new light wooden battens running horizontally across the roof, a neat stack of black concrete roof tiles resting on the battens")
+jobs["takomlaggning-2"] = ("3:2", "roof re-laying on a Swedish villa, correct layer order: wooden roof boards covered with new black underlay felt, new horizontal wooden battens on top of the felt, the old red clay tiles neatly stacked in piles on the battens beside the work area, scaffolding with guard rail at the eaves")
+# 12.12 kritik: tegeltak-2/-3 egna motiv (trädgårdsstad 1920–40-tal, rött lertegel)
+jobs["tegeltak-2"] = ("3:2", "close-up of an old red clay tile roof on a 1930s Swedish villa: rows of two-wave red clay tiles, ridge tiles and a brick chimney with black metal flashing, soft daylight")
+jobs["tegeltak-3"] = ("3:2", "1930s Swedish wooden villa with pale yellow panel facade and red clay tile roof in Gamla Enskede garden city, picket fence and fruit trees, summer")
 jobs["takomlaggning-3"] = ("3:2", "Swedish 1970s villa with black concrete tile roof after re-laying, straight tile rows, new black metal flashing around the chimney, new black gutters, sunny day")
 g.JOBS = jobs
 if __name__ == "__main__":

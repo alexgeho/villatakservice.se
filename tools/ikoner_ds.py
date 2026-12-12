@@ -19,7 +19,7 @@ RULES = [("rivning", ("riv", "nedtag")), ("tapet", ("tapet", "uppsättning")), (
 GRUPP = [("mal", ("målare", "fasadmålning", "fasadrenovering")),
          ("fonster", ("fönster",)),
          ("inne", ("tapet", "köksrenovering", "badrum", "golv", "snickare"))]
-FORDEL = {"Gratis besök": "besok", "Tydlig offert": "offert", "ROT-avdrag på fakturan": "rot", "Lokalt företag": "lokal"}
+FORDEL = {"Gratis besök": "besok", "Tydlig offert": "offert", "ROT-avdrag på fakturan": "rot", "Lokalt företag": "lokal", "Nyckelfärdigt": "nyckel"}
 
 
 def ext(name):

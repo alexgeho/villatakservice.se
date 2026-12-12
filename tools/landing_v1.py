@@ -66,7 +66,6 @@ def gallery_html(imgs):
           <div class="{cls}">
 {chr(10).join(items)}
           </div>
-          <p class="gallery-note">Illustrationer</p>
         </div>
       </section>"""
 
@@ -83,6 +82,16 @@ TRUST = """
           </div>
         </div>
       </section>"""
+# 12.12.2026: nybyggen (attefallshus m.fl.) får sällan ROT – visa «Nyckelfärdigt» i stället för ROT-kortet.
+NYBYGGE = ("attefallshus", "nybyggnad", "friggebod", "fritidshus", "vad-kostar-bygga-hus")
+ROT_CARD = '<div class="trust-card"><h3>ROT-avdrag på fakturan</h3><p>Vi drar av ROT direkt och sköter ansökan.</p></div>'
+NYCKEL_CARD = '<div class="trust-card"><h3>Nyckelfärdigt</h3><p>Från grund till slutbesked – en kontakt hela vägen.</p></div>'
+
+
+def trust_for(path):
+    import os
+    f = os.path.basename(path)
+    return TRUST.replace(ROT_CARD, NYCKEL_CARD) if f.startswith(NYBYGGE) else TRUST
 
 
 def transform(path):
@@ -106,7 +115,7 @@ def transform(path):
     # förtroendeblock före FAQ (annars före CTA)
     for anchor in ('      <section class="section seo-section" id="faq">', '      <section class="section cta-strip">'):
         if anchor in s:
-            s = s.replace(anchor, TRUST.lstrip("\n") + "\n" + anchor, 1)
+            s = s.replace(anchor, trust_for(path).lstrip("\n") + "\n" + anchor, 1)
             break
     s = s.replace('href="kontakt.html#form"', 'href="#offert"')
     open(path, "w", encoding="utf-8").write(s)
@@ -163,7 +172,7 @@ def transform_plain(path):
     s = s[:m.start()] + new + s[m.end():]
     for anchor in ('      <section class="section seo-section" id="faq">', '      <section class="section cta-strip">'):
         if anchor in s:
-            s = s.replace(anchor, TRUST.lstrip("\n") + "\n" + anchor, 1)
+            s = s.replace(anchor, trust_for(path).lstrip("\n") + "\n" + anchor, 1)
             break
     s = s.replace('href="kontakt.html#form"', 'href="#offert"').replace('href="offert-dalarna.html#form"', 'href="#offert"')
     open(path, "w", encoding="utf-8").write(s)

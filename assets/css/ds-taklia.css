@@ -229,3 +229,6 @@
 @media (max-width:600px){.ds-taklia .step-icon[src*=".webp"],.ds-taklia .trust-icon[src*=".webp"]{width:200px}}
 
 @media (max-width:480px){.ds-taklia .hero-form h2,.ds-taklia .hero-form h3{white-space:normal;text-wrap:balance}}
+/* 12.12: footer får inte bli bredare än skärmen på 320 px (kolumnerna krymper, tjänstelistan i en spalt) */
+.ds-taklia .footer-top>*{min-width:0}
+@media (max-width:420px){.ds-taklia .footer-top>div:nth-child(2) ul{columns:1}}

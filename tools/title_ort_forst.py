@@ -26,7 +26,7 @@ OLD = re.compile(r"^(?P<svc>[^–]+?) (?P<prep>i|på) (?P<ort>[A-ZÅÄÖ][^–]*
 HUB = {
     "index.html": "Bromma och Stockholm – takl&auml;ggare: takbyte, takrenovering",
     "dalarna.html": "Dalarna – takläggare i Borlänge, Falun &amp; hela regionen",
-    "attefallshus.html": "Stockholm – attefallshus: regler 2026, mått och bygglov",
+    "attefallshus.html": "Stockholm – attefallshus: bygga nyckelfärdigt, mått och lov",
     "badrumsrenovering.html": "Stockholm – badrumsrenovering: tätskikt, fall och intyg",
     "bygg.html": "Stockholm – bygg &amp; renovering: tillbyggnad och renovering",
     "byggfirma.html": "Stockholm – byggfirma: total entreprenad för villa",

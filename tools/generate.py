@@ -25,6 +25,11 @@ GEO_LAT = "59.3328"
 GEO_LON = "17.9514"
 IMG     = DOMAIN + "/assets/images/1.webp"
 TODAY   = "2026-09-06"                          # stabilt datePublished för artiklar
+# 12.12.2026: artiklar vars text ändrades – dateModified + synligt «Uppdaterad …»
+UPDATED = {"falsat-plattak.html": ("2026-12-12", "12 december 2026"),
+           "bygglov-takbyte.html": ("2026-12-12", "12 december 2026"),
+           "vad-kostar-takrenovering.html": ("2026-12-12", "12 december 2026"),
+           "tegel-betong-plattak.html": ("2026-12-12", "12 december 2026")}
 BUILD_DATE = datetime.date.today().isoformat()  # dynamisk sitemap-lastmod (freshness)
 ORGNR   = "559303-7566"
 VATNR   = "SE559303756601"
@@ -289,7 +294,7 @@ def faq_schema(faq):
 
 def article_schema(p):
     return {"@context":"https://schema.org","@type":"Article",
-        "headline":p["h1"],"image":IMG,"datePublished":TODAY,"dateModified":TODAY,
+        "headline":p["h1"],"image":IMG,"datePublished":TODAY,"dateModified":UPDATED.get(p["file"],(TODAY,))[0],
         "author":{"@type":"Organization","name":BRAND},
         "publisher":{"@type":"Organization","name":BRAND,
             "logo":{"@type":"ImageObject","url":IMG}},
@@ -547,7 +552,6 @@ def fig(name, alt, muted=False):
         <div class="container">
           <figure class="content-figure">
             {img}
-            <figcaption>Illustration</figcaption>
           </figure>
         </div>
       </section>"""
@@ -691,24 +695,22 @@ page(file="takrenovering.html",
   description="Takrenovering i Stockholm: reparation av pannor, plåt och underlag på villa när taket inte behöver bytas. Gratis besök och ROT-avdrag på fakturan.",
   h1="Takrenovering och takomläggning i Stockholm",
   service=True, service_type="Takrenovering", localbiz=False,
-  howto=("Så går en takomläggning till", [
-    ("Besiktning","Vi kontrollerar pannor, underlagspapp, läkt, råspont och plåt och lämnar en åtgärdsplan."),
-    ("Ställning & skydd","Ställning och fallskydd sätts upp, fasad och tomt skyddas."),
-    ("Nedplockning","Pannorna plockas ner och sorteras; hela pannor sparas för återläggning."),
-    ("Nytt underlag","Ny underlagspapp, ströläkt och bärläkt monteras; skadad råspont byts."),
-    ("Återläggning","Pannorna läggs tillbaka och kompletteras med nya där det behövs."),
-    ("Plåt & slutkontroll","Plåt runt skorsten, nock och genomföringar görs om och arbetet kontrolleras.")]),
+  howto=("Så går en takrenovering till", [
+    ("Inspektion","Vi går igenom pannor, plåt, anslutningar och vind och visar vad som behöver åtgärdas."),
+    ("Byte av pannor och plåt","Spruckna pannor, lösa nockpannor och skadad plåt byts mot nytt av samma sort."),
+    ("Tätning","Anslutningar vid skorsten, takfönster och genomföringar tätas och fästs om."),
+    ("Kontroll","Vi kontrollerar det åtgärdade, rensar rännor och går igenom resultatet med dig.")]),
   crumbs=SVC_CRUMB+[("Takrenovering","takrenovering.html")],
   cta=("Behöver taket renoveras?","Vi kommer ut gratis, visar vad som behöver göras och lämnar ett skriftligt kostnadsförslag."),
   body=hero("Takrenovering och takomläggning i Stockholm",
-    "Är pannorna fortfarande hela men underlaget slitet? Då kan en takomläggning ge taket 30–40 år till – för en lägre kostnad än ett helt nytt tak. Vi renoverar villatak i hela Storstockholm.",
+    "Läcker det vid skorstenen, har pannor spruckit eller släpper plåten? Ofta räcker det att reparera de delar som är skadade i stället för att byta hela taket. Vi renoverar villatak i hela Storstockholm.",
     SVC_CRUMB+[("Takrenovering","takrenovering.html")],
     [("#nar","När passar det"),("#omlaggning","Takomläggning"),("#ingar","Så går det till"),("#pris","Kostnad & ROT"),("#faq","Vanliga frågor")])
     + sec("När passar takrenovering?", [
         "Takrenovering är rätt när takets bärande delar är sunda men skikten under eller runt pannorna har gjort sitt. Det vanligaste exemplet är ett betong- eller tegeltak från 1960–80-talet där pannorna fortfarande är hela, men där underlagspappen har blivit spröd, läkten har börjat ruttna eller plåten runt skorstenen läcker.",
         "Ytan på taket ser ofta bra ut från gatan. Problemen syns i stället på vinden: fuktfläckar på råsponten, mögellukt, droppmärken på isoleringen eller dagsljus genom taket. Det är tecken på att vatten tar sig förbi pannorna och att underlaget inte längre är tätt.",
         f"Vi hjälper dig välja rätt nivå efter en {a('takbesiktning.html','takbesiktning')}: punktvis reparation, takomläggning eller {a('takbyte.html','takbyte')}. Jämförelsen finns också i guiden {a('takbyte-eller-takrenovering.html','takbyte eller takrenovering')}."], sid="nar")
-    + fig("takrenovering-omlaggning", "Takomläggning på villa: pannorna plockade ner, ny underlagspapp och läkt monterad")
+    + fig("takrenovering-omlaggning", "Takarbete på villa med ställning, ny underlagspapp och läkt")
     + sec_split("Tecken på att taket behöver renoveras", [
         "Underlagspapp från 60- och 70-talet var ofta tunn och har efter 40–50 år förlorat sin täthet. Pannorna kan ha flera decennier kvar, men utan ett tätt underlag blir taket bara så bra som sitt svagaste skikt.",
         "Vänta inte tills läckaget syns i taket inomhus. Fukt som får verka i flera år kan skada råspont och takstolar, och då blir en renovering snabbt ett byte."],
@@ -716,17 +718,13 @@ page(file="takrenovering.html",
         "Fuktfläckar eller mögel på vinden.","Spröd eller trasig underlagspapp vid takfoten.",
         "Sneda, spruckna eller lösa pannor.","Läckage vid skorsten eller takfönster.",
         "Mossa som lyfter pannorna.","Taket är över 40 år och aldrig omlagt."], sid="tecken")
-    + sec("Takomläggning – vad innebär det?", [
-        "Vid en takomläggning plockar vi ner alla pannor, byter underlagspapp och läkt och lägger sedan tillbaka samma pannor. Trasiga pannor ersätts med nya eller begagnade av samma modell. Resultatet är ett tak med helt nytt tätskikt men med husets ursprungliga karaktär kvar.",
-        "Takomläggning lönar sig när pannorna är i gott skick. Betongpannor håller ofta 40–60 år och tegelpannor betydligt längre. Är pannorna däremot porösa, frostsprängda eller av en modell som inte längre tillverkas kan nya pannor vara ett bättre val.",
-        f"Vid omläggningen passar vi på att åtgärda allt som är svårt att komma åt annars: ventilation av takfoten, infästning av nock, plåtdetaljer, vindskivor och genomföringar. Hela arbetsgången, vilka pannor som kan återanvändas och vad som byts finns på sidan om {a('takomlaggning.html','takomläggning')}."], muted=True, sid="omlaggning")
+    + sec("Takomläggning – när underlaget är slut", [
+        f"Är pannorna hela men underlagspappen och läkten uttjänta räcker inte en reparation – då läggs taket om med nytt underlag och samma pannor. Hur det går till, och när pannorna kan återanvändas, beskriver vi på sidan om {a('takomlaggning.html','takomläggning')}."], muted=True, sid="omlaggning")
     + sec_process("Så går takrenoveringen till", [
-        ("Besiktning","Vi går igenom pannor, papp, läkt, råspont och plåt och lämnar en skriftlig åtgärdsplan."),
-        ("Ställning & skydd","Ställning och fallskydd sätts upp och tomten skyddas."),
-        ("Nedplockning","Pannorna plockas ner och hela pannor sparas för återläggning."),
-        ("Nytt underlag","Ny underlagspapp och läkt; skadad råspont byts."),
-        ("Återläggning","Pannorna läggs tillbaka och kompletteras där det behövs."),
-        ("Plåt & kontroll","Plåt runt skorsten, nock och genomföringar görs om och vi gör slutkontroll.")], sid="ingar")
+        ("Inspektion","Vi går igenom pannor, plåt, anslutningar och vind och lämnar en skriftlig åtgärdsplan."),
+        ("Byte av pannor och plåt","Spruckna pannor, lösa nockpannor och skadad plåt byts mot nytt av samma sort."),
+        ("Tätning","Anslutningar vid skorsten, takfönster och genomföringar tätas och fästs om."),
+        ("Kontroll","Vi kontrollerar det åtgärdade, rensar rännor och går igenom resultatet med dig.")], sid="ingar")
     + sec_split("Mindre reparationer", [
         f"Alla tak behöver inte omläggning. Ofta räcker det att byta några spruckna pannor, laga plåten runt skorstenen eller täta ett takfönster. Vi gör även takreparationer och åtgärder vid akut {a('taklackage.html','takläckage')}.",
         "En liten reparation i tid förhindrar en stor skada senare. Vid besiktningen får du veta vad som är bråttom och vad som kan vänta."],
@@ -738,7 +736,7 @@ page(file="takrenovering.html",
         "Kostnaden styrs av takets storlek och lutning, hur många pannor som kan återanvändas, hur mycket råspont som måste bytas, plåtarbeten och ställningsbehov. Därför kan två villor med samma yta få olika pris.",
         f"Vi publicerar inga fasta priser. Vi kommer ut gratis, tittar på taket och lämnar ett skriftligt kostnadsförslag där varje moment står med. Faktorerna som påverkar priset går vi igenom i {a('vad-kostar-takrenovering.html','vad kostar en takrenovering')}.",
         "Arbetet kan också delas upp i etapper – till exempel det mest utsatta takfallet först och resten året efter."], sid="pris")
-    + rot_box("Takrenovering och takomläggning på villa ger ROT-avdrag på arbetskostnaden. Vi gör avdraget direkt på fakturan.")
+    + rot_box("Takrenovering och takreparationer på villa ger ROT-avdrag på arbetskostnaden. Vi gör avdraget direkt på fakturan.")
     + trp_list_html("Takrenovering i ditt område", muted=True, sid="orter")
     + links_block("Relaterat", [
         ("takbyte-eller-takrenovering.html","Takbyte eller takrenovering?","Så väljer du rätt åtgärd för ditt tak."),
@@ -746,10 +744,8 @@ page(file="takrenovering.html",
         ("vad-kostar-takrenovering.html","Vad kostar en takrenovering?","Vad som påverkar kostnaden.")]),
   faq=[
     ("Vad är skillnaden mellan takrenovering och takomläggning?","Takomläggning innebär att befintliga pannor läggs om med ny underlagspapp och läkt. Takrenovering är ett bredare begrepp som även omfattar reparationer av plåt, pannor och enskilda skador."),
-    ("Hur länge håller en takomläggning?","Med ny underlagspapp och läkt håller taket normalt 30–40 år till, så länge pannorna är i gott skick."),
     ("Kan man återanvända gamla betongpannor?","Ja, om de är hela och inte porösa. Trasiga pannor ersätts med nya eller begagnade av samma modell."),
     ("Hur vet jag om det räcker med renovering?","En takbesiktning visar om stommen och pannorna är sunda. Är de det räcker ofta renovering, annars rekommenderar vi takbyte."),
-    ("Hur lång tid tar en takomläggning?","För en normal villa oftast en till två veckor beroende på storlek, väder och hur mycket råspont som behöver bytas."),
     ("Kan arbetet delas upp i etapper?","Ja, vi kan börja med de mest utsatta delarna och planera resten senare."),
     ("Ger takrenovering ROT-avdrag?","Ja, arbetskostnaden ger ROT-avdrag. Vi gör avdraget direkt på fakturan.")])
 
@@ -888,7 +884,7 @@ page(file="takbesiktning.html",
     + sec("Varför besiktning av tak lönar sig", [
         "Utan en korrekt bedömning är det svårt att veta om ett problem kräver akut insats eller kan planeras längre fram. Många hör av sig efter att ha sett en missfärgning i undertaket, lösa pannor eller mossa på utsatta ytor.",
         f"En besiktning ger svar på om det är ett isolerat problem eller ett tecken på större belastning – och är ett bra underlag inför {a('takbyte.html','takbyte')} eller {a('takrenovering.html','takrenovering')}."], sid="varfor")
-    + fig("takbesiktning-checklista", "Kontrollpunkter vid takbesiktning: nock, skorsten, ränndal, hängrännor, takfönster och takfot")
+    + fig("takbesiktning-checklista", "Villa med tegeltak – delarna som kontrolleras vid besiktning: nock, skorsten, ränndal, hängrännor, takfönster och takfot")
     + sec_split("Vad kontrolleras vid en takbesiktning?", [
         "Vi gör en samlad bedömning av skick, funktion och rekommenderad åtgärdsnivå, och dokumenterar fynden så att du kan prioritera rätt.",
         f"Vanliga fynd är otäta anslutningar, {a('taklackage.html','takläckage')}, begynnande {a('fuktskada-mogel-vind.html','fuktskador på vinden')} och slitna beslag."],
@@ -967,7 +963,6 @@ page(file="takbesiktning.html",
         ("fuktskada-mogel-vind.html","Fuktskada och mögel på vinden","Orsaker, symptom och åtgärder."),
         ("taklaggare-bromma.html","Takbesiktning i Bromma","Lokala takläggare i Bromma och västerort.")]),
   faq=[
-    ("Vad kostar en takbesiktning?","Vi erbjuder alltid gratis platsbesök och kostnadsförslag inför ett takprojekt. Kontakta oss så bokar vi en tid som passar."),
     ("Hur ofta bör man besikta taket?","En översiktlig kontroll två gånger per år (vår och höst) är en bra grund. En professionell besiktning är klok vart 5–10:e år eller vid tecken på problem."),
     ("Får jag en rapport?","Ja, du får en tydlig bedömning av skick, riskpunkter och rekommenderad åtgärd som underlag för offert."),
     ("Kan man besikta taket på vintern?","Snötäckta takytor går inte att bedöma ordentligt, men vind, genomföringar och avvattning kan kontrolleras. En fullständig bedömning av takytan görs när taket är snöfritt."),
@@ -2287,7 +2282,7 @@ def article(file, title, description, h1, lead, blocks, related, faq=None, badge
     body = (hero(h1, lead, ART_CRUMB+[(h1,file)])
         + f"""      <section class="section">
         <article class="container article-shell content-prose">
-          <p class="article-meta">Publicerad {TODAY} &middot; {read} läsning &middot; {badge}</p>
+          <p class="article-meta">Publicerad {TODAY}{(" &middot; Uppdaterad " + UPDATED[file][1]) if file in UPDATED else ""} &middot; {read} läsning &middot; {badge}</p>
 {prose(blocks)}
         </article>
       </section>"""
@@ -2689,7 +2684,7 @@ article("skorstensrenovering.html",
 article("tegel-betong-plattak.html",
   "Plåttak eller betongpannor? Jämför tegel, betong och plåt",
   "Plåttak, betongpannor eller tegeltak? Vi jämför livslängd, vikt, lutning, underhåll och utseende så att du väljer rätt takmaterial vid takbytet.",
-  "Tegeltak vs betongpannor vs plåttak",
+  "Tegel, betong eller plåt – jämför takmaterialen",
   "Valet av takmaterial påverkar pris, livslängd och utseende i decennier framåt. Här jämför vi de tre vanligaste materialen för villatak.",
   [("p","Tegel, betong och plåt dominerar villataken i Stockholm. Alla tre fungerar bra – men de har olika styrkor. Rätt val beror på husets lutning, stil, budget och hur mycket underhåll du vill ha."),
    ("h2","Tegelpannor"),
@@ -3128,8 +3123,8 @@ KOMPL_SRC = [("Riksdagen – Plan- och bygglag (2010:900), 1 kap. 4 § och 9 kap
              ("Boverket – Lista med PBL-ändringar som trädde i kraft 1 december 2025", BOV_LISTA)]
 
 page(file="attefallshus.html", service=True, service_type="Attefallshus",
-  title="Attefallshus i Stockholm – regler 2026, mått och bygglov",
-  description="Attefallshus regler 2026 i Stockholm: 30 m² och 4,0 m inom detaljplan, 45 m² per tomt och 4,5 m till gräns. Ingen anmälan för huset – men för VA.",
+  title="Attefallshus i Stockholm – bygga nyckelfärdigt, mått och lov",
+  description="Attefallshus i Stockholm nyckelfärdigt: 30 m² och 4,0 m inom detaljplan, 45 m² per tomt och 4,5 m till gräns. Ingen anmälan för huset – men för VA.",
   h1="Attefallshus i Stockholm",
   crumbs=BYGG_CRUMB+[("Attefallshus","attefallshus.html")],
   cta=("Funderar du på ett attefallshus?","Vi bygger nyckelfärdigt och hjälper dig med reglerna. Begär en kostnadsfri offert."),
@@ -3140,7 +3135,7 @@ page(file="attefallshus.html", service=True, service_type="Attefallshus",
     trust=TJ_SERVICES["attefallshus"]["trust"])
     + sec("Attefallshus – namnet som blev kvar", [
         "Ordet attefallshus finns inte längre i lagen. Den 1 december 2025 fick plan- och bygglagen ett nytt 9 kapitel, och de lovfria åtgärderna ”attefallshus” och ”friggebod” togs bort. I stället finns två begrepp: <strong>komplementbostadshus</strong> – en fristående byggnad som kompletterar ett en- eller tvåbostadshus och är inredd med en självständig bostad – och <strong>komplementbyggnad</strong>, som inte är inredd med en självständig bostad.",
-        f"De flesta säger fortfarande attefallshus, och det är det ordet man söker på. Därför heter sidan så. Menar du ett förråd, en verkstad eller ett gästrum utan egen bostad är det en komplementbyggnad – se {a('friggebod.html','friggebod')}. Alla mått och paragrafer finns samlade i {a('attefallshus-regler.html','nya regler för attefallshus')}.",
+        f"De flesta säger fortfarande attefallshus, och det är det ordet man söker på. Därför heter sidan så. Menar du ett förråd, en verkstad eller ett gästrum utan egen bostad är det en komplementbyggnad – se {a('friggebod.html','friggebod')}. Alla mått och paragrafer finns samlade i {a('attefallshus-regler.html','attefallshus regler 2026')}.",
         "Populära användningar är gäststuga, hemmakontor, ett litet hus för en vuxen son eller dotter eller ett hus för uthyrning. Vi bygger nyckelfärdigt – från grund till inflyttningsklart."], sid="vad")
     + sec_split("Regler i korthet", [
         "Inom detaljplan får ett komplementbostadshus byggas utan bygglov om byggnadsarean är högst 30,0 m², taknockshöjden högst 4,0 meter och huset står inom tomten. Utanför detaljplan är gränserna 50,0 m² och 4,5 meter. Byggnadsarean ska också vara mindre än byggnadsarean för huset det kompletterar (PBL 9 kap. 4–5 §§).",
@@ -3153,14 +3148,14 @@ page(file="attefallshus.html", service=True, service_type="Attefallshus",
     + sec("Anmälan och startbesked – för installationerna", [
         "Själva huset kräver ingen anmälan. Men enligt plan- och byggförordningen 6 kap. 1 § krävs anmälan för installation eller väsentlig ändring av anläggning för vattenförsörjning eller avlopp, ventilation, eldstad eller rökkanal. Ett hus att bo i får nästan alltid vatten och avlopp, och då ska kommunen ge startbesked innan de installationerna görs.",
         "Har du redan en lovfri komplementbyggnad kan den göras om till komplementbostadshus utan bygglov, om den håller måtten ovan (PBL 9 kap. 16 §). Ligger den närmare gränsen än 4,5 meter krävs lov även för den ändringen, om inte grannarna skriftligen har medgett den."], sid="anmalan")
-    + sec_split("Attefallshus regler 2026 – så gäller de i Stockholm", [
+    + sec_split("Så gäller reglerna för attefallshus i Stockholm", [
         "Reglerna är desamma i hela landet, men i Stockholm är det några av undantagen som oftast avgör om huset kan byggas utan lov. De flesta villatomter i Stockholms stad och i närförorterna ligger inom detaljplan. Där gäller 30 m², 4,0 meter i taknockshöjd och en pott på 45 m² för alla lovfria byggnader på tomten. På landsbygden i till exempel Ekerö, Värmdö och Norrtälje ligger många tomter utanför detaljplan, och då gäller 50 m², 4,5 meter och 65 m².",
         "Många av Stockholms äldre villaområden är kulturhistoriskt värdefulla. Är huset eller området särskilt värdefullt krävs bygglov även för det som annars är lovfritt. I Stockholms stad ger Stadsmuseets klassificeringskarta en första fingervisning, och i grannkommunerna svarar bygglovsenheten. Detaljplanen kan också ha skyddsbestämmelser.",
-        "Två avstånd är nya sedan december 2025. Närmare än 4,5 meter från tomtgränsen krävs bygglov, om inte grannen skriftligen har gett sitt medgivande – ett muntligt ja räcker inte längre. Närmare än 30 meter från mitten av ett järnvägsspår krävs också bygglov. Det berör villor nära pendeltåget och Roslagsbanan.",
+        "Närmare än 4,5 meter från tomtgränsen krävs bygglov, om inte grannen har gett sitt medgivande. Det som är nytt är att grannens medgivande alltid måste vara skriftligt. Nytt är också att det krävs bygglov närmare än 30 meter från mitten av ett järnvägsspår, om inte infrastrukturförvaltaren skriftligen har medgett placeringen. Det berör villor nära pendeltåget och Roslagsbanan.",
         "Ligger tomten nära vatten gäller dessutom strandskyddet i miljöbalken, som inte påverkas av att huset är lovfritt. Inom strandskyddat område behövs dispens innan du bygger."],
         "Kontrollera innan du bygger", [
         "Ligger tomten inom eller utanför detaljplan?","Är huset eller området särskilt värdefullt?",
-        "Minst 4,5 m till gräns – annars skriftligt grannmedgivande.","Minst 30 m till järnvägsspår.",
+        "Minst 4,5 m till gräns – annars skriftligt grannmedgivande.","Minst 30 m till järnvägsspår – annars skriftligt medgivande från infrastrukturförvaltaren.",
         "Strandskydd om tomten ligger nära vatten.","Hur mycket av potten på 45 m² som redan används."], muted=True, sid="stockholm")
     + sec("Attefallstillbyggnad – i dag en lovfri tillbyggnad", [
         f"Ordet attefallstillbyggnad lever också kvar. Sedan 1 december 2025 får du göra en tillbyggnad på högst 30 m² utan bygglov, och flera tillbyggnader får tillsammans vara högst 30 m² per byggnad. Tillbyggnaden får inte gå över husets taknock. Till skillnad från tidigare får den göras på alla sorters byggnader, inte bara på en- och tvåbostadshus.",
@@ -3192,7 +3187,7 @@ page(file="attefallshus.html", service=True, service_type="Attefallshus",
     ("Varför heter det fortfarande attefallshus?","Det är ett vardagsnamn. I lagen heter huset komplementbostadshus sedan 1 december 2025, men det gamla ordet används fortfarande när man pratar och söker."),
     ("Vilka regler gäller för attefallshus utanför detaljplan?","Utanför detaljplan får huset vara upp till 50 m² med en taknockshöjd på högst 4,5 meter, och alla lovfria byggnader på tomten får tillsammans vara högst 65 m². Avståndet 4,5 meter till gräns och kraven på anmälan för VA gäller på samma sätt."),
     ("Vad gäller för en attefallstillbyggnad i dag?","Sedan 1 december 2025 får en tillbyggnad vara högst 30 m² utan bygglov, sammanlagt per byggnad, och den får inte gå över taknocken. Närmare gränsen än 4,5 meter krävs skriftligt grannmedgivande."),
-    ("Kan jag bygga attefallshus nära järnvägen?","Inte utan bygglov om huset hamnar närmare än 30 meter från mitten av ett järnvägsspår. Regeln är ny sedan 1 december 2025.")],
+    ("Kan jag bygga attefallshus nära järnvägen?","Hamnar huset närmare än 30 meter från mitten av ett järnvägsspår krävs bygglov, om inte infrastrukturförvaltaren skriftligen har medgett placeringen. Regeln är ny sedan 1 december 2025.")],
   after_faq=_trp_sources(KOMPL_SRC, muted=True))
 
 page(file="nybyggnad-villa.html", service=True, service_type="Nybyggnad villa",
@@ -3333,7 +3328,6 @@ article("mala-plattak.html",
 
 FALSAT_FIG = """          <figure class="content-figure">
             <img src="assets/images/falsat-plattak-2.webp" srcset="assets/images/falsat-plattak-2-640.webp 640w, assets/images/falsat-plattak-2.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" width="1200" height="821" alt="Närbild av ståndfalsar på ett falsat plåttak – bandtäckning" loading="lazy" decoding="async" />
-            <figcaption>Illustration</figcaption>
           </figure>"""
 article("falsat-plattak.html",
   "Bandtäckning – falsat plåttak av bandplåt: så fungerar det",
@@ -3345,7 +3339,7 @@ article("falsat-plattak.html",
    ("p","Bandplåt är plåt som levereras på rulle. Plåtslagaren formar banorna i önskad längd, antingen i verkstad eller med en profileringsmaskin på plats, så att varje bana kan gå i ett stycke från nock till takfot. Det ger färre tvärskarvar än äldre skivtäckning, där mindre plåtskivor skarvades med tvärfalsar."),
    ("p","Banorna fästs i underlaget med fästclips som hakas in i falsen. En del av fästena är fasta och resten glidande, så att plåten kan röra sig när den värms upp i solen och drar ihop sig i kyla. Utan den rörelsemånen blir det buckligt och falsarna kan släppa."),
    ("html",FALSAT_FIG),
-   ("h2","Falsad plåttak – enkelfals eller dubbelfals?"),
+   ("h2","Falsat plåttak – enkelfals eller dubbelfals?"),
    ("p","Falsen kan vikas på två sätt. En enkelfals viks en gång och används på brantare tak, där vattnet rinner av snabbt. En dubbelfals viks två gånger och blir tätare, och därför är det den som används på låga lutningar och på utsatta tak där snö och is blir liggande. Exakt minsta lutning för varje utförande anger tillverkaren och branschens regler, och vi väljer fals efter ditt tak."),
    ("ul",["<strong>Enkelfals:</strong> brantare tak, snabbare att lägga.",
           "<strong>Dubbelfals:</strong> låga lutningar och utsatta lägen, tätare skarv.",
@@ -3366,7 +3360,7 @@ article("falsat-plattak.html",
           "<strong>Koppar och zink</strong> – mycket lång livslängd och patina med åren, dyrare material."]),
    ("p","Svart, mörkgrå och tegelröd är de vanligaste kulörerna på villatak i Stockholm. På äldre hus i innerstaden och på sekelskiftesvillor är falsad plåt ofta det ursprungliga taket, och då är det klokt att behålla samma bandbredd och kulör när taket byts."),
    ("h2","Bandtäckning eller profilplåt och plåtpannor?"),
-   ("p",f"Profilerad plåt och plåtpannor läggs i stora skivor som skruvas genom plåten. Det går fortare och kostar oftast mindre, men skruvarna och deras tätningar blir taket svaga punkter med åren. Bandtäckning har dolda fästen och färre genomföringar, klarar lägre lutningar och ger det klassiska uttrycket. Jämför materialen i {a('tegel-betong-plattak.html','tegel, betong och plåt')} och se livslängden i {a('takmaterial-livslangd.html','livslängd per takmaterial')}."),
+   ("p",f"Profilerad plåt och plåtpannor läggs i stora skivor som skruvas genom plåten. Det går fortare och kostar oftast mindre, men skruvarna och deras tätningar blir takets svaga punkter med åren. Bandtäckning har dolda fästen och färre genomföringar, klarar lägre lutningar och ger det klassiska uttrycket. Jämför materialen i {a('tegel-betong-plattak.html','tegel, betong och plåt')} och se livslängden i {a('takmaterial-livslangd.html','livslängd per takmaterial')}."),
    ("h2","Vad styr priset på ett falsat plåttak?"),
    ("p","Priset på bandtäckning beror mer på taket än på plåten. Därför ger vi pris först efter ett gratis besök, men det här är det som påverkar mest:"),
    ("ul",["Takytan, lutningen och hur många vinklar, kupor och ränndalar taket har.",
@@ -3395,7 +3389,7 @@ article("falsat-plattak.html",
 
 # ---- Bygg-artiklar (near-miss) ----
 article("attefallshus-regler.html",
-  "Attefallshus – nya regler 2026: mått och avstånd | Geal Entreprenad AB",
+  "Attefallshus regler 2026 – mått, avstånd och anmälan",
   "Sedan 1 december 2025 heter attefallshus komplementbostadshus: 30 m² och 4,0 m inom detaljplan, 50 m² och 4,5 m utanför, 45/65 m² per tomt.",
   "Attefallshus – nya regler 2026",
   "Den 1 december 2025 ersattes attefallsreglerna av regler om komplementbostadshus och komplementbyggnad. Här är måtten, avstånden och vad som fortfarande kräver anmälan – med paragraferna.",
@@ -3576,8 +3570,8 @@ page(file="404.html", no_cta=True, noindex=True, nolist=True,
 # noindex,follow + ur sitemap. Sidorna finns kvar för besökare och Ads; kommersiella
 # byggsidor (bygg, byggfirma, villarenovering, tillbyggnad, attefallshus,
 # nybyggnad-villa) ligger kvar i index.
-OFFTOPIC_NOINDEX = {"friggebod.html", "fritidshus.html", "vad-kostar-bygga-hus.html",
-                    "attefallshus-regler.html"}
+# 12.12.2026: attefallshus-regler.html indexeras igen – den äger «attefallshus regler 2026» (attefallshus.html = bygga).
+OFFTOPIC_NOINDEX = {"friggebod.html", "fritidshus.html", "vad-kostar-bygga-hus.html"}
 for _p in PAGES:
     if _p["file"] in OFFTOPIC_NOINDEX:
         _p["noindex"] = True
