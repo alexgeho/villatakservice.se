@@ -584,7 +584,7 @@ PAGES_TJ = {
      "paras": [
        "På ett låglutande tak är det plåtdetaljerna i kanterna som håller ihop taket: avtäckningen på takkanten eller en låg mur runt taket, fotplåten mot rännan och anslutningen mot brunnar och genomföringar. Läggs ett låglutande tak med falsad plåt gör vi skarvarna med dubbelfals, eftersom vattnet rör sig långsammare och snön ligger kvar längre.",
        "Vid ett platsbesök på ett sådant tak börjar vi med att följa vattnet: var taket lutar, var det står kvar efter regn, om brunnarna har renssil och om det finns ett bräddavlopp. Sedan tittar vi på plåten i kanterna och kring genomföringarna, och på insidan efter fuktfläckar i innertaket. Vill du lägga ett tak med växtlighet skriver Stockholm Vatten och Avfall att vegetationsklädda tak kan minska avrinningen med 25 till 75 procent och att taken bör vara platta eller ha en låg lutning, 0–5 grader. Ett sådant tak behöver bedömas för sig, bland annat när det gäller bärighet och tätskikt.",
-       "Läs mer om plåttakens uppbyggnad på sidan " + _L.format("falsat-plattak.html", "falsat plåttak") + " och om rännor och stuprör under " + _L.format("hangrannor-stupror.html", "hängrännor och stuprör") + ".",
+       "Läs mer om plåttakens uppbyggnad och bandplåt på sidan " + _L.format("falsat-plattak.html", "falsat plåttak och bandplåt") + " och om rännor och stuprör under " + _L.format("hangrannor-stupror.html", "hängrännor och stuprör") + ".",
      ],
      "aside": None},
     {"id": "takvattnet-hagersten", "h2": "Vart tar takvattnet vägen?",

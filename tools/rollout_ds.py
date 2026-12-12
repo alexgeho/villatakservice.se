@@ -15,6 +15,8 @@ INGAR = {
  "Takbyte": ["Rivning och bortforsling", "Ny underlagspapp och läkt", "Tegel, betongpannor eller plåt", "Plåt kring skorsten", "Hängrännor och stuprör", "Slutkontroll med dig"],
  "Takläggare": ["Takbyte och takrenovering", "Underlagspapp och läkt", "Tegel, betong och plåt", "Plåtdetaljer och skorsten", "Hängrännor och snörasskydd", "Slutkontroll med dig"],
  "Takrenovering": ["Besiktning av taket", "Byte av trasiga pannor", "Tätning kring skorsten", "Nya plåtdetaljer", "Rengöring och behandling", "Slutkontroll med dig"],
+ "Takomläggning": ["Nedplockning av pannorna", "Ny underlagspapp", "Ny ströläkt och bärläkt", "Hela pannor läggs tillbaka", "Nya plåtdetaljer", "Slutkontroll med dig"],
+ "Tegeltak": ["Besiktning av teglet", "Omläggning eller nytt tegel", "Ny underlagspapp och läkt", "Plåt kring skorsten", "Hängrännor och stuprör", "Slutkontroll med dig"],
  "Takarbete": ["Besiktning av taket", "Tydlig offert", "Material och plåtdetaljer", "Ställning och skydd", "Städning efter jobbet", "Slutkontroll med dig"],
  "Plåtslagare": ["Plåttak och falsning", "Skorstensbeslag", "Hängrännor och stuprör", "Fönsterbleck", "Snörasskydd och takstegar", "Slutkontroll med dig"],
  "Plåttak": ["Rivning av gammalt tak", "Nytt underlag", "Falsad plåt", "Skorstensbeslag", "Hängrännor och stuprör", "Slutkontroll med dig"],
@@ -39,7 +41,8 @@ INGAR = {
 }
 NOTE = {"Takbyte": "Skicka gärna en bild på taket.", "Takläggare": "Skicka gärna en bild på taket.",
         "Takrenovering": "Skicka gärna en bild på taket.", "Takarbete": "Skicka gärna en bild på taket.",
-        "Plåtslagare": "Skicka gärna en bild på taket.", "Plåttak": "Skicka gärna en bild på taket."}
+        "Plåtslagare": "Skicka gärna en bild på taket.", "Plåttak": "Skicka gärna en bild på taket.",
+        "Takomläggning": "Skicka gärna en bild på taket.", "Tegeltak": "Skicka gärna en bild på taket."}
 PROF = {"Snickare", "Målare", "Plåtslagare", "Takläggare", "Golvläggare", "Byggföretag"}
 PRIS = {"Takbyte": "från 1 400 kr/m² inkl. material, före ROT-avdrag"}
 

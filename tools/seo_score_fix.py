@@ -43,7 +43,7 @@ PBL_URL = "https://www.boverket.se/sv/PBL-kunskapsbanken/lov--byggande/anmalning
 # H1 som ska bära sökordet. Sätts här (efter landing_v1/rollout_ds) och inte i generatorn, eftersom
 # generatorns H1 används för formulärets dolda fält tjanst/ort (samma skäl som h1_overrides i seo_overrides.py).
 H1 = {
-    "takrenovering.html": "Takrenovering i Stockholm – takomläggning och reparation",
+    "takrenovering.html": "Takrenovering i Stockholm – reparera taket i stället för att byta",
     "takbesiktning.html": "Besikta tak i Stockholm – takbesiktning på villan",
     "taklaggare-sollentuna.html": "Takläggare Sollentuna – gratis besök och kostnadsförslag",
     "byggforetag-hagersten.html": "Byggföretag Hägersten – gratis besök och kostnadsförslag",

@@ -127,7 +127,7 @@ if __name__ == "__main__" and sys.argv[1:]:
 SKIP = {"404.html", "artiklar.html", "faq.html", "integritetspolicy.html", "kontakt.html", "om-oss.html",
         "omraden.html", "sok.html", "tack.html", "tjanster.html", "villkor.html", "kalkylator-takbyte.html",
         "offert-dalarna.html", "index.html", "bygg.html"}
-KEYS = [("takbyte", "Takbyte"), ("takrenovering", "Takrenovering"), ("takmalning", "Takmålning"),
+KEYS = [("takomlaggning", "Takomläggning"), ("tegeltak", "Tegeltak"), ("takbyte", "Takbyte"), ("takrenovering", "Takrenovering"), ("takmalning", "Takmålning"),
         ("mala-plattak", "Takmålning"), ("taktvatt", "Taktvätt"), ("mossa", "Taktvätt"),
         ("takbesiktning", "Takbesiktning"), ("plattak", "Plåttak"), ("papptak", "Papptak"),
         ("takfonster", "Takfönster"), ("skorsten", "Skorstensrenovering"), ("hangrannor", "Hängrännor"),

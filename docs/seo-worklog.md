@@ -4,6 +4,14 @@
 > Statuslegend: ☐ ej påbörjad · 🔄 pågår · ✅ klar. Vid omstart: fortsätt från första ☐/🔄.
 > Sidor byggs via `tools/generate.py` (kör `python3 tools/generate.py`).
 
+## 🟢 2026-12-12 — SEO-batch: 4 sidor förstärkta + 2 nya (takomläggning, tegeltak)
+- takbesiktning: title/description «besikta tak», «besiktning av tak»; nya sektioner pris/underlag, säker åtkomst, fynd per epok; +2 FAQ (1359 → 1848 ord). Inlänkar «besikta taket/tak», «besiktning av taket» från nar-ska-taket-bytas, takbyte-eller-takrenovering, vad-kostar-takrenovering.
+- attefallshus: regler kontrollerade mot Boverkets lista över PBL-ändringar 1.12.2025 (hämtad 12.12.2026; prop. 2025/26:180 från 1.1.2027 ändrar inte måtten). Nytt: «Attefallshus regler 2026 – så gäller de i Stockholm» (detaljplan, värdefulla områden, 4,5 m skriftligt medgivande, 30 m järnväg, strandskydd), attefallstillbyggnad, steg för steg, +3 FAQ (994 → 1534 ord). Inlänkar från tillbyggnad, nybyggnad-villa, fritidshus.
+- falsat-plattak: omskriven guide «Bandtäckning – falsat plåttak av bandplåt» (konstruktion, enkel/dubbelfals utan exakta lutningssiffror, material, prisfaktorer utan priser, bygglov), +3 FAQ, bild -2 i texten (436 → 1253 ord).
+- malare: «fasadmålare» i title/description/lead + sektion «Fasadmålare i Stockholm – det här ska du fråga om» + 2 FAQ (1807 → ~2100 ord). «fasadmålning stockholm» lämnas åt fasadmalning.html (egen hubb sedan 19.11, H1 «Fasadmålning i Stockholm»); malare länkar dit med ankaret «fasadmålning i Stockholm».
+- NY takomlaggning.html (~1320 ord) och tegeltak.html (~1200 ord): page() i generate.py, bilder -1..-3 via gen_images_landing.py (TOPIC + egna prompter för takomläggning), KEYS/INGAR/NOTE i landing_v1/rollout_ds. Kannibalisering: takrenovering (title/description/H1) och vad-kostar-takrenovering (title/description) utan «takomläggning»; länkar med ankaret «takomläggning» → takomlaggning.html (takrenovering, vad-kostar-takrenovering, Täby, tegel-betong-plattak, takmaterial-livslangd, takbesiktning, bygglov-takbyte).
+- Sitemap: lastmod 2026-12-12 bara för ändrade sidor + 2 nya (697 URL:er). validate.py grön, similarity max 23,8 %.
+
 ## 🟢 2026-12-10 — Title med orten först (ägarens «ok»; SearchPilot 2025: +8,5 % organisk trafik)
 - 505 titlar «<Tjänst> i/på <Ort> – …» → «<Ort> – <tjänst>: …» (t.ex. «Bromma – takbyte: lertegel, småstugor och solceller»): 481 ortsidor automatiskt + 24 hubbar/startsida handskrivna (HUB i `tools/title_ort_forst.py`). Bara `<title>` + og:title; H1, URL, brödtext oförändrade. ≤ 60 tecken.
 - Inte ändrat: titlar utan «i/på» («Golvslipning Bromma – …», «Fasadmålning Älvsjö – …», 168 st, bl.a. GSC-titlarna i seo_overrides.py), guider och servicesidor.

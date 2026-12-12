@@ -34,11 +34,11 @@ PAGES_TJ = {
 # ------------------------------------------------------------------ MÅLARE
 "malare.html": {
   "kind": "hub", "service": "malare", "svc_label": "Målare",
-  "title": "Målare i Stockholm – fasad, fönster och inomhus",
-  "description": "Målare i Stockholm för villa och radhus: fasadmålning av trä och puts, fönster och invändig "
-                 "målning. Färgtyp, förarbete, kulörbyte och ROT-avdrag.",
+  "title": "Fasadmålare och målare i Stockholm – fasad, fönster, inomhus",
+  "description": "Fasadmålare i Stockholm för villa och radhus: rätt färgtyp, skrapning, lagning, fönster och "
+                 "målning inomhus. Gratis platsbesök, ROT-avdrag på fakturan.",
   "h1": "Målare i Stockholm",
-  "lead": "Ska villan målas om ute eller inne tar Geal hand om hela jobbet, från tvätt, skrapning och lagning "
+  "lead": "Behöver du en fasadmålare eller en målare inomhus tar Geal hand om hela jobbet, från tvätt, skrapning och lagning "
           "av trä till sista strykningen på fasad, fönster, väggar och tak. Färgtypen väljs efter vad huset är "
           "målat med i dag, och ROT-avdraget dras direkt på fakturan.",
   "card": "Fasad, fönster och invändig målning.",
@@ -66,6 +66,33 @@ PAGES_TJ = {
        "Linoljefärg – tunna lager, lång livslängd",
        "Kalkfärg – på ren kalkputs",
        "Modern fasadfärg – följ det som redan sitter där"]}},
+    {"id": "fasadmalare",
+     "h2": "Fasadmålare i Stockholm – det här ska du fråga om",
+     "paras": [
+       "En fasadmålare gör mer än att stryka färg. Det mesta av jobbet är att bedöma underlaget, välja färgsystem, "
+       "tvätta, skrapa och laga trä eller puts och sedan måla i rätt väder. Därför säger offerten mycket om "
+       "målaren: står det bara ”målning av fasad” och en summa vet du inte vad du betalar för. Be om ett "
+       "kostnadsförslag där förarbete, färgtyp, antal strykningar, ställning och ROT-avdrag står var för sig.",
+       "Fråga också vad målaren tror sitter på väggen i dag och hur det ska tas reda på. En fasadmålare som "
+       "föreslår en annan färgtyp än den som finns ska kunna förklara varför, och vad det betyder för nästa "
+       "ommålning. Fråga hur fönster, foder, vindskivor och plåt hanteras, eftersom de ofta behöver mer arbete än "
+       "själva panelen, och hur ställningen förankras och skyddas mot fall.",
+       "I Stockholm möter en fasadmålare allt från sekelskiftesvillor med linoljefärg och snickarglädje till "
+       "putsade funkisvillor och 1970-talshus med panel som målats om med plastfärg. Varje typ kräver sitt förarbete "
+       "och sin färg, och putsade fasader behöver ofta lagas innan de kan målas. Därför ser vi alltid fasaden på plats "
+       "innan vi lämnar pris.",
+       "Hela fasaden målas sällan i ett svep. Arbetet följer vädret och solen runt huset, och dagar med regn eller "
+       "kyla blir ofta stillestånd. En seriös fasadmålare berättar det i förväg och säger hur tidplanen påverkas. "
+       f"Allt om själva arbetet – tvätt, grundning och två strykningar på trä och puts – finns på sidan om "
+       f"{_l('fasadmalning.html', 'fasadmålning i Stockholm')}.",
+     ],
+     "aside": {"title": "Fråga fasadmålaren", "items": [
+       "Vilken färgtyp sitter på väggen i dag?",
+       "Vad ingår i förarbetet?",
+       "Hur många strykningar, och med vad?",
+       "Hur ser ställning och fallskydd ut?",
+       "Ingår fönster, foder och vindskivor?",
+       "Är ROT-avdraget uträknat i offerten?"]}},
     {"id": "underarbete",
      "h2": "Förarbetet är det som gör att färgen sitter",
      "paras": [
@@ -178,6 +205,12 @@ PAGES_TJ = {
     ("Kan ni tapetsera och måla i samma uppdrag?",
      "Ja. Vi förbereder väggarna, tapetserar och målar tak och snickerier i samma uppdrag, och "
      "tapetseringen ger rätt till ROT-avdrag på arbetskostnaden."),
+    ("Vad gör en fasadmålare?",
+     "En fasadmålare bedömer underlaget, väljer färgsystem, tvättar, skrapar och lagar trä eller puts, grundar och "
+     "målar fasaden, ofta också fönster, foder och vindskivor. Det mesta av arbetet är förarbete."),
+    ("Hur väljer jag fasadmålare i Stockholm?",
+     "Be om ett skriftligt kostnadsförslag där förarbete, färgtyp, antal strykningar, ställning och ROT-avdrag står "
+     "var för sig, och fråga hur målaren tar reda på vilken färg som sitter på huset i dag. Då går offerterna att jämföra."),
   ],
   "sources": [S_RAA, S_BV_FASAD, S_STHLM, S_SSM, S_SKV_LISTA, S_SKV_ROT],
   "cta": ("Dags att måla om?", "Boka ett kostnadsfritt platsbesök så går vi igenom underlag, färgtyp och kostnadsförslag."),
@@ -222,7 +255,7 @@ PAGES_TJ = {
        "det också att se över vindskydd, läkt och isolering bakom panelen.",
        "Byts panelen mot samma material och utförande som tidigare räknas det som underhåll och inte som "
        "fasadändring. Ska fasaden få en ny färg efteråt hänger valet av färgtyp ihop med panelen: slamfärg "
-       f"fäster bra på ohyvlat virke men sämre på hyvlad panel. Mer om det på sidan om {_l('malare.html', 'målare')}.",
+       f"fäster bra på ohyvlat virke men sämre på hyvlad panel. Mer om det på sidan om {_l('malare.html', 'fasadmålare och målare')}.",
      ],
      "aside": {"title": "Vanliga skadeställen", "items": [
        "Nederkant mot sockeln",
@@ -341,7 +374,7 @@ PAGES_TJ = {
      "painting, soft daylight, Stockholm"),
   ],
   "related": [
-    ("malare.html", "Målare i Stockholm", "Fasad, fönster och invändig målning."),
+    ("malare.html", "Fasadmålare i Stockholm", "Fasad, fönster och invändig målning."),
     ("fonsterbyte.html", "Fönsterbyte i Stockholm", "Byta eller renovera fönster."),
     ("vindsisolering.html", "Vindsisolering", "Tilläggsisolering uppåt."),
     ("villarenovering.html", "Villarenovering", "Hela huset i en entreprenad."),

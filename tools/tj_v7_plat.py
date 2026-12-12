@@ -228,7 +228,7 @@ PAGES_TJ = {
      "paras": [
        "Kommunens dokument Haninges karaktärsmiljöer, framtaget av WSP 2019 och uppdaterat 2020, är en del av kulturmiljöprogrammet och ska stödja bygglov och förvaltning. Om landsbygden skriver det att de äldsta byggnaderna har timmerstomme och tak som vanligen täcktes med torv, brädor eller vass, material som senare ersattes av tegel.",
        "I råden för ny bebyggelse på landsbygden beskrivs sadeltaket som den vanligaste takformen. Tegel är ett vanligt material på huvudbyggnaden, och som annat material att föredra nämns falsad plåt. På förråd och sjöbodar anges trapetskorrugerad plåt som ett alternativ.",
-       "Råden gäller nya hus, men de säger mycket om vad som passar på de gamla. När en gård har haft falsad plåt på taket lägger vi gärna ny plåt med samma bandbredd och kulör, så att taket fortsätter att se ut som det har gjort. Mer om tekniken finns under " + _L.format("falsat-plattak.html", "falsat plåttak") + ".",
+       "Råden gäller nya hus, men de säger mycket om vad som passar på de gamla. När en gård har haft falsad plåt på taket lägger vi gärna ny plåt med samma bandbredd och kulör, så att taket fortsätter att se ut som det har gjort. Mer om tekniken finns under " + _L.format("falsat-plattak.html", "bandtäckning med falsad plåt") + ".",
      ],
      "aside": {"title": "Taken på Haninges landsbygd", "items": [
        "Torv, brädor och vass på de äldsta husen", "Tegel på många huvudbyggnader",

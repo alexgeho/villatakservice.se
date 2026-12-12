@@ -89,6 +89,8 @@ TOPIC = {
     "vad-kostar-takrenovering": "Villa med renoverat tak och nya plåtbeslag runt skorstenen",
     "vad-kostar-takbyte": "Villa med nybytt tak av svarta betongpannor",
     "villatak": "Villagata med hus som har olika typer av tak",
+    "takomlaggning": "Villa under takomläggning med travade tegelpannor, ny underlagspapp, ny läkt och ställning med skyddsräcke",
+    "tegeltak": "Putsad villa från 1920-talet med välskött rött tegeltak och tegelskorsten",
 }
 
 
