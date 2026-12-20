@@ -29,7 +29,7 @@ TODAY   = "2026-09-06"                          # stabilt datePublished för art
 UPDATED = {"falsat-plattak.html": ("2026-12-12", "12 december 2026"),
            "bygglov-takbyte.html": ("2026-12-12", "12 december 2026"),
            "vad-kostar-takrenovering.html": ("2026-12-12", "12 december 2026"),
-           "tegel-betong-plattak.html": ("2026-12-12", "12 december 2026")}
+           "tegel-betong-plattak.html": ("2026-12-20", "20 december 2026")}
 BUILD_DATE = datetime.date.today().isoformat()  # dynamisk sitemap-lastmod (freshness)
 ORGNR   = "559303-7566"
 VATNR   = "SE559303756601"
@@ -230,10 +230,14 @@ FOOTER = f"""    <footer class="footer">
             <li><a href="badrumsrenovering.html">Badrumsrenovering</a></li>
             <li><a href="koksrenovering.html">Köksrenovering</a></li>
             <li><a href="malare.html">Målare</a></li>
+            <li><a href="fasadmalning.html">Fasadmålning</a></li>
+            <li><a href="tapetsering.html">Tapetsering</a></li>
             <li><a href="snickare.html">Snickare</a></li>
             <li><a href="golvlaggning.html">Golvläggning</a></li>
+            <li><a href="golvslipning.html">Golvslipning</a></li>
             <li><a href="fasadrenovering.html">Fasadrenovering</a></li>
             <li><a href="fonsterbyte.html">Fönsterbyte</a></li>
+            <li><a href="fonsterrenovering.html">Fönsterrenovering</a></li>
             <li><a href="platslagare.html">Plåtslagare</a></li>
             <li><a href="bygg.html">Bygg &amp; Renovering</a></li>
           </ul>
@@ -2702,6 +2706,17 @@ article("tegel-betong-plattak.html",
           "<strong>Ljud:</strong> regn hörs mer på plåt, särskilt om vinden är oisolerad.",
           "<strong>Snö:</strong> snön glider lättare av plåt, så snörasskydd över entréer och gångar är extra viktigt.",
           "<strong>Utseende:</strong> husets stil och grannskapet väger tungt – i äldre områden passar ofta tegel eller falsad plåt bäst."]),
+   ("h2","Tegelpannor eller betongpannor – vad är skillnaden?"),
+   ("html","""          <figure class="content-figure">
+            <img src="assets/images/tegel-betong-plattak-3.webp" srcset="assets/images/tegel-betong-plattak-3-640.webp 640w, assets/images/tegel-betong-plattak-3.webp 1200w" sizes="(max-width: 900px) 100vw, 760px" width="1200" height="821" alt="Villa med rött tegeltak mellan två hus med grå betongpannor" loading="lazy" decoding="async" />
+          </figure>"""),
+   ("p","På avstånd ser tegelpannor och betongpannor ofta likadana ut, men materialen åldras olika. Lertegel är bränd lera, och färgen går igenom hela pannan. Betongpannor gjuts av cement och sand, färgas med pigment och har oftast ett ytskikt. Skillnaden märks därför mest efter 20–30 år, inte när taket är nylagt."),
+   ("ul",["<strong>Livslängd:</strong> lertegel brukar anges till 50 år eller mer, betongpannor till 30–50 år.",
+          "<strong>Åldrande:</strong> på betongpannor slits ytskiktet med åren. Pannorna suger då mer vatten och blir känsligare för frost och mossa. Tegel behåller färgen och får i stället patina.",
+          "<strong>Materialkostnad:</strong> betongpannor har oftast lägst materialkostnad av pannorna. Arbetet med läkt, underlagspapp och plåtdetaljer är i stort sett detsamma för båda.",
+          "<strong>Vikt:</strong> båda är tunga jämfört med plåt. Ett byte mellan tegel och betong påverkar takstolarna mycket mindre än ett byte mellan plåt och pannor.",
+          f"<strong>Underhåll:</strong> betongpannor med porös yta behöver oftare {a('taktvatt.html','taktvätt')} och mossbehandling. På tegel handlar underhållet mest om att byta enstaka spruckna pannor."]),
+   ("p",f"Har huset tegel i dag och är det underlagspappen som är uttjänt kan teglet ofta läggas tillbaka vid en {a('takomlaggning.html','takomläggning')}, och husets utseende behålls. Vittrar betongpannorna eller spricker de i kyla räcker det inte att lägga om – då behövs nya pannor. Vilket material som passar ditt hus går vi igenom vid ett gratis platsbesök, där vi också tittar på takstolar, läkt och anslutningar."),
    ("h2","Tegeltak eller plåttak?"),
    ("p",f"Tegel ger lång livslängd och ett klassiskt uttryck men är tungt. Plåt är lätt, klarar låga lutningar och kan målas om, men kräver noggranna plåtarbeten för att bli tätt. På äldre hus med {a('tegeltak.html','tegeltak')} är en {a('takomlaggning.html','takomläggning')} där teglet läggs tillbaka ofta ett alternativ till att byta material."),
    ("h2","Underhåll per material"),
@@ -2716,8 +2731,9 @@ article("tegel-betong-plattak.html",
   faq=[("Vilket takmaterial är billigast?","Betongpannor har oftast lägst materialkostnad. Totalkostnaden beror dock även på tak, underlag och arbete."),
        ("Är plåttak bättre än tegel?","Inget är objektivt bäst. Plåt passar låga lutningar och ger låg vikt; tegel ger lång livslängd och klassiskt utseende."),
        ("Kan man byta från betongpannor till plåttak?","Ja. Plåt är lättare än pannor, så takstolarna klarar normalt vikten. Bygglov krävs normalt inte för villor sedan 1 december 2025, utom där detaljplanen har skyddsbestämmelser."),
-       ("Låter plåttak mer när det regnar?","Ja, regn hörs mer på plåt än på pannor, särskilt med oisolerad vind.")],
-  badge="Material", read="6 min")
+       ("Låter plåttak mer när det regnar?","Ja, regn hörs mer på plåt än på pannor, särskilt med oisolerad vind."),
+       ("Vad är skillnaden mellan tegelpannor och betongpannor?","Tegelpannor är bränd lera och brukar hålla 50 år eller mer. Betongpannor är gjorda av cement och sand, har oftast lägre materialkostnad och brukar hålla 30–50 år. Med åren slits betongens ytskikt så att pannorna suger mer vatten.")],
+  badge="Material", read="7 min")
 
 article("takmaterial-livslangd.html",
   "Hur länge håller ett tak? Livslängd för tegel, plåt & papp",
