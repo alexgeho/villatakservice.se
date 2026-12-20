@@ -1,5 +1,12 @@
 🟢 2026-12-12 (kritik) — attefallshus utan «regler 2026» (regelartikeln indexeras och äger frågan), järnvägsmedgivande, «Nyckelfärdigt» i st. f. ROT-kort på nybyggen, takrenovering = reparation (omläggning 2 meningar + länk), betongpannor 30–50 år, målare utan fasadmålning-områdeslista, inga «Illustration»-bildtexter, en prisfråga på takbesiktning, nya bilder (checklista, tegeltak-1/2/3, takomlaggning-2), footer 320 px, «Uppdaterad 12 december 2026» + dateModified på ändrade artiklar.
 
+## 🟢 2026-12-20 — Index-våg 1 (GSC URL Inspection 20.12: 127 av 698 ej indexerade)
+- Orsaker: 117 «Crawled – not indexed» (ortsidor, 109 st. senast crawlade 27–30.10 = FÖRE omskrivningen 18–19.11/26.11), 8 «unknown» (hubbarna fasadmalning/fonsterrenovering/golvslipning/tapetsering + 4 ortsidor), 1 Discovered (tegel-betong-plattak), 1 noindex (attefallshus-regler – noindex borttagen 12.12, Google såg 14.11).
+- Tekniskt OK live: 200, ingen noindex/X-Robots, egen canonical, i sitemap, ≥ 20 kontextlänkar från indexerade sidor. Problemet = crawlbudget/kvalitet på sajtnivå (698 sidor, 20 tjänster × 33 orter).
+- ✅ Footer «Tjänster» +4 hubbar (Fasadmålning, Tapetsering, Golvslipning, Fönsterrenovering) på alla 705 sidor (generate.py FOOTER + 6 handskrivna sidor).
+- ✅ tegel-betong-plattak: sektion «Tegelpannor eller betongpannor – vad är skillnaden?» + bild -3 (fanns, oanvänd) + FAQ; 662 → 935 ord. KP: betongpannor eller tegelpannor 70, tegel eller betongpannor 50 (Google Ads через DataForSEO, SE, 20.12.2026). Kritiker: godkänd. Commit 7ad710e4.
+- Förslag till ägaren (INTE gjort): 301/noindex för 37 ortsidor med 0 sökningar (DataForSEO SE 20.12.2026) bland ej indexerade; vad-kostar-takrenovering (727 ord, vad kostar takrenovering 0, takrenovering kostnad 40, pris 30) → 301 till takrenovering.html.
+
 # SEO-worklog — villatakservice.se
 
 > Läs `docs/seo-agent-brief.md` för hela briefen. **Svara ägaren kort och rakt på sak.**
