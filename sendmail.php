@@ -74,7 +74,7 @@ if (!empty($errors)) {
 $meddelande = mb_substr($meddelande, 0, 5000);
 
 $to      = 'info@villatakservice.se';
-$from    = 'info@villatakservice.se'; // finns som brevlåda på servern -> pålitlig lokal leverans
+$from    = 'no-reply@villatakservice.se'; // avsändare på egen domän (SPF ok); kundens e-post = Reply-To
 $subject = 'Ny offertförfrågan från villatakservice.se';
 
 $body  = "Ny förfrågan via kontaktformuläret på villatakservice.se\n";
